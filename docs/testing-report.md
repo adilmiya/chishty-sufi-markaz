@@ -8,13 +8,19 @@ Tested on 1 January 2027 with a local build using the GitHub Pages version of Je
 | Internal links, images and anchors, every page | No broken links |
 | One `h1`, heading order, alt text, unique titles and descriptions | Passed |
 | Structured data parses as JSON on every page | Passed |
-| 139 pages at 1440, 820 and 360 px | No sideways scrolling, no script errors |
+| 163 pages at 1440, 820 and 360 px | No sideways scrolling, no script errors |
+| 163 pages at 17 widths from 320 to 2560 px | Nothing wider than the screen, no cut text, the menu on one line |
 | axe-core, WCAG 2.0 to 2.2 A and AA, at 1440 and 360 px | No violations |
 | Text in all three languages, and the sign ﷺ, on every page | Drawn in the website's own fonts |
 | Share picture and "Send this page" link of every page | Passed |
+| The founder's name and office on the first screen, on a small phone, a phone and a laptop, in three languages | Passed |
+| People shown beside both Shijras, in three languages | Passed |
+| Gentle motion: appears once, nothing left hidden, and none at all when the visitor has switched motion off | Passed |
 | Shijra: open, close, language of names, text view, direct link to a master | Passed |
 | Menu: mouse, keyboard, phone, and with JavaScript off | Passed |
 | Khatm-e-Khwajgan in three languages: sharing the count, counting, next line, place kept after closing, end, start again | Passed |
+| Awrad after each prayer, twelve tasbih and the Shijra to read aloud: counter, languages, print | Passed |
+| Dua and Chhati Sharif: the message, the next dates | Passed |
 | Sit by the Lamp in three languages: light, leave, finish by itself | Passed |
 | Daily practice: counts, goals, kept after closing | Passed |
 | Saying of the day, share window, picture download, WhatsApp text, in three languages | Passed |
@@ -24,5 +30,18 @@ Tested on 1 January 2027 with a local build using the GitHub Pages version of Je
 | Contact form: empty fields, WhatsApp message | Passed |
 | Old addresses redirect, 404 page, sitemap, robots | Passed |
 | `CNAME` unchanged | Passed |
+
+## Speed
+
+Measured with a slowed phone (1.6 Mbit/s, processor four times slower) and with a normal computer.
+
+| Page | First load on the phone | Largest picture or text appears | Movement of the page while loading |
+|---|---|---|---|
+| Home, English | 473 KB | 1.7 s | 0.003 |
+| Home, Hindi | 485 KB | 1.6 s | 0.003 |
+| Home, Urdu | 502 KB | 1.5 s | 0.08 |
+| Khwaja Gharib Nawaz | 457 KB | 0.9 s | 0.002 |
+
+On the computer the four pages show their largest picture or text within 0.3 seconds. Google counts up to 2.5 seconds and a movement up to 0.1 as good.
 
 **Not tested:** Safari and Firefox, real phones, screen readers with a human user, and the live server. Automatic accessibility tests find only part of the possible problems.
