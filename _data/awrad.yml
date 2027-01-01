@@ -1,0 +1,182 @@
+# The awrad of the silsila after each prayer, and the twelve tasbih.
+# texts: every wird once. ar: Arabic. q: verses printed from _data/quran.json. kh: taken from that line of _data/khatm.yml (0 is the first).
+#        r: how to read it in Roman (en) and Devanagari (hi). m: meaning. u: a page to open.
+# times: the day, prayer by prayer. x: which text. n: how many times.
+# tasbih: the order of the twelve tasbih. no: one line about how it is done.
+texts:
+  durood:
+    ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ بِعَدَدِ كُلِّ ذَرَّةٍ مِائَةَ أَلْفِ أَلْفِ مَرَّةٍ وَبَارِكْ وَسَلِّمْ"
+    en: { t: Durood Chishtiya Sabiriya, r: "Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammad, bi ‘adadi kulli zarratin mi’ata alfi alfi marratin wa barik wa sallim.", m: "O Allah, send Your mercy on Muhammad and on the family of Muhammad, a hundred million times over for every particle that exists, and send Your blessing and peace." }
+    ur: { t: درودِ چشتیہ صابریہ, m: "اے اللہ، محمد ﷺ اور آلِ محمد پر رحمت نازل فرما، کائنات کے ہر ذرے کی گنتی کے برابر دس کروڑ مرتبہ، اور برکت اور سلامتی نازل فرما۔" }
+    hi: { t: दुरूद-ए-चिश्तिया साबिरिया, r: "अल्लाहुम्म सल्लि अला मुहम्मदिंव व अला आलि मुहम्मद, बिअददि कुल्लि ज़र्रतिम मिअत अल्फ़ि अल्फ़ि मर्रतिंव व बारिक व सल्लिम।", m: "ऐ अल्लाह, मुहम्मद ﷺ और आल-ए-मुहम्मद पर रहमत नाज़िल फ़रमा, कायनात के हर ज़र्रे की गिनती के बराबर दस करोड़ बार, और बरकत और सलामती नाज़िल फ़रमा।" }
+  fatiha:
+    q: "1:1 1:2 1:3 1:4 1:5 1:6 1:7"
+    en: { t: Surah al-Fatiha with Bismillah, r: "Bismillahir rahmanir rahimil-hamdu lillahi rabbil ‘alamin. Ar-rahmanir rahim. Maliki yawmid-din. Iyyaka na‘budu wa iyyaka nasta‘in. Ihdinas-siratal mustaqim. Siratal-lazina an‘amta ‘alayhim, ghayril maghdubi ‘alayhim wa lad-dallin.", m: "Here the Bismillah and the surah are read without a stop. The mim of Rahim runs into al-hamdu: rahimil-hamdu lillah." }
+    ur: { t: "سورۂ فاتحہ، بسم اللہ کے ساتھ", m: "یہاں بسم اللہ اور سورت کے بیچ رکتے نہیں۔ رحیم کی میم کو الحمد کے لام سے ملا کر پڑھتے ہیں۔" }
+    hi: { t: "सूरह फ़ातिहा, बिस्मिल्लाह के साथ", r: "बिस्मिल्लाहिर्रहमानिर्रहीमिल हम्दु लिल्लाहि रब्बिल आलमीन। अर्रहमानिर्रहीम। मालिकि यौमिद्दीन। इय्याक नअ्बुदु व इय्याक नस्तईन। इहदिनस्सिरातल मुस्तक़ीम। सिरातल्लज़ीन अनअम्त अलैहिम, ग़ैरिल मग़ज़ूबि अलैहिम वलज़्ज़ाल्लीन।", m: "यहाँ बिस्मिल्लाह और सूरत के बीच रुकते नहीं। रहीम की मीम को अल्हम्दु के लाम से मिलाकर पढ़ते हैं।" }
+  ibrahimi: { kh: 1 }
+  kalima:
+    ar: "لَا إِلٰهَ إِلَّا اللّٰهُ مُحَمَّدٌ رَسُولُ اللّٰهِ"
+    en: { t: Kalima Tayyiba, r: "La ilaha illallahu Muhammadur rasulullah.", m: "There is no god but Allah. Muhammad ﷺ is the Messenger of Allah." }
+    ur: { t: کلمۂ طیبہ, m: "اللہ کے سوا کوئی معبود نہیں۔ محمد ﷺ اللہ کے رسول ہیں۔" }
+    hi: { t: कलिमा तय्यिबा, r: "ला इलाह इल्लल्लाहु मुहम्मदुर रसूलुल्लाह।", m: "अल्लाह के सिवा कोई माबूद नहीं। मुहम्मद ﷺ अल्लाह के रसूल हैं।" }
+  razzaq:
+    ar: "يَا رَزَّاقُ يَا لَطِيفُ يَا قُدُّوسُ يَا بَاسِطُ"
+    en: { t: "Ya Razzaq, Ya Latif, Ya Quddus, Ya Basit", m: "O You who feed every creature, O Gentle One, O Most Holy, O You who open wide what was narrow." }
+    ur: { t: یا رزاق یا لطیف یا قدوس یا باسط, m: "اے سب کو روزی دینے والے، اے مہربان، اے پاک ذات، اے تنگی کو کشادگی میں بدلنے والے۔" }
+    hi: { t: "या रज़्ज़ाक़, या लतीफ़, या क़ुद्दूस, या बासित", m: "ऐ सबको रोज़ी देने वाले, ऐ मेहरबान, ऐ पाक ज़ात, ऐ तंगी को कुशादगी में बदलने वाले।" }
+  qadiri:
+    en: { t: The Qadiri Shijra, m: "The names of the masters from whom this line comes, read once, slowly, with a dua for each.", u: /shijra-qadiriya/, ut: Read the Shijra }
+    ur: { t: شجرۂ قادریہ, m: "جن بزرگوں سے یہ سلسلہ چلا ان کے نام، ایک بار، ٹھہر ٹھہر کر، دعا کے ساتھ۔", u: /ur/shijra-qadiriya/, ut: شجرہ پڑھیے }
+    hi: { t: शजरा-ए-क़ादिरिया, m: "जिन बुज़ुर्गों से यह सिलसिला चला उनके नाम, एक बार, ठहर-ठहर कर, दुआ के साथ।", u: /hi/shijra-qadiriya/, ut: शजरा पढ़िए }
+  nasr:
+    q: "110:1 110:2 110:3"
+    en: { t: Surah an-Nasr, r: "Iza ja’a nasrullahi wal-fath. Wa ra’aytan-nasa yadkhuluna fi dinillahi afwaja. Fa sabbih bi hamdi rabbika wastaghfirh, innahu kana tawwaba.", m: "The surah of help. When help comes, it asks for two things only: praise your Lord, and ask Him to forgive you." }
+    ur: { t: سورۂ نصر, m: "مدد کی سورت۔ جب مدد آ جائے تو دو ہی کام سکھاتی ہے: اپنے رب کی حمد کرو، اور اس سے معافی مانگو۔" }
+    hi: { t: सूरह नस्र, r: "इज़ा जाअ नस्रुल्लाहि वल्फ़त्ह। व रऐतन्नास यदख़ुलून फ़ी दीनिल्लाहि अफ़्वाजा। फ़सब्बिह बिहम्दि रब्बिक वस्तग़्फ़िर्ह, इन्नहू कान तव्वाबा।", m: "मदद की सूरत। जब मदद आ जाए तो दो ही काम सिखाती है: अपने रब की हम्द करो, और उससे माफ़ी माँगो।" }
+  tamjid:
+    ar: "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ"
+    en: { t: Kalima Tamjid, r: "Subhanallahi wal-hamdu lillahi wa la ilaha illallahu wallahu akbar, wa la hawla wa la quwwata illa billahil ‘aliyyil ‘azim.", m: "Glory be to Allah. All praise is for Allah. There is no god but Allah. Allah is the Greatest. There is no strength and no power except through Allah, the High, the Great." }
+    ur: { t: کلمۂ تمجید, m: "اللہ پاک ہے، سب تعریف اللہ کی ہے، اللہ کے سوا کوئی معبود نہیں، اللہ سب سے بڑا ہے۔ نہ کوئی طاقت ہے نہ قوت مگر اللہ سے، جو بلند اور عظمت والا ہے۔" }
+    hi: { t: कलिमा तमजीद, r: "सुब्हानल्लाहि वल्हम्दु लिल्लाहि व ला इलाह इल्लल्लाहु वल्लाहु अकबर, व ला हौल व ला क़ुव्वत इल्ला बिल्लाहिल अलिय्यिल अज़ीम।", m: "अल्लाह पाक है, सब तारीफ़ अल्लाह की है, अल्लाह के सिवा कोई माबूद नहीं, अल्लाह सबसे बड़ा है। न कोई ताक़त है न क़ुव्वत मगर अल्लाह से, जो बुलंद और अज़मत वाला है।" }
+  karima:
+    ar: "لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ"
+    qar: true
+    en: { t: Ayat-e-Karima, r: "La ilaha illa anta subhanaka inni kuntu minaz-zalimin.", m: "There is no god but You. Glory be to You. I am the one who did wrong. This is the dua of the Prophet Yunus, peace be upon him, from the darkness of the fish (Qur’an 21:87)." }
+    ur: { t: آیتِ کریمہ, m: "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ہی قصور وار ہوں۔ یہ حضرت یونسؑ کی دعا ہے جو انہوں نے مچھلی کے پیٹ کے اندھیرے میں مانگی (21:87)۔" }
+    hi: { t: आयत-ए-करीमा, r: "ला इलाह इल्ला अन्त सुब्हानक इन्नी कुन्तु मिनज़्ज़ालिमीन।", m: "तेरे सिवा कोई माबूद नहीं, तू पाक है, बेशक मैं ही क़ुसूरवार हूँ। यह हज़रत यूनुस (अ.स.) की दुआ है जो उन्होंने मछली के पेट के अँधेरे में माँगी (21:87)।" }
+  aziz:
+    ar: "يَا عَزِيزُ"
+    en: { t: Ya Aziz, m: "O Mighty One, whom nothing can overcome." }
+    ur: { t: یا عزیز, m: "اے غالب، جس پر کوئی غالب نہیں۔" }
+    hi: { t: या अज़ीज़, m: "ऐ ग़ालिब, जिस पर कोई ग़ालिब नहीं।" }
+  munim:
+    ar: "يَا مُنْعِمُ"
+    en: { t: Ya Mun‘im, m: "O Giver of every gift." }
+    ur: { t: یا منعم, m: "اے ہر نعمت دینے والے۔" }
+    hi: { t: या मुनइम, m: "ऐ हर नेमत देने वाले।" }
+  istighfar:
+    ar: "أَسْتَغْفِرُ اللّٰهَ الَّذِي لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ"
+    en: { t: Istighfar-e-Tariqat, r: "Astaghfirullahal-lazi la ilaha illa huwal hayyul qayyumu wa atubu ilayh.", m: "I ask forgiveness of Allah. There is no god but He, the Living, the One who keeps all things standing, and I turn back to Him." }
+    ur: { t: استغفارِ طریقت, m: "میں اللہ سے معافی مانگتا ہوں، جس کے سوا کوئی معبود نہیں، جو زندہ ہے اور سب کو تھامے ہوئے ہے، اور اسی کی طرف لوٹتا ہوں۔" }
+    hi: { t: इस्तिग़फ़ार-ए-तरीक़त, r: "अस्तग़्फ़िरुल्लाहल्लज़ी ला इलाह इल्ला हुवल हय्युल क़य्यूमु व अतूबु इलैह।", m: "मैं अल्लाह से माफ़ी माँगता हूँ, जिसके सिवा कोई माबूद नहीं, जो ज़िंदा है और सबको थामे हुए है, और उसी की तरफ़ लौटता हूँ।" }
+  hawla:
+    ar: "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ"
+    en: { t: "Bismillah and La hawla", r: "Bismillahir rahmanir rahim, la hawla wa la quwwata illa billahil ‘aliyyil ‘azim.", m: "In the name of Allah, the Merciful, the Kind. There is no strength and no power except through Allah, the High, the Great." }
+    ur: { t: بسم اللہ اور لا حول, m: "اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے۔ نہ کوئی طاقت ہے نہ قوت مگر اللہ سے، جو بلند اور عظمت والا ہے۔" }
+    hi: { t: बिस्मिल्लाह और ला हौल, r: "बिस्मिल्लाहिर्रहमानिर्रहीम, ला हौल व ला क़ुव्वत इल्ला बिल्लाहिल अलिय्यिल अज़ीम।", m: "अल्लाह के नाम से जो बड़ा मेहरबान निहायत रहम वाला है। न कोई ताक़त है न क़ुव्वत मगर अल्लाह से, जो बुलंद और अज़मत वाला है।" }
+  wahhab:
+    ar: "يَا عَزِيزُ يَا وَهَّابُ يَا مُنْعِمُ"
+    en: { t: "Ya Aziz, Ya Wahhab, Ya Mun‘im", m: "O Mighty One, O You who give without a price, O Giver of every gift." }
+    ur: { t: یا عزیز یا وہاب یا منعم, m: "اے غالب، اے بے عوض عطا کرنے والے، اے ہر نعمت دینے والے۔" }
+    hi: { t: "या अज़ीज़, या वह्हाब, या मुनइम", m: "ऐ ग़ालिब, ऐ बेबदल अता करने वाले, ऐ हर नेमत देने वाले।" }
+  sabir:
+    ar: "يَا صَابِرُ يَا حَافِظُ"
+    en: { t: "Ya Sabir, Ya Hafiz", m: "O Patient One, O Protector." }
+    ur: { t: یا صابر یا حافظ, m: "اے صبر والے، اے حفاظت کرنے والے۔" }
+    hi: { t: "या साबिर, या हाफ़िज़", m: "ऐ सब्र वाले, ऐ हिफ़ाज़त करने वाले।" }
+  shijra:
+    en: { t: The Shijra of the silsila, m: "Our Chishti chain, name by name, from the Prophet ﷺ to your own murshid, read once.", u: /shijra-e-tariqat/, ut: Read the Shijra }
+    ur: { t: سلسلے کا شجرہ, m: "ہمارا چشتی شجرہ، نام بہ نام، حضور ﷺ سے آپ کے مرشد تک، ایک بار۔", u: /ur/shijra-e-tariqat/, ut: شجرہ پڑھیے }
+    hi: { t: सिलसिले का शजरा, m: "हमारा चिश्ती शजरा, नाम ब नाम, हुज़ूर ﷺ से आपके मुर्शिद तक, एक बार।", u: /hi/shijra-e-tariqat/, ut: शजरा पढ़िए }
+  shahadat:
+    ar: "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"
+    en: { t: Kalima Shahadat, r: "Ashhadu al-la ilaha illallahu wahdahu la sharika lahu wa ashhadu anna Muhammadan ‘abduhu wa rasuluh.", m: "I bear witness that there is no god but Allah. He is One, and nothing is His partner. And I bear witness that Muhammad ﷺ is His servant and His Messenger." }
+    ur: { t: کلمۂ شہادت, m: "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اور گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں۔" }
+    hi: { t: कलिमा शहादत, r: "अश्हदु अल्ला इलाह इल्लल्लाहु वह्दहू ला शरीक लहू व अश्हदु अन्न मुहम्मदन अब्दुहू व रसूलुह।", m: "मैं गवाही देता हूँ कि अल्लाह के सिवा कोई माबूद नहीं, वह अकेला है, उसका कोई शरीक नहीं, और गवाही देता हूँ कि मुहम्मद ﷺ उसके बंदे और रसूल हैं।" }
+  fazkuruni:
+    q: "2:152"
+    en: { t: Fazkuruni azkurkum, r: "Fazkuruni azkurkum washkuru li wa la takfurun.", m: "Remember Me, and I will remember you. Thank Me, and do not deny Me. The whole of zikr stands on this promise." }
+    ur: { t: فاذکرونی اذکرکم, m: "تم مجھے یاد کرو، میں تمہیں یاد کروں گا۔ میرا شکر کرو اور ناشکری نہ کرو۔ سارا ذکر اسی وعدے پر کھڑا ہے۔" }
+    hi: { t: फ़ज़्कुरूनी अज़्कुर्कुम, r: "फ़ज़्कुरूनी अज़्कुर्कुम वश्कुरू ली व ला तक्फ़ुरून।", m: "तुम मुझे याद करो, मैं तुम्हें याद करूँगा। मेरा शुक्र करो और नाशुक्री न करो। सारा ज़िक्र इसी वादे पर खड़ा है।" }
+  nafi:
+    ar: "لَا إِلٰهَ إِلَّا اللّٰهُ"
+    en: { t: La ilaha illallah, m: "Bow towards the left knee with La. Draw ilaha up to the right shoulder. Let illallah fall on the heart." }
+    ur: { t: لا الٰہ الا اللہ, m: "لا کے ساتھ بائیں گھٹنے کی طرف جھکیے، الٰہ کو کھینچ کر دائیں کندھے تک لائیے، اور الا اللہ کی ضرب دل پر لگائیے۔" }
+    hi: { t: ला इलाह इल्लल्लाह, m: "ला के साथ बाएँ घुटने की तरफ़ झुकिए, इलाह को खींचकर दाएँ कंधे तक लाइए, और इल्लल्लाह की ज़र्ब दिल पर लगाइए।" }
+  isbat:
+    ar: "إِلَّا اللّٰهُ"
+    en: { t: Illallah, m: "Only Allah. It falls on the heart again and again without a gap, two to each bead." }
+    ur: { t: الا اللہ, m: "صرف اللہ۔ اس کی ضرب لگاتار دل پر پڑتی ہے، ہر دانے پر دو بار۔" }
+    hi: { t: इल्लल्लाह, m: "सिर्फ़ अल्लाह। इसकी ज़र्ब लगातार दिल पर पड़ती है, हर दाने पर दो बार।" }
+  ism:
+    ar: "اَللّٰهُ اَللّٰه"
+    en: { t: "Allahu Allah", m: "His own Name and nothing else, on the heart and on the ruh. Your murshid shows you the place of each." }
+    ur: { t: اللہُ اللہ, m: "صرف اس کا اپنا نام، قلب پر اور لطیفۂ روح پر۔ دونوں کی جگہ آپ کا مرشد بتائے گا۔" }
+    hi: { t: अल्लाहु अल्लाह, m: "सिर्फ़ उसका अपना नाम, क़ल्ब पर और लतीफ़ा-ए-रूह पर। दोनों की जगह आपका मुर्शिद बताएगा।" }
+times:
+  - id: fajr
+    en: Fajr
+    ur: فجر
+    hi: फ़ज्र
+    g:
+      - { en: Between the sunnah and the fard, ur: سنتوں اور فرض کے درمیان, hi: सुन्नतों और फ़र्ज़ के दरमियान, l: [{ x: durood, n: 11 }, { x: fatiha, n: 41 }, { x: durood, n: 11 }] }
+      - { en: After the prayer, ur: نماز کے بعد, hi: नमाज़ के बाद, l: [{ x: ibrahimi, n: 33 }, { x: kalima, n: 100 }, { x: durood, n: 100 }, { x: razzaq, n: 100 }, { x: qadiri, n: 1 }] }
+  - id: zuhr
+    en: Zuhr
+    ur: ظہر
+    hi: ज़ुह्र
+    g:
+      - { en: After the prayer, ur: نماز کے بعد, hi: नमाज़ के बाद, l: [{ x: nasr, n: 21 }, { x: kalima, n: 100 }, { x: durood, n: 100 }] }
+  - id: asr
+    en: Asr
+    ur: عصر
+    hi: अस्र
+    g:
+      - { en: After the prayer, ur: نماز کے بعد, hi: नमाज़ के बाद, l: [{ x: kalima, n: 100 }, { x: durood, n: 100 }, { x: tamjid, n: 200 }] }
+  - id: maghrib
+    en: Maghrib
+    ur: مغرب
+    hi: मग़रिब
+    g:
+      - { en: After the prayer, ur: نماز کے بعد, hi: नमाज़ के बाद, l: [{ x: kalima, n: 100 }, { x: durood, n: 100 }, { x: karima, n: 200 }, { x: aziz, n: 100 }, { x: munim, n: 200 }] }
+  - id: isha
+    en: Isha
+    ur: عشاء
+    hi: इशा
+    g:
+      - { en: After the prayer, ur: نماز کے بعد, hi: नमाज़ के बाद, l: [{ x: kalima, n: 100 }, { x: durood, n: 100 }, { x: istighfar, n: 100 }, { x: hawla, n: 100 }, { x: razzaq, n: 100 }, { x: wahhab, n: 200 }, { x: sabir, n: 200 }, { x: shijra, n: 1 }] }
+  - id: sleep
+    en: Before sleep
+    ur: سونے سے پہلے
+    hi: सोने से पहले
+    g:
+      - { en: "Slowly, with the heart present", ur: "آہستہ آہستہ، دل کو حاضر رکھ کر", hi: "आहिस्ता-आहिस्ता, दिल को हाज़िर रखकर", l: [{ x: durood, n: 500 }] }
+tasbih:
+  - { en: To begin, ur: شروع میں, hi: शुरू में, l: [{ x: istighfar, n: 3 }, { x: durood, n: 3 }, { x: kalima, n: 3 }, { x: fazkuruni, n: 1 }, { x: kalima, n: 3 }, { x: shahadat, n: 1 }] }
+  - { en: Two tasbih, ur: دو تسبیح, hi: दो तस्बीह, l: [{ x: nafi, n: 200 }, { x: kalima, n: 3 }, { x: shahadat, n: 1 }] }
+  - { en: Four tasbih, ur: چار تسبیح, hi: चार तस्बीह, l: [{ x: isbat, n: 400 }, { x: kalima, n: 3 }, { x: shahadat, n: 1 }] }
+  - { en: Six tasbih, ur: چھ تسبیح, hi: छह तस्बीह, l: [{ x: ism, n: 600 }] }
+en:
+  tabs: Which prayer is it?
+  list_h: The whole day on one sheet
+  list_p: Touch a line and it opens in the counter. You can also print this sheet and keep it in your prayer book.
+  words_h: The words and what they mean
+  words_p: Sixteen texts make up the whole day. Learn one this week, and another when that one has settled.
+  end_h: Complete
+  end: The awrad of this prayer are complete. May Allah accept them. Now make dua, and ask for someone else first.
+  end_t: The twelve tasbih are complete. May Allah accept them. Do not get up yet. Sit in silence for a few minutes.
+  again: Start this again
+  saved: Your count is kept on this device only. It starts again each day.
+ur:
+  tabs: کون سی نماز کا وقت ہے؟
+  list_h: پورا دن ایک صفحے پر
+  list_p: کسی سطر کو چھوئیے تو وہ گنتی کے لیے کھل جائے گی۔ یہ صفحہ چھاپ کر اپنے پاس بھی رکھ سکتے ہیں۔
+  words_h: کلمات اور ان کے معنی
+  words_p: پورے دن میں یہی سولہ چیزیں پڑھی جاتی ہیں۔ اس ہفتے ایک یاد کیجیے، وہ پختہ ہو جائے تو دوسری۔
+  end_h: مکمل ہوا
+  end: اس نماز کے اوراد مکمل ہوئے۔ اللہ قبول فرمائے۔ اب دعا کیجیے، اور پہلے کسی اور کے لیے مانگیے۔
+  end_t: بارہ تسبیح مکمل ہوئیں۔ اللہ قبول فرمائے۔ ابھی نہ اٹھیے، چند منٹ خاموش بیٹھیے۔
+  again: پھر سے شروع
+  saved: گنتی صرف آپ کے فون میں محفوظ رہتی ہے اور ہر روز نئے سرے سے شروع ہوتی ہے۔
+hi:
+  tabs: किस नमाज़ का वक़्त है?
+  list_h: पूरा दिन एक सफ़हे पर
+  list_p: किसी सतर को छुइए तो वह गिनती के लिए खुल जाएगी। यह सफ़हा छापकर अपने पास भी रख सकते हैं।
+  words_h: कलिमात और उनके मानी
+  words_p: पूरे दिन में यही सोलह चीज़ें पढ़ी जाती हैं। इस हफ़्ते एक याद कीजिए, वह पक्की हो जाए तो दूसरी।
+  end_h: मुकम्मल हुआ
+  end: इस नमाज़ के औराद मुकम्मल हुए। अल्लाह क़ुबूल फ़रमाए। अब दुआ कीजिए, और पहले किसी और के लिए माँगिए।
+  end_t: बारह तस्बीह मुकम्मल हुईं। अल्लाह क़ुबूल फ़रमाए। अभी न उठिए, कुछ मिनट ख़ामोश बैठिए।
+  again: फिर से शुरू
+  saved: गिनती सिर्फ़ आपके फ़ोन में महफ़ूज़ रहती है और हर रोज़ नए सिरे से शुरू होती है।
