@@ -108,6 +108,7 @@ html:not(.js) .has>button::after{display:none}
 .phead-in{display:flex;justify-content:space-between;align-items:center;gap:2rem 3rem;margin-top:2rem}
 .phead h1{font-size:clamp(2.3rem,5.2vw,3.9rem);letter-spacing:-.012em;max-width:17ch}
 .lead,.big{text-wrap:pretty}
+strong em,b i,b em{font-weight:400}
 .lead{font-size:clamp(1.15rem,1.6vw,1.35rem);line-height:1.55;max-width:38em;margin:1.1rem 0 0;color:#e6dcc3}
 .term{text-wrap:balance;color:var(--gold);font-size:clamp(2rem,5vw,3.7rem);margin:0;flex:0 1 auto;text-align:center;line-height:1.5}
 .term[lang=ur]{font-size:clamp(1.5rem,3.2vw,2.5rem);line-height:2.3;max-width:13em}

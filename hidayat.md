@@ -11,7 +11,7 @@ crumbs: [{ t: Zikr, u: /zikr/ }, { t: Hidayat, u: /hidayat/ }]
 alt: { en: /hidayat/, ur: /ur/hidayat/, hi: /hi/hidayat/ }
 answer_h: What is a murid asked to do?
 answer: Three things. Keep the prayer and the other duties of the Sharia. Be good to people, and begin at home. Remember Allah every day with the words that your murshid gives you. Zikr without the first two is like a lamp without oil.
-more: [{ t: "Awrad after each prayer, with a counter", u: /awrad/ }, { t: "Bara Tasbih: the twelve tasbih", u: /bara-tasbih/ }, { t: "Read the Shijra, every name", u: /shijra-chishtiya/ }, { t: "Bay‘at: giving your hand", u: /bayat/ }]
+more: [{ t: "Awrad after each prayer, with a counter", u: /awrad/ }, { t: "Bara Tasbih: the twelve tasbih", u: /bara-tasbih/ }, { t: "Read the Shijra, every name", u: /shijra-chishtiya/ }, { t: "Bay‘at: giving your hand", u: /bayat/ }, { t: "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", u: /shariat-tariqat-marifat-haqiqat/ }]
 day:
   - { t: Before dawn, s: "Tahajjud, two by two. Then dua, and zikr while the house is asleep.", u: "#night" }
   - { t: Fajr, s: "The awrad of the morning, while the heart is still fresh.", u: /awrad/#fajr }

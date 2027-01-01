@@ -9,9 +9,9 @@ This website has no accounts, no advertising, no analytics and no cookies of its
 
 **Hosting.** The website is hosted on GitHub Pages. Like any host, GitHub may record technical information such as an IP address for security.
 
-**Contact form.** The form prepares a message and opens WhatsApp. We do not store what you type. If you send the message, WhatsApp's own terms apply.
+**Contact and dua.** The form prepares a message and opens WhatsApp. The website does not store what you type. If you send the message, WhatsApp's own terms apply, and it is read by Syed Adil Ali Chishti.
 
-**Daily practice.** The counter on the Daily Practice page keeps its count in your own browser. It is never sent to us, and you can clear it with your browser data.
+**Counters.** Daily Practice, Khatm-e-Khwajgan, the awrad and the twelve tasbih remember your place in your own browser. It is never sent to us, and you can clear it with your browser data.
 
 **Search.** Search runs inside your browser. What you search for is not sent to us.
 

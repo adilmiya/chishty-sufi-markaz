@@ -16,7 +16,7 @@ refs: ["kashf", "qushayri", "ihya", "schimmel"]
 reviewed: "2026-12-29"
 subject: "Understanding Sufi spirituality"
 crumbs: [{"t": "Knowledge & Ma’rifat", "u": "/knowledge/"}, {"t": "Tasawwuf", "u": "/knowledge/tasawwuf/"}]
-more: [{"t": "Chishti philosophy and discipline", "u": "/knowledge/chishti-philosophy/"}, {"t": "Ma’rifatullah: recognition of Allah", "u": "/knowledge/marifatullah/"}, {"t": "The Chishti Tariqat", "u": "/chishti-tariqat/"}]
+more: [{"t": "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", "u": "/shariat-tariqat-marifat-haqiqat/"}, {"t": "Chishti philosophy and discipline", "u": "/knowledge/chishti-philosophy/"}, {"t": "Ma’rifatullah: recognition of Allah", "u": "/knowledge/marifatullah/"}, {"t": "The Chishti Tariqat", "u": "/chishti-tariqat/"}]
 ---
 {% include quran.html ref="87:14" %}
 

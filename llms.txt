@@ -14,16 +14,17 @@ sitemap: false
 ## Khwaja Gharib Nawaz and Ajmer Sharif
 Also written Khwaja Garib Nawaz. His name is Khwaja Moinuddin (Muinuddin) Hasan Chishti, Sultan-ul-Hind.
 {% for p in site.html_pages %}{% if p.section == 'khwaja' and p.lang == 'en' %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
-{% endif %}{% endfor %}{% assign want = '/khadims-of-ajmer/,/welcome/,/calendar/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% assign want = '/khadims-of-ajmer/,/welcome/,/chhati-sharif/,/calendar/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
 {% endif %}{% endfor %}{% endfor %}
 ## Zikr
-{% assign want = '/zikr/,/khatm-e-khwajgan/,/daily/,/lamp/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% assign want = '/zikr/,/awrad/,/khatm-e-khwajgan/,/bara-tasbih/,/hidayat/,/daily/,/lamp/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
 {% endif %}{% endfor %}{% endfor %}
 ## Silsila and murshid
-{% assign want = '/silsila/,/murshid/,/bayat/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% assign want = '/silsila/,/murshid/,/bayat/,/shijra-chishtiya/,/manqabat/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
 {% endif %}{% endfor %}{% endfor %}
 ## The Chishti path
-{% for p in site.html_pages %}{% if p.section == 'tariqat-intro' %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% assign want = '/shariat-tariqat-marifat-haqiqat/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% endfor %}{% for p in site.html_pages %}{% if p.section == 'tariqat-intro' %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
 {% endif %}{% endfor %}{% assign kk = site.knowledge | sort: 'order' %}{% for k in kk %}- [{{ k.title }}: {{ k.subtitle }}]({{ k.url | absolute_url }}): {{ k.answer }}
 {% endfor %}
 ## Lineage and heritage
@@ -32,7 +33,7 @@ Also written Khwaja Garib Nawaz. His name is Khwaja Moinuddin (Muinuddin) Hasan 
 - [Our Nisbat]({{ '/our-nisbat/' | absolute_url }}): By blood, by Tariqat, by khidmat and by love.
 
 ## For the seeker
-{% assign want = '/begin/,/heart/,/sayings/,/stories/,/words/,/sawal-jawab/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% assign want = '/dua/,/begin/,/heart/,/sayings/,/stories/,/words/,/sawal-jawab/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
 {% endif %}{% endfor %}{% endfor %}
 ## Library
 {% for a in site.library %}- [{{ a.title }}]({{ a.url | absolute_url }}): {{ a.answer }}

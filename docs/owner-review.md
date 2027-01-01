@@ -35,7 +35,7 @@
 ## Translations
 
 - Urdu and Hindi pages need a reader fluent in religious Urdu.
-- Qur'an translations: Saheeh International (English), Jalandhri (Urdu), Khan and Nadwi (Hindi). Another translation can be chosen.
+- Qur'an translations: Saheeh International (English), Jalandhri (Urdu), Farooq Khan and Ahmed (Hindi; about twenty verses from Khan and Nadwi). Another translation can be chosen.
 
 ## Welcome when available
 

@@ -10,7 +10,7 @@ crumbs: [{ t: Chishti Tariqat, u: /chishti-tariqat/ }]
 answer_h: What is the Chishti Tariqat?
 answer: The Chishti Tariqat, or Chishtiyya, is a Sufi order named after the town of Chisht near Herat, in present-day Afghanistan. Khwaja Abu Ishaq Shami taught there in the tenth century, and Khwaja Moinuddin Chishti brought the order to India. It is known for love of Allah, service to people, simplicity, remembrance and sama.
 refs: [siyar-awliya, bowering, ernst, nizami1961]
-more: [{ t: "What is a silsila?", u: /silsila/ }, { t: "Practices of the Chishti path", u: /chishti-tariqat/practices/ }, { t: "Shijra-e-Tariqat", u: /shijra-e-tariqat/ }, { t: "Chishti philosophy", u: /knowledge/chishti-philosophy/ }]
+more: [{ t: "What is a silsila?", u: /silsila/ }, { t: "Practices of the Chishti path", u: /chishti-tariqat/practices/ }, { t: "Shijra-e-Tariqat", u: /shijra-e-tariqat/ }, { t: "Chishti philosophy", u: /knowledge/chishti-philosophy/ }, { t: "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", u: /shariat-tariqat-marifat-haqiqat/ }]
 reviewed: "2026-12-29"
 ---
 ## Three words

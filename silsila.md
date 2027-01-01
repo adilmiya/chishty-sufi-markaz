@@ -11,7 +11,7 @@ crumbs: [{ t: What Is a Silsila?, u: /silsila/ }]
 alt: { en: /silsila/, ur: /ur/silsila/, hi: /hi/silsila/ }
 answer_h: What does silsila mean?
 answer: Silsila is an Arabic word for a chain. In Tasawwuf it is the line of masters through whom a Sufi path has been handed down. Each one was taught by the one before him and given permission to teach, back to the Prophet Muhammad ﷺ. The Chishti silsila is one of these chains. Khwaja Gharib Nawaz brought it to Hindustan.
-more: [{ t: "Our Shijra-e-Tariqat, every name", u: /shijra-e-tariqat/ }, { t: "How to find a true murshid", u: /murshid/ }, { t: "The Chishti Tariqat: its history and its way", u: /chishti-tariqat/ }, { t: "The words of the path, in plain language", u: /words/ }]
+more: [{ t: "Our Shijra-e-Tariqat, every name", u: /shijra-e-tariqat/ }, { t: "How to find a true murshid", u: /murshid/ }, { t: "The Chishti Tariqat: its history and its way", u: /chishti-tariqat/ }, { t: "The words of the path, in plain language", u: /words/ }, { t: "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", u: /shariat-tariqat-marifat-haqiqat/ }]
 qa:
   - { q: How many Sufi silsilas are there?, a: "Many, across the Muslim world. In India and Pakistan four are the best known: Chishti, Qadiri, Suhrawardi and Naqshbandi." }
   - { q: Which silsila did Khwaja Gharib Nawaz belong to?, a: "The Chishti silsila. His murshid was Khwaja Usman Harooni. He brought the silsila to India, and for this reason many people think that he founded it. In his time it was already more than two hundred years old." }

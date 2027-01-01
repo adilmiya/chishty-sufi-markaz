@@ -8,7 +8,7 @@ crumbs: [{ t: Chishti Tariqat, u: /chishti-tariqat/ }, { t: Practices of the Pat
 answer_h: What are the main Chishti practices?
 answer: The main practices are the obligatory worship of Islam, bay‘at (the pledge to a shaykh), spoken and silent dhikr, guarding of the breath, muraqaba (watchful stillness), periods of retreat, sama (listening to sacred poetry) and service to people. The breathing and retreat practices are taught only by a qualified shaykh.
 refs: [ernst, bowering, awarif, fawaid]
-more: [{ t: "Dhikrullah: remembrance of Allah", u: /knowledge/dhikrullah/ }, { t: "Adab-e-Tariqat: etiquette", u: /knowledge/adab-e-tariqat/ }, { t: "Sama in the Chishti tradition", u: /library/sama-in-the-chishti-tradition/ }]
+more: [{ t: "Dhikrullah: remembrance of Allah", u: /knowledge/dhikrullah/ }, { t: "Adab-e-Tariqat: etiquette", u: /knowledge/adab-e-tariqat/ }, { t: "Sama in the Chishti tradition", u: /library/sama-in-the-chishti-tradition/ }, { t: "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", u: /shariat-tariqat-marifat-haqiqat/ }]
 reviewed: "2026-12-29"
 ---
 ## The foundation

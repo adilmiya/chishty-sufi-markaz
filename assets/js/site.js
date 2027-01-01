@@ -82,7 +82,7 @@ if(lib){
 var sf=$('[data-search]');
 if(sf){
   var out=$('[data-results]'),c2=$('[data-count]'),box=$('input',sf),idx=null;
-  var same='gharib garib gareeb ghareeb|khwaja khawaja khaja|nawaz navaz|moinuddin muinuddin moeenuddin mueenuddin moin-ud-din|chishti chishty chisti chishtiya|zikr dhikr zikar zikir jikr|pir peer|murshid murshad shaykh sheikh|khatm khatam khatme|khwajgan khwajagan khawajgan|durood darood durud darud|bayat baiat bait baiyat|silsila silsilah|shijra shajra shijrah|qawwali qawali|fatiha fateha|dargah darga|chhati chatti chhatti chhathi|muraqaba meditation|sabir sabri|awliya auliya aulia|love mohabbat ishq|pehchan pehchaan pahchan|peace sukoon'.split('|').map(function(g){return g.split(' ')});
+  var same='gharib garib gareeb ghareeb|khwaja khawaja khaja|nawaz navaz|moinuddin muinuddin moeenuddin mueenuddin moin-ud-din|chishti chishty chisti chishtiya|zikr dhikr zikar zikir jikr|pir peer|murshid murshad shaykh sheikh|khatm khatam khatme|khwajgan khwajagan khawajgan|durood darood durud darud|bayat baiat bait baiyat|silsila silsilah|shijra shajra shijrah|qawwali qawali|fatiha fateha|dargah darga|chhati chatti chhatti chhathi|muraqaba meditation|sabir sabri|awliya auliya aulia|love mohabbat ishq|pehchan pehchaan pahchan|peace sukoon|awrad aurad wazifa wazaif wird vazifa|tasbih tasbeeh tasbeh|tahajjud tahajud tahajjut|shariat sharia shariah shariyat|haqiqat haqiqa haqeeqat hakikat|marifat marifa maarifat maarfat irfan|khadim khaddam khadims khuddam|mureed murid|quran koran|salah salat namaz prayer|dua duaa duain|manqabat naat qasida|hidayat hidayah|gaddi gadi|nashin nasheen nashi|sajjada sajjadah|urs uras'.split('|').map(function(g){return g.split(' ')});
   var show=function(){
     var raw=box.value.trim(),w=fold(raw).split(/[\s?.,!؟،।]+/).filter(Boolean).map(function(x){return same.filter(function(g){return g.indexOf(x)>-1})[0]||[x]});out.textContent='';
     if(!w.length){c2.textContent='';return}
@@ -145,7 +145,7 @@ if(hf&&$('[data-hijri],[data-next],[data-chhati],[data-next-chhati]')){
     $('b',e).textContent=greg(n,{weekday:'long',year:'numeric'});$('em',e).textContent='6 '+hm[h.month-1]+' '+h.year;
   });
   $$('[data-chhati]').forEach(function(ol){
-    for(var n=today,c=0;c<12;n++){var h=hij(n);if(h.day===6){c++;var li=d.createElement('li'),b=d.createElement('b'),t=d.createElement('span');b.textContent=greg(n,{year:'numeric'});t.textContent='6 '+hm[h.month-1]+(h.month===7?' \u00b7 Urs':'');li.appendChild(b);li.appendChild(t);ol.appendChild(li)}}
+    for(var n=today,c=0;c<12;n++){var h=hij(n);if(h.day===6){c++;var li=d.createElement('li'),b=d.createElement('b'),t=d.createElement('span');b.textContent=greg(n,{year:'numeric'});t.textContent='6 '+hm[h.month-1]+(h.month===7?' \u00b7 '+({ur:'عرس',hi:'उर्स'}[lang]||'Urs'):'');li.appendChild(b);li.appendChild(t);ol.appendChild(li)}}
   });
 }
 

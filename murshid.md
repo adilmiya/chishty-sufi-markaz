@@ -11,7 +11,7 @@ crumbs: [{ t: Begin the Path, u: /begin/ }, { t: Finding a Murshid, u: /murshid/
 alt: { en: /murshid/, ur: /ur/murshid/, hi: /hi/murshid/ }
 answer_h: What is a murshid?
 answer: A murshid, also called a pir or shaykh, is a guide who has walked the Sufi path under a guide of his own and was given permission to lead others. He does not stand between you and Allah. He holds the light while you walk.
-more: [{ t: "Bay‘at: giving your hand", u: /bayat/ }, { t: "The Shijra-e-Tariqat, every name", u: /shijra-e-tariqat/ }, { t: "Begin the path: seven steps", u: /begin/ }, { t: "Sohbat-e-Mashaikh: the company of the masters", u: /knowledge/sohbat-e-mashaikh/ }]
+more: [{ t: "Bay‘at: giving your hand", u: /bayat/ }, { t: "The Shijra-e-Tariqat, every name", u: /shijra-e-tariqat/ }, { t: "Begin the path: seven steps", u: /begin/ }, { t: "Sohbat-e-Mashaikh: the company of the masters", u: /knowledge/sohbat-e-mashaikh/ }, { t: "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", u: /shariat-tariqat-marifat-haqiqat/ }]
 qa:
   - { q: Is it compulsory to have a pir?, a: "No. The prayer, the fast, zikr and the love of Allah are open to everyone. A murshid is a help on the inner journey, as a teacher is a help in any difficult work." }
   - { q: What is the difference between a pir and a murshid?, a: "In everyday speech there is none. Pir is a Persian word for an elder. Murshid is an Arabic word for one who shows the right way. Shaykh is used in the same sense." }

@@ -11,7 +11,7 @@ crumbs: [{ t: Zikr, u: /zikr/ }]
 alt: { en: /zikr/, ur: /ur/zikr/, hi: /hi/zikr/ }
 answer_h: What is zikr?
 answer: Zikr (also written dhikr) means remembrance. It is to keep Allah in mind by repeating His names and words, first with the tongue and, with time, with the heart. The Qur’an asks for it morning and evening, and every Sufi path is built on it.
-more: [{ t: "Daily practice, with a counter", u: /daily/ }, { t: "Khatm-e-Khwajgan: the remembrance of the circle", u: /khatm-e-khwajgan/ }, { t: "Sit by the Lamp: a few quiet minutes for any faith", u: /lamp/ }, { t: "Dhikrullah in the Qur’an and Hadith", u: /knowledge/dhikrullah/ }]
+more: [{ t: "Daily practice, with a counter", u: /daily/ }, { t: "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", u: /shariat-tariqat-marifat-haqiqat/ }, { t: "Sit by the Lamp: a few quiet minutes for any faith", u: /lamp/ }, { t: "Dhikrullah in the Qur’an and Hadith", u: /knowledge/dhikrullah/ }]
 qa:
   - { q: How many times should I recite?, a: "The number is there to keep you regular. A hundred is common because it is easy to remember. A small number that you never miss is better than a large number that you read once." }
   - { q: What is the best time for zikr?, a: "After Fajr and before sleep are the times the masters loved most. The best time for you is the one you will really keep." }
@@ -51,6 +51,18 @@ Nobody starts at the bottom. You begin on the surface, and with time the remembr
 These are open to everyone. Choose one, and keep it for forty days before you think of adding another.
 
 {% include first-words.html %}
+
+{: #silsila}
+## The remembrance of our silsila
+
+When the first words have settled in you, this is what the murids of our silsila keep. You may read it too. Where a step needs a murshid, the page says so.
+
+<ul class="chapters">
+<li><a href="{{ '/awrad/' | relative_url }}"><b>Awrad after each prayer</b><span>A short reading after each of the five prayers, and one for the night, counted for you.</span></a></li>
+<li><a href="{{ '/khatm-e-khwajgan/' | relative_url }}"><b>Khatm-e-Khwajgan</b><span>The remembrance that a circle reads together, line by line.</span></a></li>
+<li><a href="{{ '/bara-tasbih/' | relative_url }}"><b>The Twelve Tasbih</b><span>The zikr aloud of the Chishtis, step by step.</span></a></li>
+<li><a href="{{ '/hidayat/' | relative_url }}"><b>Hidayat</b><span>What a murid is asked to keep, from the first prayer to the last hour of the night.</span></a></li>
+</ul>
 
 ## Aloud or in silence?
 

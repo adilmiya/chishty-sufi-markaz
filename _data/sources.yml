@@ -19,6 +19,6 @@ bowering: { a: "Gerhard Böwering", t: "Češtīya", d: "Encyclopaedia Iranica",
 schimmel: { a: "Annemarie Schimmel", t: "Mystical Dimensions of Islam", d: "Chapel Hill: University of North Carolina Press, 1975", g: modern, n: "A standard introduction to Sufi thought and poetry." }
 quran-sahih: { a: "Saheeh International (trans.)", t: "The Qur’an: English Meanings", d: "English translation used on this site", g: scripture, n: "Arabic text from the Tanzil project." }
 quran-jalandhri: { a: "Fateh Muhammad Jalandhri (trans.)", t: "Urdu translation of the Qur’an", d: "Urdu translation used on this site", g: scripture, n: "" }
-quran-hindi: { a: "Suhel Farooq Khan and Saifur Rahman Nadwi (trans.)", t: "Hindi translation of the Qur’an", d: "Hindi translation used on this site", g: scripture, n: "" }
+quran-hindi: { a: "Muhammad Farooq Khan and Muhammad Ahmed (trans.)", t: "Hindi translation of the Qur’an", d: "Hindi translation used on this site", g: scripture, n: "A few verses are given in the translation of Suhel Farooq Khan and Saifur Rahman Nadwi." }
 family-nasab: { a: "Family of Syed Adil Ali Chishti", t: "Shajra-e-Nasab", d: "Family genealogy, kept by the family", g: family, n: "Runs from Imam Musa Kazim (A.S.) through Khwaja Fakhruddin Gurdezi to the present generation." }
 family-shijra: { a: "Family of Syed Adil Ali Chishti", t: "Shijra-e-Tariqat Chishtiya Sabiriya Quddusiya", d: "Kept by the family", g: family, n: "The chain of our silsila, from the Prophet ﷺ to our own murshid. It names each master with the day of passing." }
