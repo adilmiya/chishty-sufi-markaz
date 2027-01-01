@@ -4,6 +4,7 @@ layout: default
 {% assign t = site.data.tr[page.lang] %}{% capture pn %}printed_{{ page.lang }}{% endcapture %}{% include pagehead.html %}
 <div class="wrap s-wrap"><div class="prose"><div class="notice"><p>{{ t.notice }}</p></div><div class="answer"><h2>{{ t.tar_q }}</h2><p>{{ t.tar_a }}</p></div><p class="acts"><a class="btn" href="{{ '/' | append: page.lang | append: '/shijra-chishtiya/' | relative_url }}">{{ t.read }}</a></p></div>
 <div class="shijra" data-n-show="{{ page.lang }}">{% assign ls = "root,ours" | split: "," %}{% for l in ls %}<h2 class="s-h">{% if l == 'root' %}{{ t.before }}{% else %}{{ t.after }}{% endif %}</h2>
-<ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == l %}<li class="node plain" id="{{ m.slug_id }}"><a href="{{ m.url | relative_url }}" hreflang="en"><b>{{ m[page.lang] }}</b></a><span class="n-date">{{ m[pn] }}</span></li>{% endif %}{% endfor %}{% if l == 'ours' %}<li class="node plain key" id="syed-adil-ali-chishti"><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><b>{{ t.me }}</b></a><span class="n-date">{{ t.me_n }}</span></li>{% endif %}</ol>{% endfor %}
+<div class="s-row"><ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == l %}<li class="node plain" id="{{ m.slug_id }}"><a href="{{ m.url | relative_url }}" hreflang="en"><b>{{ m[page.lang] }}</b></a><span class="n-date">{{ m[pn] }}</span></li>{% endif %}{% endfor %}{% if l == 'ours' %}<li class="node plain gen key" id="syed-adil-ali-chishti"><div><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><b>{{ t.me }}</b></a><small>{{ t.me_n }}</small></div></li>{% endif %}</ol>
+{% if l == 'root' %}{% include side.html k="dargah" %}{% else %}{% include side.html k="mur khalifa" %}{% endif %}</div>{% endfor %}
 <p class="s-note">{{ t.ends }}</p></div>
-{% include send.html %}</div>
+<div class="prose">{% include more.html %}</div></div>

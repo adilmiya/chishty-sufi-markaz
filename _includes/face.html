@@ -1,0 +1,6 @@
+{%- comment -%} a portrait shown small. n: picture name in assets/img, h: height of the full picture, alt; tiny: true when it is never wider than 120 px {%- endcomment -%}
+{%- if include.tiny -%}
+<img src="{{ '/assets/img/' | append: include.n | append: '-t.webp' | relative_url }}" width="360" height="468" {% if include.load %}loading="{{ include.load }}"{% else %}loading="lazy"{% endif %} decoding="async" alt="{{ include.alt }}">
+{%- else -%}
+<img src="{{ '/assets/img/' | append: include.n | append: '.webp' | relative_url }}" srcset="{{ '/assets/img/' | append: include.n | append: '-t.webp' | relative_url }} 360w, {{ '/assets/img/' | append: include.n | append: '.webp' | relative_url }} 800w" sizes="(min-width:50rem) 17rem, 32vw" width="800" height="{{ include.h }}" loading="lazy" decoding="async" alt="{{ include.alt }}">
+{%- endif -%}

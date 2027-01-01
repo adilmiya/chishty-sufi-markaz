@@ -36,7 +36,7 @@ Our family has kept this rhythm for generations. This is how a day passes at the
 
 The Urs of Khwaja Gharib Nawaz is held from the first to the sixth of Rajab. The nights are given to dhikr, Qur'an and sama.
 
-<figure class="photo"><img loading="lazy" decoding="async" src="{{ '/assets/img/qawwali.webp' | relative_url }}" width="1400" height="700" alt="Qawwals and listeners seated in the lamplit courtyard of the Dargah at night"><figcaption>Qawwali in the courtyard during the Urs.</figcaption></figure>
+<figure class="photo"><img loading="lazy" decoding="async" src="{{ '/assets/img/qawwali.webp' | relative_url }}" srcset="{{ '/assets/img/qawwali-s.webp' | relative_url }} 720w, {{ '/assets/img/qawwali.webp' | relative_url }} 1400w" sizes="(min-width:50rem) 44rem, 100vw" width="1400" height="700" alt="Qawwals and listeners seated in the lamplit courtyard of the Dargah at night"><figcaption>Qawwali in the courtyard during the Urs.</figcaption></figure>
 
 In the days before it, pilgrims walk to Ajmer from all over Hindustan, and many of them carry flags.
 
@@ -66,4 +66,4 @@ The Islamic calendar follows the moon, so the Urs moves about eleven days earlie
 
 His lovers also remember him on the sixth of every Islamic month. [See the next Chhati Sharif, and how to keep it at home]({{ '/chhati-sharif/' | relative_url }}).
 
-<figure class="photo tall"><img loading="lazy" src="{{ '/assets/img/dargah-night.webp' | relative_url }}" width="1000" height="1500" alt="The illuminated dome of the Dargah at night above a crowd of visitors"><figcaption>The dome of the Dargah illuminated at night.</figcaption></figure>
+<figure class="photo tall"><img loading="lazy" decoding="async" src="{{ '/assets/img/dargah-night.webp' | relative_url }}" srcset="{{ '/assets/img/dargah-night-s.webp' | relative_url }} 720w, {{ '/assets/img/dargah-night.webp' | relative_url }} 1000w" sizes="(min-width:30rem) 24rem, 100vw" width="1000" height="1500" alt="The illuminated dome of the Dargah at night above a crowd of visitors"><figcaption>The dome of the Dargah illuminated at night.</figcaption></figure>

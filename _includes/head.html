@@ -36,6 +36,8 @@
 <meta name="theme-color" content="#0b3329">
 <link rel="icon" href="{{ '/assets/img/logo-32.png' | relative_url }}" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ '/assets/img/logo-180.png' | relative_url }}">
-<link rel="preload" href="{{ '/assets/fonts/eb-garamond-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{% case page.lang %}{% when 'ur' %}{% assign pf = 'noto-nastaliq-urdu-arabic-400-normal' %}{% when 'hi' %}{% assign pf = 'tiro-devanagari-hindi-devanagari-400-normal' %}{% else %}{% assign pf = 'eb-garamond-latin-wght-normal' %}{% endcase -%}
+<link rel="preload" href="{{ '/assets/fonts/' | append: pf | append: '.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"{{ '/' | relative_url }}*"},"eagerness":"moderate"}]}</script>
 {% include schema.html desc=desc %}

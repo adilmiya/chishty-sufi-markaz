@@ -6,8 +6,11 @@ d.documentElement.classList.add('js');
 // what is still below the screen rises gently when you reach it; without this script everything is simply there
 var still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if('IntersectionObserver' in window&&!still){
-  var seen=new IntersectionObserver(function(l){l.forEach(function(x){if(x.isIntersecting){seen.unobserve(x.target);x.target.classList.remove('pre')}})},{rootMargin:'0px 0px -14% 0px'});
-  $$('[data-in]').filter(function(x){return x.getBoundingClientRect().top>innerHeight}).forEach(function(x){x.classList.add('pre');seen.observe(x)});
+  var known=new WeakSet(),seen=new IntersectionObserver(function(l){l.forEach(function(x){
+    var t=x.target,below=!known.has(t)&&x.boundingClientRect.top>innerHeight;known.add(t);
+    if(below)t.classList.add('pre');else if(x.isIntersecting||!t.classList.contains('pre')){seen.unobserve(t);t.classList.remove('pre')}
+  })},{rootMargin:'0px 0px -14% 0px'});
+  $$('[data-in]').forEach(function(x){seen.observe(x)});
 }
 
 // navigation
@@ -18,7 +21,7 @@ function folded(){return burger&&getComputedStyle(burger).display!=='none'}
 $$('.has').forEach(function(li){
   var b=$('button',li);
   function set(o){li.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
-  if(folded()&&b.classList.contains('on'))set(true);
+  if(b.classList.contains('on')&&folded())set(true);
   b.addEventListener('click',function(){set(!li.classList.contains('open'))});
   li.addEventListener('focusout',function(e){if(!folded()&&!li.contains(e.relatedTarget))set(false)});
   d.addEventListener('click',function(e){if(!folded()&&!li.contains(e.target))set(false)});
@@ -189,7 +192,7 @@ if(ka){
     [].forEach.call($('.kh-w',src).children,function(x){var y=x.cloneNode(true);if(y.nodeName==='H3'){y=h=d.createElement('h2');h.textContent=x.textContent}now.appendChild(y)});
     if(a){a=a.cloneNode(true);a.classList.remove('rep');now.insertBefore(a,h.nextSibling)}
     now.classList.toggle('long',src.classList.contains('long'));
-    now.classList.remove('in');void now.offsetWidth;now.classList.add('in');
+    if(now.classList.contains('in')){now.classList.remove('in');void now.offsetWidth}now.classList.add('in');
     st.textContent=st.dataset.step.replace('{a}',k+1).replace('{b}',g.length);
     kth.textContent='';g.forEach(function(x,i){var b=d.createElement('i');b.className=i===k?'at':i<k||done(x)?'on':'';kth.appendChild(b)});
     rows.forEach(function(x){x.classList.toggle('at',x===r)});
@@ -391,7 +394,9 @@ if(wu&&wp&&!wl)fetch(wu).then(function(r){return r.json()}).then(function(list){
   if(tb){
     var li=says[today*17%says.length];
     $('.sy-big p',tb).textContent=$('blockquote p',li).textContent;$('.sy-big figcaption',tb).textContent=$('figcaption',li).textContent;
-    tb.hidden=false;fill(tb,li);
+    tb.hidden=false;
+    if(!('IntersectionObserver' in window))fill(tb,li);
+    else{var near=new IntersectionObserver(function(l){if(l.some(function(x){return x.isIntersecting})){near.disconnect();fill(tb,li)}},{rootMargin:'900px'});near.observe(tb)}
   }
 })();
 })();

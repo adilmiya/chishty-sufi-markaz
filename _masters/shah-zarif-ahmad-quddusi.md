@@ -9,6 +9,8 @@ evidence: "shijra"
 summary: "Chishti Sabiri Quddusi master of Gangoh, and the murshid of Syed Adil Ali Chishti."
 description: "Shah Zarif Ahmad Quddusi of Gangoh (R.A.), Chishti Sabiri Quddusi master and murshid of Syed Adil Ali Chishti. Wisaal: Eid al-Fitr, 21 March 2026."
 died: "1 Shawwal 1447 AH / 21 March 2026"
+printed_ur: "۱ شوال ۱۴۴۷ھ، عید الفطر"
+printed_hi: "1 शव्वाल 1447 हिजरी, ईदुल फ़ित्र"
 photo: /assets/img/shah-zarif-ahmad-quddusi.webp
 photo_alt: "Shah Zarif Ahmad Quddusi in profile, in a jewelled blue cap and a peach kurta"
 image: /assets/img/shah-zarif-ahmad-quddusi.webp

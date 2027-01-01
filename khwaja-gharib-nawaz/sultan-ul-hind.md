@@ -43,7 +43,7 @@ Akbar came to Ajmer again and again, more than once on foot, and gave the great 
 
 They had armies and treasuries, and they came to a man who had owned almost nothing. That is what *Sultan-ul-Hind* means.
 
-<figure class="photo"><img loading="lazy" src="{{ '/assets/img/dargah-1600.webp' | relative_url }}" width="1600" height="900" alt="The white dome and marble entrance of the Dargah of Khwaja Gharib Nawaz at Ajmer"><figcaption>The court of Sultan-ul-Hind, Ajmer Sharif.</figcaption></figure>
+<figure class="photo"><img loading="lazy" decoding="async" src="{{ '/assets/img/dargah-1600.webp' | relative_url }}" srcset="{{ '/assets/img/dargah-800.webp' | relative_url }} 800w, {{ '/assets/img/dargah-1600.webp' | relative_url }} 1600w" sizes="(max-width:800px) 100vw, 44rem" width="1600" height="900" alt="The white dome and marble entrance of the Dargah of Khwaja Gharib Nawaz at Ajmer"><figcaption>The court of Sultan-ul-Hind, Ajmer Sharif.</figcaption></figure>
 
 ## A rank that is still seen
 

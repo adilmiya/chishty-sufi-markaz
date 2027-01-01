@@ -47,7 +47,7 @@ ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
 .top-in{display:flex;align-items:center;gap:1.5rem;min-height:4.75rem;width:min(100% - 2*var(--gap),88rem)}
 .top a,.top button{color:inherit;text-decoration:none}
 .top ul{list-style:none}
-.brand{display:flex;align-items:center;gap:.7rem;font:500 1.3rem/1.1 var(--head);white-space:nowrap}
+.brand{flex:none;display:flex;align-items:center;gap:.7rem;font:500 1.3rem/1.1 var(--head);white-space:nowrap}
 .brand img{border-radius:50%}
 #nav{display:flex;align-items:center;gap:1.4rem;margin-inline-start:auto}
 .nav{display:flex;gap:1.3rem}
@@ -74,7 +74,7 @@ html[lang=hi] .has b{font:400 1.12rem/1.45 Tiro,Gentium,serif}
 .langs a[lang=ur]{font-size:.8rem}
 .langs [aria-current]{color:var(--ivory);box-shadow:inset 0 -1px var(--gold)}
 .burger{display:none;margin-inline-start:auto;background:none;border:1px solid #c8a55a88;padding:.5rem .9rem;min-height:2.75rem;font:inherit;font-size:1rem;cursor:pointer}
-@media(max-width:78rem){
+@media(max-width:79rem){
 .js .burger{display:block}
 .top-in{flex-wrap:wrap}
 #nav{width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:1.25rem;margin:0;max-height:calc(100vh - 5rem);overflow:auto}
@@ -91,17 +91,22 @@ html:not(.js) .has>button::after{display:none}
 .tools{border:0;border-top:1px solid #c8a55a33;padding:1rem 0 0;justify-content:space-between}
 .find span{position:static;width:auto;height:auto;clip-path:none}}
 
-@media(min-width:78.01rem){
+@media(min-width:79.01rem){
 .has>ul{max-height:calc(100vh - 6.5rem);overflow:auto}
 .has.wide>ul{width:37rem;inset-inline:auto -1rem}
 .has.wide.open>ul{display:grid;grid-template-columns:1fr 1fr}
 .has.wide>ul li:nth-child(2){border-top:0}
 .has.wide>ul li:nth-child(even){border-inline-start:1px solid #c8a55a33}}
-@media(min-width:78.01rem) and (max-width:86rem){
+@media(min-width:79.01rem) and (max-width:92rem){
 .top-in,#nav{gap:1.1rem}.nav{gap:1rem}
 .nav>li>a,.nav>li>button{font-size:.96rem}
 .tools{gap:.9rem;padding-inline-start:1rem}
 .brand{font-size:1.2rem}}
+@media(min-width:79.01rem) and (max-width:84rem){
+.top-in,#nav{gap:.9rem}.nav{gap:.85rem}
+.nav>li>a,.nav>li>button{font-size:.93rem}
+.tools{gap:.75rem;padding-inline-start:.85rem}.langs{gap:.7rem}
+.brand{font-size:1.14rem;gap:.55rem}.brand img{width:42px;height:42px}}
 
 /* page head */
 .phead{background:var(--emerald) var(--jali);color:var(--ivory);padding:1.4rem 0 3rem}
@@ -429,7 +434,26 @@ body{font-size:1.08rem}
 html[lang=ur] .gen b,html[lang=ur] .plain b{font-size:1.1rem;line-height:2.3}
 html[lang=ur] .gen small{font-size:.9rem;line-height:2.3}
 @media(max-width:50rem){.fork2{grid-template-columns:1fr}.fork2::after{display:none}}
-.chain+.s-note{margin-top:1.4rem}
+.chain+.s-note,.s-row+.s-note{margin-top:1.4rem}
+.s-wrap .more,.shijra+.measure{margin-top:3.5rem}
+/* the people beside the names */
+.s-side a{display:block;text-decoration:none;color:var(--ink);text-align:center}
+.s-side b{display:block;font:500 1.3rem/1.3 var(--head);margin-top:1rem}
+.s-side small{display:block;font-size:1rem;line-height:1.5;color:var(--goldink)}
+.s-side a:hover b{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1px}
+.s-side .arch{display:block;max-width:15rem;margin-inline:auto}
+.s-side .arch img{aspect-ratio:10/13;object-fit:cover;object-position:top}
+.s-few a{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.1rem;align-items:center;text-align:start}
+.s-few a+a{margin-top:1.3rem}
+.s-few b{margin:0}
+.s-side{margin-top:2.4rem}
+html[lang=ur] .s-side b{font:400 1.1rem/2.2 Nastaliq,Gentium,serif}html[lang=ur] .s-side small{font-size:.92rem;line-height:2.2}
+html[lang=hi] .s-side b{font:400 1.2rem/1.5 Tiro,Gentium,serif}
+@media(min-width:68rem){
+.s-row{display:grid;grid-template-columns:minmax(0,52rem) minmax(0,1fr);gap:clamp(2rem,4vw,4rem)}
+.s-side{position:sticky;top:7.5rem;align-self:start;margin-top:.6rem}
+.s-few{padding-inline-start:1.5rem;border-inline-start:1px solid var(--line)}}
+.text-only .s-side{display:none}
 .two .big+h2{margin-top:2.4rem;margin-bottom:.6rem}.two h2{margin-bottom:1rem}
 html[lang=ur] .big{line-height:2.4;font-size:1.15rem}
 html[lang=hi] .hero h1{max-width:none}
@@ -534,6 +558,7 @@ html[lang=ur] .hero .mihrab figcaption{font-size:.95rem;line-height:2}
 .vl .qar{font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:2.1}
 .vl-t{font-size:clamp(1.15rem,1.6vw,1.35rem);line-height:1.55;margin-bottom:.4rem}
 .vl footer{color:var(--soft);font-size:.98rem}
+.fa{font:400 1.45rem/2.3 Nastaliq,Gentium,serif;color:var(--emerald);margin:0 0 .6rem}
 .act{border-inline-start:2px solid var(--gold);padding-inline-start:1.4rem;margin:1.4rem 0}
 .act h3{font-size:1.2rem;color:var(--goldink);margin:0 0 .3rem}
 .act p{margin:0;font-size:1.15rem;line-height:1.6}
@@ -885,13 +910,16 @@ html[lang=ur] .dua figcaption{line-height:2.2}
 .depths li::before{content:counter(d);position:absolute;inset-inline-start:0;top:.8rem;font:500 1.35rem/1.3 var(--head);color:var(--goldink);font-variant-numeric:lining-nums}
 .depths b,.fw b,.mirrors b{display:block;font:500 1.35rem/1.3 var(--head);color:var(--emerald)}
 .mirrors{display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem 2rem;margin:2.4rem 0 2.8rem}
-.prose .mirrors{margin-inline:calc(50% - min(50vw - var(--gap),32rem))}
+.prose-wrap .mirrors{margin-inline:calc(50% - min(50vw - var(--gap),32rem))}
 .mirrors li{margin:0;line-height:1.5}
 .mirrors i{--m:#6f6a52;display:block;width:4.8rem;aspect-ratio:1;border-radius:50%;border:2px solid var(--gold);margin-bottom:.9rem;background:radial-gradient(circle at 36% 30%,var(--n,#a39c7f),var(--m) 72%)}
 .mirrors li:nth-child(2) i{--m:#968d6b;--n:#c6bd9d}
 .mirrors li:nth-child(3) i{--m:#bfae7f;--n:#e3d8b6}
 .mirrors li:nth-child(4) i{--m:#e3cf95;--n:#fbf2d6}
 .mirrors li:nth-child(5) i{--m:#ffe9a8;--n:#fffdf4;box-shadow:0 0 1.6rem #f0c96a}
+.article .mirrors{grid-template-columns:minmax(0,1fr);gap:1.3rem}
+.article .mirrors li{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:0 1.4rem}
+.article .mirrors i{width:4rem;grid-row:1/3;margin:0}
 .fw{margin:1.5rem 0 2.4rem;border-bottom:1px solid var(--line)}
 .fw li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:.2rem 2rem;align-items:center;border-top:1px solid var(--line);padding:1.1rem 0;margin:0}
 .fw-a{order:2;font-size:clamp(1.7rem,2.6vw,2.05rem);line-height:1.8;color:var(--emerald);margin:0;text-align:start}
@@ -903,7 +931,7 @@ html[lang=hi] :is(.depths b,.fw b,.mirrors b){font:400 1.3rem/1.5 Tiro,Gentium,s
 html[lang=hi] :is(.depths li,.mirrors li,.fw span,.fw em){line-height:1.7}
 @media(max-width:50rem){
 .mirrors{grid-template-columns:minmax(0,1fr);gap:1.1rem}
-.prose .mirrors{margin-inline:0}
+.prose-wrap .mirrors{margin-inline:0}
 .mirrors li{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:0 1.1rem}
 .mirrors i{width:3.4rem;grid-row:1/3;margin:0}}
 @media(max-width:34rem){
@@ -1105,7 +1133,7 @@ html[lang=hi] .sy-big p{font:400 clamp(1.6rem,2.8vw,2.4rem)/1.45 Tiro,Gentium,se
 
 /* silsila: one flame from hand to hand */
 .lights{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2.6rem 0;text-align:center;background:var(--night) var(--jali);padding:2.6rem 1.4rem 2.2rem;margin:1.8rem 0 1.6rem}
-.prose .lights{margin-inline:calc(50% - min(50vw - var(--gap),34rem))}
+.prose-wrap .lights{margin-inline:calc(50% - min(50vw - var(--gap),34rem))}
 .lights li{position:relative;margin:0;padding:0 .55rem;display:flex;flex-direction:column;align-items:center;line-height:1.3}
 .lights li::before{content:"";position:absolute;top:1.1rem;inset-inline:0;border-top:1px solid #c8a55a66}
 .lights li:first-child::before{inset-inline-start:50%}
@@ -1275,7 +1303,16 @@ html[lang=hi] .khd dt{font:400 1.3rem/1.5 Tiro,Gentium,serif}
 html[lang=ur] .gates a>b{font:400 1.3rem/2.1 Nastaliq,Gentium,serif;margin-top:.7rem}
 html[lang=ur] .gates a>span:last-child{line-height:2.1}
 html[lang=hi] .gates a>b{font:400 1.4rem/1.45 Tiro,Gentium,serif}
-@media(max-width:62rem){.khd-in{gap:2rem 3rem}.who-r a{grid-template-columns:4.6rem minmax(0,1fr)}}
+@media(max-width:62rem){.khd-in{gap:2rem 3rem;align-items:start}.who-r a{grid-template-columns:4.6rem minmax(0,1fr)}}
+/* low screens, such as a small laptop: title, he, words and both buttons at once */
+@media(min-width:50.01rem) and (max-height:47rem){
+.home .hero-t{padding:2.1rem 0 2.4rem}
+.home .hero h1{font-size:clamp(2.3rem,4.2vw,3.4rem);max-width:17ch}
+.host{margin-top:1.2rem;padding:.65rem 0}
+.home .hero .lead{margin-top:1rem}
+.home .hero .acts{margin-top:1.3rem}
+.gate{width:min(100%,28rem,77svh - 7rem);margin-top:2.2rem}
+html[lang=hi] .home .hero h1{font-size:clamp(2rem,3.5vw,2.8rem);max-width:none;text-wrap:balance}}
 @media(max-width:50rem){
 .home .hero-in{display:block}
 .gate{width:100vw;height:min(36svh,19rem);aspect-ratio:auto;margin:0 calc(50% - 50vw)}

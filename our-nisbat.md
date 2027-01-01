@@ -44,7 +44,7 @@ In our house it came through **Pir Syed Shaukat Ali Chishty**, who was in the sa
 
 The fourth bond, *Nisbat-e-Ruhani*, belongs to no family. Whoever loves the Khwaja has it, from any country and any faith. It needs no name in a Shijra.
 
-<figure class="photo"><img loading="lazy" src="{{ '/assets/img/deg.webp' | relative_url }}" width="1400" height="1010" alt="Men preparing food in the great deg at the Dargah of Ajmer"><figcaption>Preparing the deg at the Dargah. The food is shared with all who come.</figcaption></figure>
+<figure class="photo"><img loading="lazy" decoding="async" src="{{ '/assets/img/deg.webp' | relative_url }}" srcset="{{ '/assets/img/deg-s.webp' | relative_url }} 720w, {{ '/assets/img/deg.webp' | relative_url }} 1400w" sizes="(min-width:50rem) 44rem, 100vw" width="1400" height="1010" alt="Men preparing food in the great deg at the Dargah of Ajmer"><figcaption>Preparing the deg at the Dargah. The food is shared with all who come.</figcaption></figure>
 
 "To serve the shrine of Khwaja Gharib Nawaz is not merely a duty but a profound spiritual privilege that connects us to the divine through service to humanity." These words stood on the first website of our family, and they are still our reason for this one.
 

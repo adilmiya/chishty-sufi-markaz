@@ -2,6 +2,6 @@
 layout: default
 ---
 {% assign t = site.data.tr[page.lang] %}{% include pagehead.html %}
-<div class="wrap know"><div class="prose"><div class="notice"><p>{{ t.notice }}</p></div>{% assign v = site.data.quran['29:69'] %}<figure class="verse"><blockquote><p lang="ar" dir="rtl" class="qar">{{ v.ar }}</p><p>{{ v[page.lang] }}</p></blockquote><figcaption>29:69</figcaption></figure>
-{% capture road %}/{{ page.lang }}/shariat-tariqat-marifat-haqiqat/{% endcapture %}{% for p in site.html_pages %}{% if p.url == road %}<p><a class="more-l" href="{{ road | relative_url }}">{{ p.title }}</a></p>{% endif %}{% endfor %}</div>
+<div class="wrap know"><div class="prose"><div class="notice"><p>{{ t.notice }}</p></div>{% include verse-l.html ref="29:69" %}
+{% capture road %}/{{ page.lang }}/shariat-tariqat-marifat-haqiqat/{% endcapture %}{% for p in site.html_pages %}{% if p.url == road %}<p>{{ t.road }} <a href="{{ road | relative_url }}">{{ p.title }}</a></p>{% endif %}{% endfor %}</div>
 {% include tr-terms.html %}</div>

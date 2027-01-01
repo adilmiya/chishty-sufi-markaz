@@ -11,9 +11,11 @@ layout: default
 {% include shijra-tools.html %}
 <div class="shijra" data-shijra data-n-show="en">
 <h2 class="s-h">From the Prophet ﷺ to Khwaja Gharib Nawaz</h2>
-<ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'root' %}{% if m.slug_id == 'khwaja-gharib-nawaz' %}{% include master-node.html open=true kids='' %}{% else %}{% include master-node.html kids='' %}{% endif %}{% endif %}{% endfor %}</ol>
+<div class="s-row"><ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'root' %}{% if m.slug_id == 'khwaja-gharib-nawaz' %}{% include master-node.html open=true kids='' %}{% else %}{% include master-node.html kids='' %}{% endif %}{% endif %}{% endfor %}</ol>
+{% include side.html k="dargah" %}</div>
 <h2 class="s-h">From Khwaja Gharib Nawaz to Makhdoom Sabir and Gangoh</h2>
-<ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'ours' %}{% include master-node.html kids='' %}{% endif %}{% endfor %}<li class="node plain gen key" id="syed-adil-ali-chishti"><div><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><b data-n="en" lang="en">Syed Adil Ali Chishti</b><b data-n="ur" lang="ur" dir="rtl">سید عادل علی چشتی</b><b data-n="hi" lang="hi">सैयद आदिल अली चिश्ती</b></a><small>Khalifa of Shah Zarif Ahmad Quddusi (R.A.), with ijazat. Hereditary Khadim and Gaddi Nashin, Dargah Ajmer Sharif</small></div></li></ol>
+<div class="s-row"><ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'ours' %}{% include master-node.html kids='' %}{% endif %}{% endfor %}<li class="node plain gen key" id="syed-adil-ali-chishti"><div><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><b data-n="en" lang="en">Syed Adil Ali Chishti</b><b data-n="ur" lang="ur" dir="rtl">سید عادل علی چشتی</b><b data-n="hi" lang="hi">सैयद आदिल अली चिश्ती</b></a><small>Khalifa of Shah Zarif Ahmad Quddusi (R.A.), with ijazat. Hereditary Khadim and Gaddi Nashin, Dargah Ajmer Sharif</small></div></li></ol>
+{% include side.html k="mur khalifa" %}</div>
 <p class="s-note">Shah Zarif Ahmad Quddusi (R.A.) gave khilafat and ijazat to Syed Adil Ali Chishti on 5 December 2020, the 19th of Rabi al-thani 1442 AH. The path that left Ajmer with Khwaja Qutbuddin has come home to Ajmer.</p>
 <h2 class="s-h">Other branches of the order</h2>
 <p class="s-note">These masters belong to the shared history of the Chishtis. They are not links in the chain above.</p>

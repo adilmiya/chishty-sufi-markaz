@@ -1,0 +1,50 @@
+# People and places shown beside the two Shijras (_includes/side.html)
+dargah:
+  img: dargah-arch-t
+  w: 560
+  h: 716
+  u: /khwaja-gharib-nawaz/
+  tr: true
+  en: { t: Khwaja Gharib Nawaz, s: Ajmer Sharif, a: "The white dome and marble gate of the Dargah of Khwaja Gharib Nawaz" }
+  ur: { t: حضرت خواجہ غریب نوازؒ, s: اجمیر شریف, a: "درگاہ خواجہ غریب نوازؒ کا سفید گنبد اور سنگِ مرمر کا دروازہ" }
+  hi: { t: हज़रत ख़्वाजा ग़रीब नवाज़ (र.अ.), s: अजमेर शरीफ़, a: "दरगाह ख़्वाजा ग़रीब नवाज़ का सफ़ेद गुंबद और संगमरमर का दरवाज़ा" }
+mur:
+  img: shah-zarif-ahmad-quddusi-t
+  w: 360
+  h: 468
+  u: /masters/shah-zarif-ahmad-quddusi/
+  en: { t: Shah Zarif Ahmad Quddusi (R.A.), s: "Murshid, of Gangoh Sharif", a: "Shah Zarif Ahmad Quddusi in profile, in a jewelled blue cap" }
+  ur: { t: شاہ ظریف احمد قدوسیؒ, s: مرشد، گنگوہ شریف, a: "شاہ ظریف احمد قدوسیؒ، جواہرات والی نیلی ٹوپی میں" }
+  hi: { t: शाह ज़रीफ़ अहमद क़ुद्दूसी (र.अ.), s: "मुर्शिद, गंगोह शरीफ़", a: "शाह ज़रीफ़ अहमद क़ुद्दूसी, नगों वाली नीली टोपी में" }
+khalifa:
+  img: syed-adil-ali-chishti-t
+  w: 360
+  h: 468
+  u: /syed-adil-ali-chishti/
+  en: { t: Syed Adil Ali Chishti, s: "His khalifa, with ijazat", a: "Syed Adil Ali Chishti in an embroidered black cap and a saffron scarf" }
+  ur: { t: سید عادل علی چشتی, s: ان کے خلیفہ و مجاز, a: "سید عادل علی چشتی، کڑھائی والی سیاہ ٹوپی اور زعفرانی دوپٹے میں" }
+  hi: { t: सैयद आदिल अली चिश्ती, s: "उनके ख़लीफ़ा, इजाज़त के साथ", a: "सैयद आदिल अली चिश्ती, कढ़ाई वाली काली टोपी और केसरिया दुपट्टे में" }
+dada:
+  img: syed-shaukat-ali-chishty-t
+  w: 360
+  h: 468
+  u: /shijra-e-nasab/syed-shaukat-ali-chishty/
+  en: { t: Pir Syed Shaukat Ali Chishty (R.A.), s: "Grandfather, Sahib-e-Faqr", a: "Pir Syed Shaukat Ali Chishty in a white turban, with a full white beard" }
+  ur: { t: پیر سید شوکت علی چشتیؒ, s: دادا، صاحبِ فقر, a: "پیر سید شوکت علی چشتیؒ، سفید دستار میں" }
+  hi: { t: पीर सैयद शौकत अली चिश्ती (र.अ.), s: "दादा, साहिब-ए-फ़क़्र", a: "पीर सैयद शौकत अली चिश्ती, सफ़ेद दस्तार में" }
+abbu:
+  img: haji-syed-iqbal-ali-chishty-t
+  w: 360
+  h: 468
+  u: /shijra-e-nasab/haji-syed-iqbal-ali-chishty/
+  en: { t: Haji Syed Iqbal Ali Chishty, s: "Father, hereditary Khadim", a: "Haji Syed Iqbal Ali Chishty with a white beard and a tall black cap" }
+  ur: { t: حاجی سید اقبال علی چشتی, s: والد، موروثی خادم, a: "حاجی سید اقبال علی چشتی، سفید داڑھی اور اونچی سیاہ ٹوپی میں" }
+  hi: { t: हाजी सैयद इक़बाल अली चिश्ती, s: "वालिद, मौरूसी ख़ादिम", a: "हाजी सैयद इक़बाल अली चिश्ती, सफ़ेद दाढ़ी और ऊँची काली टोपी में" }
+adil:
+  img: syed-adil-ali-chishti-t
+  w: 360
+  h: 468
+  u: /syed-adil-ali-chishti/
+  en: { t: Syed Adil Ali Chishti, s: Hereditary Khadim and Gaddi Nashin, a: "Syed Adil Ali Chishti in an embroidered black cap and a saffron scarf" }
+  ur: { t: سید عادل علی چشتی, s: موروثی خادم اور گدی نشین, a: "سید عادل علی چشتی، کڑھائی والی سیاہ ٹوپی اور زعفرانی دوپٹے میں" }
+  hi: { t: सैयद आदिल अली चिश्ती, s: मौरूसी ख़ादिम और गद्दी नशीन, a: "सैयद आदिल अली चिश्ती, कढ़ाई वाली काली टोपी और केसरिया दुपट्टे में" }

@@ -65,9 +65,9 @@ write: true
 यह ख़िदमत हज़रत फ़ख़रुद्दीन से उनके बड़े साहबज़ादे मौलाना सैयद मसऊद को मिली, और फिर बाप से बेटे तक चलती हुई हमारे ज़माने तक पहुँची। आठ सौ साल से ज़्यादा हो गए, दर वही है। सैयद आदिल अली चिश्ती चौबीसवीं पुश्त में हैं। [हर नाम शजरा-ए-नसब में है]({{ '/hi/shijra-e-nasab/' | relative_url }})।
 
 <ul class="who-p p3">
-<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>पीर सैयद शौकत अली चिश्ती (र.अ.)</b><small>दादा, हर रोज़ आस्ताने के अंदर ख़िदमत में</small></a></li>
-<li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/haji-syed-iqbal-ali-chishty.webp' | relative_url }}" width="800" height="1039" loading="lazy" alt=""><b>हाजी सैयद इक़बाल अली चिश्ती</b><small>वालिद</small></a></li>
-<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>सैयद आदिल अली चिश्ती</b><small>मौरूसी ख़ादिम और गद्दी नशीन</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en">{% include face.html n="syed-shaukat-ali-chishty" h="1040" %}<b>पीर सैयद शौकत अली चिश्ती (र.अ.)</b><small>दादा, हर रोज़ आस्ताने के अंदर ख़िदमत में</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}" hreflang="en">{% include face.html n="haji-syed-iqbal-ali-chishty" h="1039" %}<b>हाजी सैयद इक़बाल अली चिश्ती</b><small>वालिद</small></a></li>
+<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en">{% include face.html n="syed-adil-ali-chishti" h="1040" %}<b>सैयद आदिल अली चिश्ती</b><small>मौरूसी ख़ादिम और गद्दी नशीन</small></a></li>
 </ul>
 
 ## आम सवाल

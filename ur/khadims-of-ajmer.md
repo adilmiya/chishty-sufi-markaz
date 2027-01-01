@@ -65,9 +65,9 @@ write: true
 یہ خدمت حضرت فخر الدینؒ سے ان کے بڑے صاحبزادے مولانا سید مسعودؒ کو ملی، اور پھر باپ سے بیٹے تک چلتی ہوئی ہمارے زمانے تک پہنچی۔ آٹھ سو سال سے زیادہ ہو گئے، در وہی ہے۔ سید عادل علی چشتی چوبیسویں پشت میں ہیں۔ [ہر نام شجرۂ نسب میں ہے]({{ '/ur/shijra-e-nasab/' | relative_url }})۔
 
 <ul class="who-p p3">
-<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>پیر سید شوکت علی چشتیؒ</b><small>دادا، ہر روز آستانے کے اندر خدمت میں</small></a></li>
-<li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/haji-syed-iqbal-ali-chishty.webp' | relative_url }}" width="800" height="1039" loading="lazy" alt=""><b>حاجی سید اقبال علی چشتی</b><small>والد</small></a></li>
-<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>سید عادل علی چشتی</b><small>موروثی خادم اور گدی نشین</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en">{% include face.html n="syed-shaukat-ali-chishty" h="1040" %}<b>پیر سید شوکت علی چشتیؒ</b><small>دادا، ہر روز آستانے کے اندر خدمت میں</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}" hreflang="en">{% include face.html n="haji-syed-iqbal-ali-chishty" h="1039" %}<b>حاجی سید اقبال علی چشتی</b><small>والد</small></a></li>
+<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en">{% include face.html n="syed-adil-ali-chishti" h="1040" %}<b>سید عادل علی چشتی</b><small>موروثی خادم اور گدی نشین</small></a></li>
 </ul>
 
 ## عام سوال

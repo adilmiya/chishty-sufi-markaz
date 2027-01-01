@@ -44,7 +44,7 @@ Many Sayyid families came to India over the centuries, and most of them spread f
 <dt>At night</dt><dd>The doors are closed with verses and prayer. This is <b>karka</b>.</dd>
 </dl>
 
-<figure class="photo"><img loading="lazy" src="{{ '/assets/img/deg.webp' | relative_url }}" width="1400" height="1010" alt="Men preparing food in the great deg at the Dargah of Ajmer"><figcaption>Preparing the deg. The food is shared with all who come.</figcaption></figure>
+<figure class="photo"><img loading="lazy" decoding="async" src="{{ '/assets/img/deg.webp' | relative_url }}" srcset="{{ '/assets/img/deg-s.webp' | relative_url }} 720w, {{ '/assets/img/deg.webp' | relative_url }} 1400w" sizes="(min-width:50rem) 44rem, 100vw" width="1400" height="1010" alt="Men preparing food in the great deg at the Dargah of Ajmer"><figcaption>Preparing the deg. The food is shared with all who come.</figcaption></figure>
 
 ## How they were honoured
 
@@ -57,9 +57,9 @@ The family has had its scholars and poets as well. They wrote down the life and 
 From Hazrat Fakhruddin the khidmat passed to his eldest son, Maulana Syed Masood, and from him, parent to child, down to our own time. That is more than eight hundred years at one door. Syed Adil Ali Chishti is the twenty-fourth generation. [Every name is in the Shijra-e-Nasab]({{ '/shijra-e-nasab/' | relative_url }}).
 
 <ul class="who-p p3">
-<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>Pir Syed Shaukat Ali Chishty (R.A.)</b><small>Grandfather. In the sanctum every day</small></a></li>
-<li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}"><img src="{{ '/assets/img/haji-syed-iqbal-ali-chishty.webp' | relative_url }}" width="800" height="1039" loading="lazy" alt=""><b>Haji Syed Iqbal Ali Chishty</b><small>Father</small></a></li>
-<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>Syed Adil Ali Chishti</b><small>Hereditary Khadim and Gaddi Nashin</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}">{% include face.html n="syed-shaukat-ali-chishty" h="1040" %}<b>Pir Syed Shaukat Ali Chishty (R.A.)</b><small>Grandfather. In the sanctum every day</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}">{% include face.html n="haji-syed-iqbal-ali-chishty" h="1039" %}<b>Haji Syed Iqbal Ali Chishty</b><small>Father</small></a></li>
+<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}">{% include face.html n="syed-adil-ali-chishti" h="1040" %}<b>Syed Adil Ali Chishti</b><small>Hereditary Khadim and Gaddi Nashin</small></a></li>
 </ul>
 
 ## Questions people ask

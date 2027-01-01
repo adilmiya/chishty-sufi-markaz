@@ -21,7 +21,7 @@ Born at Ush in the Farghana valley, Khwaja Qutbuddin became the disciple of Khwa
 
 ## The farewell at Ajmer
 
-Our silsila remembers how the Khwaja sent him to Delhi. He placed a turban and a cap on his head, and gave him the staff of Khwaja Usman Harwani, a robe, a Qur'an and a prayer mat. These came to us from our elders, he said, and now they come to you. Look after them, so that on the last Day we are not ashamed before the masters of Chisht. Then he prayed two rak'ats, and entrusted him to Allah.
+Our silsila remembers how the Khwaja sent him to Delhi. He placed a turban and a cap on his head, and gave him the staff of Khwaja Usman Harooni, a robe, a Qur'an and a prayer mat. These came to us from our elders, he said, and now they come to you. Look after them, so that on the last Day we are not ashamed before the masters of Chisht. Then he prayed two rak'ats, and entrusted him to Allah.
 
 In Delhi his door was open to everyone. On days when the kitchen had nothing left, each visitor was given water, so that nobody went away from that door with nothing.
 
@@ -29,7 +29,6 @@ In Delhi his door was open to everyone. On days when the kitchen had nothing lef
 
 The early sources relate that at a gathering of sama a singer recited a verse of Shaykh Ahmad of Jam:
 
-> *Kushtagan-i khanjar-i taslim ra / har zaman az ghayb jan-i digar ast*
-> For those slain by the dagger of surrender, every moment brings a new life from the unseen.
+<blockquote class="vl"><p class="fa" lang="fa" dir="rtl">کشتگانِ خنجرِ تسلیم را<br>ہر زماں از غیب جانِ دیگر است</p><p><i>Kushtagan-i khanjar-i taslim ra<br>har zaman az ghayb jan-i digar ast</i></p><p class="vl-t">For those slain by the dagger of surrender, every moment brings a new life from the unseen.</p></blockquote>
 
 He remained absorbed in that verse for days and passed away in that state, a few months before his master in Ajmer. The event became the defining Chishti story of love's completion.
