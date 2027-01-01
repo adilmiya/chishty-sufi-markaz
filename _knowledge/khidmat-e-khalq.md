@@ -30,6 +30,8 @@ These two verses describe the Chishti kitchen exactly: food given while one need
 
 Each image is precise. A river does not ask who is drinking. The sun does not choose whom to warm. The earth receives everyone who walks on it.
 
+<div class="pair"><figure>{% include pic.html n="deg-rice" w="1100" h="911" small=true sizes="(min-width:50rem) 20rem, 100vw" alt="Steam rising from a great deg at the Dargah while food is being cooked" %}<figcaption>Cooking in one of the great degs of the Dargah.</figcaption></figure><figure>{% include pic.html n="deg-full" w="1200" h="775" small=true sizes="(min-width:50rem) 20rem, 100vw" alt="A great deg filled with golden sweet food, sprinkled with dried fruit and nuts" %}<figcaption>Grain, sugar, ghee and dried fruit, for everyone who comes.</figcaption></figure></div>
+
 ## Two kinds of devotion
 
 In *Fawa'id al-fu'ad*, Hazrat Nizamuddin Awliya divides acts of obedience into two. *Lazimi* devotion, such as prayer, fasting and recitation, benefits the one who performs it. *Muta'addi* devotion reaches others through spending, kindness and relief. The reward of the second kind, he says, is beyond measure. He never suggested that it replaces the first.

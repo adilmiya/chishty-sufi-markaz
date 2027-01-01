@@ -16,7 +16,7 @@ refs: ["qushayri", "kashf", "schimmel", "ernst"]
 reviewed: "2026-12-29"
 subject: "Spiritual reality"
 crumbs: [{"t": "Knowledge & Ma’rifat", "u": "/knowledge/"}, {"t": "Haqiqat", "u": "/knowledge/haqiqat/"}]
-more: [{"t": "Ma’rifatullah: recognition of Allah", "u": "/knowledge/marifatullah/"}, {"t": "Tasawwuf: understanding the path", "u": "/knowledge/tasawwuf/"}, {"t": "Dhikrullah: remembrance", "u": "/knowledge/dhikrullah/"}]
+more: [{"t": "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", "u": "/shariat-tariqat-marifat-haqiqat/"}, {"t": "Ma’rifatullah: recognition of Allah", "u": "/knowledge/marifatullah/"}, {"t": "Tasawwuf: understanding the path", "u": "/knowledge/tasawwuf/"}, {"t": "Dhikrullah: remembrance", "u": "/knowledge/dhikrullah/"}]
 ---
 {% include quran.html ref="57:3" %}
 
@@ -27,6 +27,8 @@ Sufi teachers use a set of three words. **Sharia** is what Allah has commanded. 
 Al-Qushayri, writing in the eleventh century, explained the connection. The Sharia is holding to servanthood, and the Haqiqa is witnessing lordship. Any Sharia not supported by Haqiqa is not accepted, he wrote, and any Haqiqa not bound by Sharia is not accepted either.
 
 A common image is the walnut. It has a shell, a kernel and oil. Nobody obtains the oil by throwing away the nut.
+
+How does a seeker go from one to the next? That is the subject of our page on [the four stations of the road]({{ '/shariat-tariqat-marifat-haqiqat/' | relative_url }}): what each one asks of you, what carries you forward, and what to do if you slip.
 
 ## How the masters have described it
 

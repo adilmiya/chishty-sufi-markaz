@@ -21,6 +21,8 @@ qa:
   - { q: What is the Jannati Darwaza?, a: "A small door of the shrine that is kept closed for most of the year. It is opened for the Urs of the Khwaja, for the two Eids, and for the Urs of his murshid, Khwaja Usman Harooni, in Shawwal." }
 write: true
 ---
+<figure class="photo wide">{% include pic.html n="dargah-hill" w="1400" h="833" small=true sizes="(min-width:72rem) 68rem, 100vw" alt="The white dome and golden crown of the Dargah, with the houses of Ajmer climbing the hill behind it" %}<figcaption>The Dargah, with the houses of Ajmer on the hill behind it.</figcaption></figure>
+
 ## Before you leave home
 
 People plan the train and the hotel. Plan this as well. Think of the person for whom you will pray first. Make up one quarrel. Know what you want to say when you stand there, and say it plainly. He was called Gharib Nawaz because people could tell him such things.

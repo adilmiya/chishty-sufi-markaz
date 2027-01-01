@@ -38,6 +38,23 @@ And it is a relationship, not a monologue:
 
 These are named here so that readers can understand the literature. The breathing practices in particular belong to personal instruction. The order has always taught them through a shaykh who knows the student's condition, and this page does not offer instructions for them.
 
+## Seven times for remembrance
+
+Hazrat Nizamuddin Awliya counted seven parts of the day and the night that belong to remembrance. Three are in the day.
+
+- From Fajr until the sun is up.
+- From then until the middle of the morning.
+- From Asr until Maghrib.
+
+Four are in the night.
+
+- From Maghrib until Isha.
+- From Isha until Tahajjud.
+- From Tahajjud until the first light.
+- From the first light until dawn.
+
+Nobody asks you for all seven. Choose one and keep it. The [awrad of our silsila]({{ '/awrad/' | relative_url }}) give you the words.
+
 ## What anyone may do today
 
 The prayers on time. A portion of the Qur'an, however short, read with attention. *Subhan Allah, al-hamdu lillah, la ilaha illa Allah, Allahu akbar.* Seeking forgiveness. Sending blessings upon the Prophet ﷺ. No one needs permission to begin with these.

@@ -16,7 +16,7 @@ refs: ["kashf", "qushayri", "ihya", "schimmel"]
 reviewed: "2026-12-29"
 subject: "Knowledge and recognition of Allah"
 crumbs: [{"t": "Knowledge & Ma’rifat", "u": "/knowledge/"}, {"t": "Ma’rifatullah", "u": "/knowledge/marifatullah/"}]
-more: [{"t": "Tasawwuf: understanding the path", "u": "/knowledge/tasawwuf/"}, {"t": "Ishq-e-Ilahi: divine love", "u": "/knowledge/ishq-e-ilahi/"}, {"t": "Haqiqat: spiritual reality", "u": "/knowledge/haqiqat/"}]
+more: [{"t": "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", "u": "/shariat-tariqat-marifat-haqiqat/"}, {"t": "Tasawwuf: understanding the path", "u": "/knowledge/tasawwuf/"}, {"t": "Ishq-e-Ilahi: divine love", "u": "/knowledge/ishq-e-ilahi/"}, {"t": "Haqiqat: spiritual reality", "u": "/knowledge/haqiqat/"}]
 ---
 Arabic has two common words for knowing. *'Ilm* is knowledge that can be taught, tested and written down. *Ma'rifa* is recognition, the way one knows a face. The Sufis chose the second word for what they sought, because it describes a knowing that changes the one who knows.
 
@@ -41,6 +41,12 @@ Ma'rifat is not produced by technique. But the masters speak of what clears the 
 The masters divided the whole path in two. *Kasbi* is what you can earn: the prayer, the zikr, the struggle with yourself. *Wahbi* is what is given: nearness, love, recognition.
 
 You can clean the window. You cannot make the sun rise. But when it rises, a clean window is ready.
+
+## Where it stands on the road
+
+In the teaching that our silsila keeps in the name of Khwaja Gharib Nawaz, ma'rifat is the third of [four stations]({{ '/shariat-tariqat-marifat-haqiqat/' | relative_url }}). Shariat and Tariqat come before it, and Haqiqat comes after it.
+
+The one who reaches it is called an *arif*. He is like the sun, the Khwaja said. He shines on the whole world, and nothing is left without his light. You can read [the other signs of an arif]({{ '/shariat-tariqat-marifat-haqiqat/' | relative_url }}#arif) on the same page.
 
 ## A limit that must be kept
 

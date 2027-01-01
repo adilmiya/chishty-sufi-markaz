@@ -74,6 +74,8 @@ Do not hate your nafs, and do not obey it. When it says “enough for today”, 
 
 The sweetest hour for zikr is the last part of the night. Our elders gave simple directions for it.
 
+<figure class="photo">{% include pic.html n="dargah-roof-night" w="1600" h="1066" small=true sizes="(min-width:72rem) 68rem, 100vw" alt="The lit dome of the Dargah, small and bright in a dark city" %}<figcaption>The Dargah at night, seen across the roofs of Ajmer.</figcaption></figure>
+
 <ol class="signs">
 <li><b>Get up before Fajr</b><span>At about three in winter and two in summer, when the nights are short. Make wudu without hurry and spread your mat.</span></li>
 <li><b>Pray eight rak‘at, two by two</b><span>After al-Fatiha read Surah al-Ikhlas. Read it three times in the first, second and third rak‘at. From the fourth, add one each time, until you reach eight.</span></li>

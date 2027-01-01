@@ -40,6 +40,14 @@ Respect does not mean suspending conscience. The masters of the order bound them
 
 The rules of the khanqah were practical. Rise for a guest. Serve before eating. Do not correct a person in public. Do not repeat what was said in confidence. Sit where there is space, not where there is honour.
 
+The one who pours the water drinks last. The one who washes the hands of a guest stands while he does it. Hazrat Junaid of Baghdad once saw a man sit down to wash his hands for him, and so Junaid stood up himself.
+
+## Covering what you see
+
+To be a dervish, said Baba Farid, is to cover the faults of others. He told the young Hazrat Nizamuddin to keep four doors closed.
+
+<ul class="triad wide"><li><b>The eyes</b><span>So that they do not search for what is wrong with people.</span></li><li><b>The ears</b><span>So that they do not listen to what has no use.</span></li><li><b>The tongue</b><span>So that it does not say what should not be said.</span></li><li><b>The hands and feet</b><span>So that they do not go where the nafs is calling.</span></li></ul>
+
 ## With everyone
 
 {% include quran.html ref="49:13" %}

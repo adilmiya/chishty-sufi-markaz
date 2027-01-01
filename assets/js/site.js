@@ -3,6 +3,13 @@
 var d=document,$=function(s,r){return(r||d).querySelector(s)},$$=function(s,r){return[].slice.call((r||d).querySelectorAll(s))};
 d.documentElement.classList.add('js');
 
+// what is still below the screen rises gently when you reach it; without this script everything is simply there
+var still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if('IntersectionObserver' in window&&!still){
+  var seen=new IntersectionObserver(function(l){l.forEach(function(x){if(x.isIntersecting){seen.unobserve(x.target);x.target.classList.remove('pre')}})},{rootMargin:'0px 0px -14% 0px'});
+  $$('[data-in]').filter(function(x){return x.getBoundingClientRect().top>innerHeight}).forEach(function(x){x.classList.add('pre');seen.observe(x)});
+}
+
 // navigation
 var burger=$('.burger'),nav=$('#nav');
 function setNav(o){nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)}
@@ -304,8 +311,10 @@ if(wu&&wp&&!wl)fetch(wu).then(function(r){return r.json()}).then(function(list){
       used[w.i]=1;left--;
       var mid=t.splitText(s),b=d.createElement('button');t=mid.splitText(m[2].length);
       b.type='button';b.className='term-b';b.dataset.w=w.i;b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');
-      if(/^[.,;:!?)]/.test(t.data))t.data='\u2060'+t.data;
       mid.parentNode.replaceChild(b,mid);b.appendChild(mid);b._w=w;re.lastIndex=0;
+      // a comma or a full stop never stands alone at the start of a line
+      var pu=/^[.,;:!?)\u2019\u201d]+/.exec(t.data);
+      if(pu){var nb=d.createElement('span'),more=t.splitText(pu[0].length);nb.className='nb';b.parentNode.insertBefore(nb,b);nb.appendChild(b);nb.appendChild(t);t=more}
     }
   });
   if(!$('.term-b'))return;

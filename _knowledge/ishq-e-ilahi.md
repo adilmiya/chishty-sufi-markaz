@@ -34,6 +34,20 @@ Love in this tradition is not a mood. The Qur'an gives it a test:
 
 A claim to love that abandons prayer, honesty or mercy has failed that test. Hazrat Nizamuddin Awliya and Hazrat Nasiruddin Chiragh-e-Dehli both held their disciples to the Sharia while speaking constantly of love.
 
+## What love does to a heart
+
+Love is a king, said Baba Farid. When it enters a heart, it gives nobody else leave to live there.
+
+He also told a story about Majnu. One day Majnu had eaten nothing, and a deer ran into his net. He bowed to her and set her free. “Her eyes are like Layla’s eyes,” he said. “How could I hurt her?” Someone who loves Allah finds it hard to hurt anything that He has made.
+
+The masters said that love and adab are two fruits of one tree. When the love grows, the respect grows with it.
+
+## What stands in its way
+
+One part of love is a pure gift, and nobody can earn it. The other part grows with care. The masters named four things that keep a heart from it, and for each they gave a remedy.
+
+<ul class="triad"><li><b>People</b><span>Keep a little time each day for which nobody else has a claim.</span></li><li><b>The world</b><span>Be content with what has reached you.</span></li><li><b>The nafs, and Satan</b><span>Turn to Allah with every breath that you can catch. These two do not rest, so your remembrance should not rest for long either.</span></li></ul>
+
 ## Love and the lover's company
 
 {% include hadith.html id="bukhari-6168" %}

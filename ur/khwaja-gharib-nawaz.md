@@ -67,6 +67,7 @@ write: true
 
 [بزرگوں کے چالیس اقوال پڑھیے]({{ '/ur/sayings/' | relative_url }})
 
+{: #names}
 ## آپ کے نام
 
 <dl class="titles">

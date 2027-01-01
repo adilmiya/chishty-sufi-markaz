@@ -69,6 +69,7 @@ write: true
 
 [बुज़ुर्गों की चालीस बातें पढ़िए]({{ '/hi/sayings/' | relative_url }})
 
+{: #names}
 ## आपके नाम
 
 <dl class="titles">

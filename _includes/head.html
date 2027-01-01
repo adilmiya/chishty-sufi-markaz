@@ -2,6 +2,7 @@
 {%- if page.title and page.url != '/' -%}{%- capture t -%}{{ page.seo_title | default: page.title }} | {{ site.title }}{%- endcapture -%}{%- else -%}{%- capture t -%}{{ page.seo_title | default: site.title }}{%- endcapture -%}{%- endif -%}
 {%- assign desc = page.description | default: page.summary | default: site.description | strip_html | normalize_whitespace -%}
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ t | strip_html }}</title>
 <meta name="description" content="{{ desc | escape }}">

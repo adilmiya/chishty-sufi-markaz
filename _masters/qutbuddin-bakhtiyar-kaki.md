@@ -19,6 +19,14 @@ printed_hi: "14 रबीउल अव्वल 634 हिजरी, दिल�
 ---
 Born at Ush in the Farghana valley, Khwaja Qutbuddin became the disciple of Khwaja Gharib Nawaz and was settled by him in Delhi, the new capital. He kept his distance from office, although Sultan Iltutmish honoured him.
 
+## The farewell at Ajmer
+
+Our silsila remembers how the Khwaja sent him to Delhi. He placed a turban and a cap on his head, and gave him the staff of Khwaja Usman Harwani, a robe, a Qur'an and a prayer mat. These came to us from our elders, he said, and now they come to you. Look after them, so that on the last Day we are not ashamed before the masters of Chisht. Then he prayed two rak'ats, and entrusted him to Allah.
+
+In Delhi his door was open to everyone. On days when the kitchen had nothing left, each visitor was given water, so that nobody went away from that door with nothing.
+
+## The verse that carried him
+
 The early sources relate that at a gathering of sama a singer recited a verse of Shaykh Ahmad of Jam:
 
 > *Kushtagan-i khanjar-i taslim ra / har zaman az ghayb jan-i digar ast*

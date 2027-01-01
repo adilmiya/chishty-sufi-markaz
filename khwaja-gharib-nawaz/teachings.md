@@ -38,6 +38,15 @@ For the Chishtis the journey is moved by love. The lover's sign is obedience wit
 
 Two more are above, and the [forty sayings of the masters]({{ '/sayings/' | relative_url }}) hold many others.
 
+{: #five-looks}
+## Five looks that are worship
+
+Our silsila keeps a teaching in his name about the eyes. Five looks, he said, are counted as worship.
+
+<ol class="signs"><li><b>Your mother and father</b><span>To look at their faces with love.</span></li><li><b>The Qur’an</b><span>To look at its page, and to read.</span></li><li><b>The learned, and the friends of Allah</b><span>To look at their faces with love.</span></li><li><b>The Ka‘ba</b><span>To stand before it and look.</span></li><li><b>Your murshid</b><span>To look at him, and to be of use to him.</span></li></ol>
+
+The first of the five may be waiting at home. If your parents have passed away, say a dua for them now.
+
 ## Humility
 
 He was called Sultan, and he lived as a servant. The respect shown by the Chishtis to guests, to the poor and to people of other faiths flows from this. One who knows his own need of Allah cannot look down on anyone.

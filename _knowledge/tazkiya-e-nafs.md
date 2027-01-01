@@ -16,7 +16,7 @@ refs: ["ihya", "awarif", "fawaid", "lawrence1992"]
 reviewed: "2026-12-29"
 subject: "Purification of the self"
 crumbs: [{"t": "Knowledge & Ma’rifat", "u": "/knowledge/"}, {"t": "Tazkiya-e-Nafs", "u": "/knowledge/tazkiya-e-nafs/"}]
-more: [{"t": "Dhikrullah: remembrance", "u": "/knowledge/dhikrullah/"}, {"t": "Adab-e-Tariqat: etiquette of the path", "u": "/knowledge/adab-e-tariqat/"}, {"t": "Faqr: spiritual poverty", "u": "/knowledge/faqr/"}]
+more: [{"t": "Shariat, Tariqat, Ma‘rifat, Haqiqat: the four stations", "u": "/shariat-tariqat-marifat-haqiqat/"}, {"t": "Dhikrullah: remembrance", "u": "/knowledge/dhikrullah/"}, {"t": "Adab-e-Tariqat: etiquette of the path", "u": "/knowledge/adab-e-tariqat/"}, {"t": "Faqr: spiritual poverty", "u": "/knowledge/faqr/"}]
 ---
 {% include quran.html ref="91:9" %}
 
@@ -43,6 +43,10 @@ Wudu washes the hands and the face. The masters spoke of a washing that goes fur
 {% include purities.html %}
 
 Begin from the outside. It is easier to leave one harsh word than to remove pride, and the first makes room for the second. The heart is a mirror. Nobody has to teach a mirror how to shine. It only has to be wiped.
+
+## The fault that is hardest to see
+
+There is one thing that the masters feared more than a sin. It is to be pleased with yourself. One sincere repentance can answer for a sin, they said. For being pleased with your own goodness, repent a thousand times.
 
 ## The practice
 

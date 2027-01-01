@@ -1,108 +1,132 @@
 en:
   - { t: Begin the Path, u: /begin/, s: begin }
   - t: Zikr
-    sec: "zikr daily"
+    sec: "zikr daily hidayat manqabat"
     sub:
       - { t: How to do zikr, u: /zikr/, d: "A first sitting, step by step" }
       - { t: Daily Practice, u: /daily/, d: "Ten minutes, with a counter" }
-      - { t: Khatm-e-Khwajgan, u: /khatm-e-khwajgan/, d: "The remembrance the masters read together" }
+      - { t: Awrad after each prayer, u: /awrad/, d: "The five prayers and Tahajjud" }
+      - { t: The Twelve Tasbih, u: /bara-tasbih/, d: "Zikr aloud, as our silsila does it" }
+      - { t: Khatm-e-Khwajgan, u: /khatm-e-khwajgan/, d: "What the masters read together" }
+      - { t: Hidayat and Tahajjud, u: /hidayat/, d: "One day in the life of a murid" }
+      - { t: Manqabat, u: /manqabat/, d: "Praise of the masters, in verse" }
       - { t: Sit by the Lamp, u: /lamp/, d: "A few quiet minutes, for any faith" }
   - { t: For Your Heart, u: /heart/, s: heart }
   - t: Khwaja Gharib Nawaz
-    sec: "khwaja khadims"
+    sec: "khwaja khadims chhati"
     sub:
       - { t: Who he was, u: /khwaja-gharib-nawaz/, d: "His life, his murshid and his titles" }
       - { t: His Teachings, u: /khwaja-gharib-nawaz/teachings/, d: "Love, khidmat and humility" }
       - { t: Coming to Ajmer Sharif, u: /khwaja-gharib-nawaz/ajmer-sharif/, d: "Who can come, and what to expect" }
       - { t: The Dargah and the Urs, u: /khwaja-gharib-nawaz/dargah-and-urs/, d: "What happens there, and when" }
-      - { t: The Khadims of Ajmer, u: /khadims-of-ajmer/, d: "Eight centuries at his door" }
+      - { t: Chhati Sharif, u: /chhati-sharif/, d: "Every month, with the next date" }
+      - { t: The Khadims of Ajmer, u: /khadims-of-ajmer/, d: "More than eight hundred years at his door" }
   - t: The Silsila
     sec: "silsila tariqat nasab tariqat-intro nisbat founder calendar bayat murshid"
     sub:
-      - { t: What is a silsila?, u: /silsila/, d: "The chain, and the four great orders" }
+      - { t: Syed Adil Ali Chishti, u: /syed-adil-ali-chishti/, d: "Hereditary Khadim and Gaddi Nashin" }
+      - { t: Our Nisbat, u: /our-nisbat/, d: "By blood, by Tariqat, by khidmat" }
+      - { t: What is a silsila?, u: /silsila/, d: "The chain that reaches the Prophet ﷺ" }
       - { t: Finding a true murshid, u: /murshid/, d: "The signs, and the warnings" }
       - { t: Bay‘at, u: /bayat/, d: "Joining the silsila" }
-      - { t: Our Nisbat, u: /our-nisbat/, d: "By blood, by Tariqat, by khidmat" }
-      - { t: Syed Adil Ali Chishti, u: /syed-adil-ali-chishti/, d: "Gaddi Nashin, Dargah Ajmer Sharif" }
       - { t: Shijra-e-Tariqat, u: /shijra-e-tariqat/, d: "The spiritual chain, master to disciple" }
+      - { t: Read the Shijra, u: /shijra-chishtiya/, d: "The whole chain, to read aloud" }
       - { t: Shijra-e-Nasab, u: /shijra-e-nasab/, d: "Our family, parent to child" }
+      - { t: The Chishti Tariqat, u: /chishti-tariqat/, d: "The order, its history and its way" }
       - { t: Urs Calendar, u: /calendar/, d: "The masters, month by month" }
   - t: Learn
-    sec: "knowledge stories library questions sayings words sawal"
+    sec: "knowledge stories library questions sayings words sawal road"
     sub:
-      - { t: Sayings of the masters, u: /sayings/, d: "Forty, each with a picture to send" }
-      - { t: Stories, u: /stories/, d: "Nine stories to carry for a day" }
+      - { t: Shariat to Haqiqat, u: /shariat-tariqat-marifat-haqiqat/, d: "Four stations of one road" }
       - { t: Tasawwuf, u: /knowledge/, d: "Twelve subjects of the path" }
+      - { t: Sayings of the masters, u: /sayings/, d: "Forty, each with a picture to send" }
+      - { t: Stories, u: /stories/, d: "Twelve stories to carry for a day" }
       - { t: Words of the path, u: /words/, d: "Ninety words in plain language" }
-      - { t: The Chishti Tariqat, u: /chishti-tariqat/, d: "The order, its history and its way" }
       - { t: Library, u: /library/, d: "Articles, biographies and books" }
       - { t: Questions, u: /questions/, d: "Short answers" }
       - { t: Sawal Jawab, u: /sawal-jawab/, d: "Roman Hindi mein" }
   - { t: Every Faith, u: /welcome/, s: welcome }
+  - { t: Dua, u: /dua/, s: dua }
   - { t: Contact, u: /contact/, s: contact }
 ur:
   - { t: راستہ شروع کیجیے, u: /ur/begin/, s: begin }
   - t: ذکر
-    sec: "zikr daily"
+    sec: "zikr daily hidayat manqabat"
     sub:
       - { t: ذکر کیسے کریں, u: /ur/zikr/, d: "پہلی بیٹھک، قدم بہ قدم" }
       - { t: روز کا معمول, u: /ur/daily/, d: "دس منٹ، گنتی کے ساتھ" }
+      - { t: نماز کے بعد کے اوراد, u: /ur/awrad/, d: "پانچ نمازیں اور تہجد" }
+      - { t: بارہ تسبیح, u: /ur/bara-tasbih/, d: "سلسلے کا ذکرِ جہر" }
       - { t: ختمِ خواجگان, u: /ur/khatm-e-khwajgan/, d: "بزرگوں کا مل کر پڑھا جانے والا ذکر" }
+      - { t: ہدایات اور تہجد, u: /ur/hidayat/, d: "مرید کا ایک دن" }
+      - { t: منقبت, u: /ur/manqabat/, d: "بزرگوں کی شان میں" }
       - { t: چراغ کے پاس بیٹھیے, u: /ur/lamp/, d: "چند خاموش منٹ، ہر مذہب کے لیے" }
   - { t: آپ کے دل کے لیے, u: /ur/heart/, s: heart }
   - t: خواجہ غریب نوازؒ
-    sec: "khwaja khadims"
+    sec: "khwaja khadims chhati"
     sub:
       - { t: آپ کی زندگی, u: /ur/khwaja-gharib-nawaz/, d: "ولادت سے وصال تک" }
       - { t: اجمیر شریف آنا, u: /ur/khwaja-gharib-nawaz/ajmer-sharif/, d: "کون آ سکتا ہے، اور آداب کیا ہیں" }
-      - { t: اجمیر شریف کے خدام, u: /ur/khadims-of-ajmer/, d: "آٹھ صدیوں سے ایک در پر" }
+      - { t: چھٹی شریف, u: /ur/chhati-sharif/, d: "ہر مہینے کی چھٹی، اگلی تاریخ کے ساتھ" }
+      - { t: اجمیر شریف کے خدام, u: /ur/khadims-of-ajmer/, d: "آٹھ سو سال سے زیادہ، ایک ہی در پر" }
   - t: سلسلہ
     sec: "silsila tariqat nasab murshid"
     sub:
       - { t: سلسلہ کیا ہے؟, u: /ur/silsila/, d: "زنجیر، اور چار بڑے سلسلے" }
       - { t: سچے مرشد کی پہچان, u: /ur/murshid/, d: "نشانیاں، اور خبردار کرنے والی باتیں" }
       - { t: شجرۂ طریقت, u: /ur/shijra-e-tariqat/, d: "مرشد سے مرید تک" }
+      - { t: شجرہ پڑھیے, u: /ur/shijra-chishtiya/, d: "پورا شجرہ، بلند آواز سے پڑھنے کے لیے" }
       - { t: شجرۂ نسب, u: /ur/shijra-e-nasab/, d: "ہمارا خاندان، نسل در نسل" }
   - t: علم
-    sec: "knowledge stories sayings words"
+    sec: "knowledge stories sayings words road"
     sub:
+      - { t: شریعت سے حقیقت تک, u: /ur/shariat-tariqat-marifat-haqiqat/, d: "ایک راہ کے چار مقام" }
       - { t: بزرگوں کے اقوال, u: /ur/sayings/, d: "چالیس اقوال، بھیجنے کے لیے تصویر کے ساتھ" }
-      - { t: بزرگوں کے واقعات, u: /ur/stories/, d: "نو واقعات، ہر ایک میں ایک سوال" }
+      - { t: بزرگوں کے واقعات, u: /ur/stories/, d: "بارہ واقعات، ہر ایک میں ایک سوال" }
       - { t: راہ کے الفاظ, u: /ur/words/, d: "نوّے الفاظ، آسان معنی" }
       - { t: علم و معرفت, u: /ur/knowledge/, d: "راہِ سلوک کے بارہ موضوع" }
   - { t: ہر مذہب کا استقبال, u: /ur/welcome/, s: welcome }
+  - { t: دعا, u: /ur/dua/, s: dua }
 hi:
   - { t: राह शुरू कीजिए, u: /hi/begin/, s: begin }
   - t: ज़िक्र
-    sec: "zikr daily"
+    sec: "zikr daily hidayat manqabat"
     sub:
       - { t: ज़िक्र कैसे करें, u: /hi/zikr/, d: "पहली बैठक, क़दम ब क़दम" }
       - { t: रोज़ का मामूल, u: /hi/daily/, d: "दस मिनट, गिनती के साथ" }
+      - { t: नमाज़ के बाद के औराद, u: /hi/awrad/, d: "पाँच नमाज़ें और तहज्जुद" }
+      - { t: बारह तस्बीह, u: /hi/bara-tasbih/, d: "सिलसिले का ज़िक्र-ए-जहर" }
       - { t: ख़त्म-ए-ख़्वाजगान, u: /hi/khatm-e-khwajgan/, d: "बुज़ुर्गों का मिलकर पढ़ा जाने वाला ज़िक्र" }
+      - { t: हिदायात और तहज्जुद, u: /hi/hidayat/, d: "मुरीद का एक दिन" }
+      - { t: मनक़बत, u: /hi/manqabat/, d: "बुज़ुर्गों की शान में" }
       - { t: चिराग़ के पास बैठिए, u: /hi/lamp/, d: "चंद ख़ामोश मिनट, हर मज़हब के लिए" }
   - { t: आपके दिल के लिए, u: /hi/heart/, s: heart }
   - t: ख़्वाजा ग़रीब नवाज़
-    sec: "khwaja khadims"
+    sec: "khwaja khadims chhati"
     sub:
       - { t: आपकी ज़िंदगी, u: /hi/khwaja-gharib-nawaz/, d: "विलादत से विसाल तक" }
       - { t: अजमेर शरीफ़ आना, u: /hi/khwaja-gharib-nawaz/ajmer-sharif/, d: "कौन आ सकता है, और आदाब क्या हैं" }
-      - { t: अजमेर शरीफ़ के ख़ुद्दाम, u: /hi/khadims-of-ajmer/, d: "आठ सदियों से एक दर पर" }
+      - { t: छठी शरीफ़, u: /hi/chhati-sharif/, d: "हर महीने की छठी, अगली तारीख़ के साथ" }
+      - { t: अजमेर शरीफ़ के ख़ुद्दाम, u: /hi/khadims-of-ajmer/, d: "आठ सौ साल से ज़्यादा, एक ही दर पर" }
   - t: सिलसिला
     sec: "silsila tariqat nasab murshid"
     sub:
       - { t: सिलसिला क्या है?, u: /hi/silsila/, d: "ज़ंजीर, और चार बड़े सिलसिले" }
       - { t: सच्चे मुर्शिद की पहचान, u: /hi/murshid/, d: "निशानियाँ, और ख़बरदार करने वाली बातें" }
       - { t: शजरा-ए-तरीक़त, u: /hi/shijra-e-tariqat/, d: "मुर्शिद से मुरीद तक" }
+      - { t: शजरा पढ़िए, u: /hi/shijra-chishtiya/, d: "पूरा शजरा, बुलंद आवाज़ से पढ़ने के लिए" }
       - { t: शजरा-ए-नसब, u: /hi/shijra-e-nasab/, d: "हमारा ख़ानदान, नस्ल दर नस्ल" }
   - t: इल्म
-    sec: "knowledge stories sayings words sawal"
+    sec: "knowledge stories sayings words sawal road"
     sub:
+      - { t: शरीअत से हक़ीक़त तक, u: /hi/shariat-tariqat-marifat-haqiqat/, d: "एक राह के चार मक़ाम" }
       - { t: बुज़ुर्गों की बातें, u: /hi/sayings/, d: "चालीस वचन, भेजने के लिए तस्वीर के साथ" }
-      - { t: बुज़ुर्गों के वाक़ियात, u: /hi/stories/, d: "नौ वाक़ियात, हर एक में एक सवाल" }
+      - { t: बुज़ुर्गों के वाक़ियात, u: /hi/stories/, d: "बारह वाक़ियात, हर एक में एक सवाल" }
       - { t: राह के अल्फ़ाज़, u: /hi/words/, d: "नब्बे अल्फ़ाज़, आसान मानी" }
       - { t: इल्म-ओ-मारिफ़त, u: /hi/knowledge/, d: "राह-ए-सुलूक के बारह मौज़ू" }
       - { t: Sawal Jawab, u: /sawal-jawab/, d: "Roman Hindi mein" }
   - { t: हर मज़हब का स्वागत, u: /hi/welcome/, s: welcome }
+  - { t: दुआ, u: /hi/dua/, s: dua }
 footer:
   en:
     name: Chishty Sufi Markaz
@@ -116,26 +140,31 @@ footer:
           - { t: Begin the Path, u: /begin/ }
           - { t: How to do zikr, u: /zikr/ }
           - { t: Daily Practice, u: /daily/ }
+          - { t: Awrad after each prayer, u: /awrad/ }
           - { t: Khatm-e-Khwajgan, u: /khatm-e-khwajgan/ }
           - { t: Sit by the Lamp, u: /lamp/ }
           - { t: For Your Heart, u: /heart/ }
+          - { t: Ask for dua, u: /dua/ }
       - h: Khwaja and Ajmer
         l:
           - { t: Khwaja Gharib Nawaz, u: /khwaja-gharib-nawaz/ }
           - { t: Coming to Ajmer Sharif, u: /khwaja-gharib-nawaz/ajmer-sharif/ }
           - { t: Every faith is welcome, u: /welcome/ }
           - { t: Urs Calendar, u: /calendar/ }
+          - { t: Chhati Sharif, u: /chhati-sharif/ }
           - { t: The Khadims of Ajmer, u: /khadims-of-ajmer/ }
       - h: The silsila
         l:
+          - { t: Syed Adil Ali Chishti, u: /syed-adil-ali-chishti/ }
+          - { t: Our Nisbat, u: /our-nisbat/ }
           - { t: What is a silsila?, u: /silsila/ }
           - { t: Finding a true murshid, u: /murshid/ }
           - { t: Bay‘at, u: /bayat/ }
           - { t: Shijra-e-Tariqat, u: /shijra-e-tariqat/ }
           - { t: Shijra-e-Nasab, u: /shijra-e-nasab/ }
-          - { t: Our Nisbat, u: /our-nisbat/ }
       - h: Learn
         l:
+          - { t: Shariat to Haqiqat, u: /shariat-tariqat-marifat-haqiqat/ }
           - { t: Sayings of the masters, u: /sayings/ }
           - { t: Stories, u: /stories/ }
           - { t: Tasawwuf, u: /knowledge/ }
@@ -155,12 +184,15 @@ footer:
           - { t: راستہ شروع کیجیے, u: /ur/begin/ }
           - { t: ذکر کیسے کریں, u: /ur/zikr/ }
           - { t: روز کا معمول, u: /ur/daily/ }
+          - { t: نماز کے بعد کے اوراد, u: /ur/awrad/ }
           - { t: ختمِ خواجگان, u: /ur/khatm-e-khwajgan/ }
           - { t: چراغ کے پاس بیٹھیے, u: /ur/lamp/ }
+          - { t: دعا کے لیے کہیے, u: /ur/dua/ }
       - h: خواجہ اور اجمیر
         l:
           - { t: خواجہ غریب نوازؒ, u: /ur/khwaja-gharib-nawaz/ }
           - { t: اجمیر شریف آنا, u: /ur/khwaja-gharib-nawaz/ajmer-sharif/ }
+          - { t: چھٹی شریف, u: /ur/chhati-sharif/ }
           - { t: اجمیر شریف کے خدام, u: /ur/khadims-of-ajmer/ }
           - { t: ہر مذہب کا استقبال, u: /ur/welcome/ }
       - h: سلسلہ
@@ -168,9 +200,11 @@ footer:
           - { t: سلسلہ کیا ہے؟, u: /ur/silsila/ }
           - { t: سچے مرشد کی پہچان, u: /ur/murshid/ }
           - { t: شجرۂ طریقت, u: /ur/shijra-e-tariqat/ }
+          - { t: شجرہ پڑھیے, u: /ur/shijra-chishtiya/ }
           - { t: شجرۂ نسب, u: /ur/shijra-e-nasab/ }
       - h: علم
         l:
+          - { t: شریعت سے حقیقت تک, u: /ur/shariat-tariqat-marifat-haqiqat/ }
           - { t: آپ کے دل کے لیے, u: /ur/heart/ }
           - { t: بزرگوں کے اقوال, u: /ur/sayings/ }
           - { t: بزرگوں کے واقعات, u: /ur/stories/ }
@@ -188,12 +222,15 @@ footer:
           - { t: राह शुरू कीजिए, u: /hi/begin/ }
           - { t: ज़िक्र कैसे करें, u: /hi/zikr/ }
           - { t: रोज़ का मामूल, u: /hi/daily/ }
+          - { t: नमाज़ के बाद के औराद, u: /hi/awrad/ }
           - { t: ख़त्म-ए-ख़्वाजगान, u: /hi/khatm-e-khwajgan/ }
           - { t: चिराग़ के पास बैठिए, u: /hi/lamp/ }
+          - { t: दुआ के लिए कहिए, u: /hi/dua/ }
       - h: ख़्वाजा और अजमेर
         l:
           - { t: ख़्वाजा ग़रीब नवाज़, u: /hi/khwaja-gharib-nawaz/ }
           - { t: अजमेर शरीफ़ आना, u: /hi/khwaja-gharib-nawaz/ajmer-sharif/ }
+          - { t: छठी शरीफ़, u: /hi/chhati-sharif/ }
           - { t: अजमेर शरीफ़ के ख़ुद्दाम, u: /hi/khadims-of-ajmer/ }
           - { t: हर मज़हब का स्वागत, u: /hi/welcome/ }
       - h: सिलसिला
@@ -201,9 +238,11 @@ footer:
           - { t: सिलसिला क्या है?, u: /hi/silsila/ }
           - { t: सच्चे मुर्शिद की पहचान, u: /hi/murshid/ }
           - { t: शजरा-ए-तरीक़त, u: /hi/shijra-e-tariqat/ }
+          - { t: शजरा पढ़िए, u: /hi/shijra-chishtiya/ }
           - { t: शजरा-ए-नसब, u: /hi/shijra-e-nasab/ }
       - h: इल्म
         l:
+          - { t: शरीअत से हक़ीक़त तक, u: /hi/shariat-tariqat-marifat-haqiqat/ }
           - { t: आपके दिल के लिए, u: /hi/heart/ }
           - { t: बुज़ुर्गों की बातें, u: /hi/sayings/ }
           - { t: बुज़ुर्गों के वाक़ियात, u: /hi/stories/ }

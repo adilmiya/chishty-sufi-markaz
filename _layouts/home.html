@@ -1,16 +1,27 @@
 ---
 layout: default
 ---
-{% assign t = site.data.path[page.lang] %}{% include lp.html %}
+{% assign t = site.data.path[page.lang] %}{% include lp.html %}{% capture img %}{{ '/assets/img/' | relative_url }}{% endcapture %}
 <section class="hero"><div class="wrap hero-in">
-<div class="hero-t"><p class="site-l">{{ t.kick }}</p><h1>{{ t.h }}</h1><p class="lead">{{ t.p }}</p>
-<p class="acts"><a class="btn gold" href="{{ lp | append: '/begin/' | relative_url }}">{{ t.a }}</a><a class="btn line" href="{{ lp | append: '/daily/' | relative_url }}">{{ t.b }}</a></p></div>
-<figure class="arch hero-a"><img src="{{ '/assets/img/dargah-arch.webp' | relative_url }}" width="900" height="1151" alt="{{ t.cap }}"></figure>
+<figure class="gate"><picture><source media="(max-width:50rem)" srcset="{{ img }}dargah-golden-wide-s.webp 720w, {{ img }}dargah-golden-wide.webp 1170w" sizes="62vw" width="1170" height="935"><img src="{{ img }}dargah-golden-arch.webp" width="720" height="935" alt="{{ t.cap }}" fetchpriority="high"></picture><svg viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 520V214c0-44 16-64 38-78 4-36 32-58 66-60C119 44 150 28 200 0c50 28 81 44 96 76 34 2 62 24 66 60 22 14 38 34 38 78v306"/></svg></figure>
+<div class="hero-t"><h1>{{ t.h }}</h1>
+<a class="host" href="{{ '/syed-adil-ali-chishti/' | relative_url }}"{% unless page.lang == 'en' %} hreflang="en"{% endunless %}><img src="{{ img }}syed-adil-ali-chishti.webp" width="800" height="1040" alt=""><span><b>{{ t.host_n }}</b><small>{{ t.host_r }}</small></span></a>
+<p class="lead">{{ t.p }}</p>
+<p class="acts"><a class="btn gold" href="{{ lp | append: '/begin/' | relative_url }}">{{ t.a }}</a><a class="btn line" href="{{ lp | append: '/dua/' | relative_url }}">{{ t.b }}</a></p></div>
 </div></section>
+
+<section class="band khd"><div class="wrap khd-in">
+<figure data-in>{% include pic.html n="syed-adil-with-abbu" w="1000" h="1020" small=true sizes="(min-width:50rem) 30rem, 100vw" alt=t.kh_alt %}<figcaption>{{ t.kh_c }}</figcaption></figure>
+<div><h2>{{ t.kh_h }}</h2><p class="big">{{ t.kh }}</p>
+<dl>{% for f in t.kh_f %}<div><dt>{{ f.t }}</dt><dd>{{ f.b }} <a href="{{ f.u | relative_url }}">{{ f.l }}</a></dd></div>{% endfor %}</dl>
+<p class="acts"><a class="btn" href="{{ '/syed-adil-ali-chishti/' | relative_url }}"{% unless page.lang == 'en' %} hreflang="en"{% endunless %}>{{ t.who_l }}</a><a class="more-l" href="{{ t.kh_b.u | relative_url }}">{{ t.kh_b.t }}</a></p></div>
+</div><div class="wrap">{% include people.html others=true %}</div></section>
 
 <section class="today"><div class="wrap"><div class="today-h"><h2>{{ t.today }}</h2><p data-hijri lang="{{ page.lang }}"></p></div>
 {% include today.html %}
-<div class="today-f"><p class="nx" data-next hidden><span>{{ t.next }}</span><a href="{{ '/calendar/' | relative_url }}"></a><em></em></p><p class="acts"><a class="btn" href="{{ lp | append: '/daily/' | relative_url }}">{{ t.open_daily }}</a></p></div>
+<div class="today-f"><p class="nx" data-next hidden><span>{{ t.next }}</span><a href="{{ '/calendar/' | relative_url }}"></a><em></em></p>
+<p class="nx" data-next-chhati><span>{{ t.next6 }}</span><a href="{{ lp | append: '/chhati-sharif/' | relative_url }}"><b>{{ t.next6_b }}</b></a><em>{{ t.next6_e }}</em></p>
+<p class="acts"><a class="btn" href="{{ lp | append: '/daily/' | relative_url }}">{{ t.open_daily }}</a></p></div>
 {% include urs-data.html %}</div></section>
 
 <section class="band every"><div class="wrap every-in"><a class="every-l" href="{{ lp | append: '/lamp/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include lamp-art.html %}</a>
@@ -20,20 +31,19 @@ layout: default
 <section class="band heart-b"><div class="wrap split"><div><h2>{{ t.heart_h }}</h2><p class="heart-p">{{ t.heart_p }}</p></div>{% include hearts-list.html %}</div></section>
 
 <section class="band path-b"><div class="wrap"><header><h2>{{ t.steps_h }}</h2><p class="big">{{ t.steps_p }}</p></header>
-<ol class="path7">{% for s in t.steps %}<li><a href="{{ lp | append: '/begin/' | relative_url }}#step-{{ forloop.index }}"><b>{{ s.t }}</b><i>{{ s.n }}</i><span>{{ s.s }}</span></a></li>{% endfor %}</ol>
+<ol class="path7" data-in>{% for s in t.steps %}<li><a href="{{ lp | append: '/begin/' | relative_url }}#step-{{ forloop.index }}"><b>{{ s.t }}</b><i>{{ s.n }}</i><span>{{ s.s }}</span></a></li>{% endfor %}</ol>
 <p class="acts"><a class="btn gold" href="{{ lp | append: '/begin/' | relative_url }}">{{ t.steps_l }}</a></p></div></section>
 
 <section class="band zikr-b"><div class="wrap split"><div><h2>{{ t.zikr_h }}</h2><p class="heart-p">{{ t.zikr }}</p></div>
 <ul class="chapters">{% for z in t.zikr_l %}<li><a href="{{ z.u | relative_url }}"><b>{{ z.t }}</b><span>{{ z.s }}</span></a></li>{% endfor %}</ul></div></section>
 
-{{ content }}
+<section class="band kgn"><div class="wrap"><div class="split"><h2>{{ t.kgn_h }}</h2><div><p class="big">{{ t.kgn }}</p><p>{{ t.kgn2 }}</p></div></div>
+<ul class="gates" data-in>{% for c in t.kgn_c %}<li><a href="{{ c.u | relative_url }}"><span class="gt"><img src="{{ img }}{{ c.i }}.webp" width="{{ c.w }}" height="{{ c.h }}" loading="lazy" decoding="async" alt="{{ c.a }}"><svg viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true"><path d="M0 520V214c0-44 16-64 38-78 4-36 32-58 66-60C119 44 150 28 200 0c50 28 81 44 96 76 34 2 62 24 66 60 22 14 38 34 38 78v306z"/></svg></span><b>{{ c.t }}</b><span>{{ c.s }}</span></a></li>{% endfor %}</ul>
+<p class="kgn-l">{% for c in t.kgn_l %}<a class="more-l" href="{{ c.u | relative_url }}">{{ c.t }}</a>{% endfor %}</p></div></section>
 
 {% include say-today.html home=true %}
 <ul hidden>{% for g in site.data.sayings.groups %}{% for s in g.s %}{% include say.html %}{% endfor %}{% endfor %}</ul>
 {% include say-dialog.html %}
-
-<section class="band who"><div class="wrap"><div class="split"><h2>{{ t.who_h }}</h2><div><p class="big">{{ t.who }}</p><p><a class="more-l" href="{{ '/syed-adil-ali-chishti/' | relative_url }}"{% unless page.lang == 'en' %} hreflang="en"{% endunless %}>{{ t.who_l }}</a></p></div></div>
-{% include people.html %}</div></section>
 
 {% if page.lang == 'en' %}{% include two-chains.html %}{% endif %}
 {% include write.html %}

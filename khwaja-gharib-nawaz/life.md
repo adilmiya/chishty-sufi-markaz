@@ -48,6 +48,8 @@ At Ajmer he lived with very little. His clothing was simple and his kitchen was 
 
 Khwaja Qutbuddin Bakhtiyar Kaki and Shaykh Hamiduddin Nagauri were trained by him. Through them his light reached Delhi, and from Delhi the whole of Hindustan.
 
+<figure class="photo wide">{% include pic.html n="dargah-dome-night" w="1400" h="641" small=true sizes="(min-width:72rem) 68rem, 100vw" alt="The dome of the Dargah shining against the night sky" %}<figcaption>The room where he lived and prayed is under this dome.</figcaption></figure>
+
 ## His passing
 
 He passed away on 6 Rajab 633 AH / March 1236 CE and was laid to rest in the room where he had lived and prayed. The tradition says that on his forehead was seen written: *Habib Allah mata fi hubb Allah*, "The beloved of Allah died in the love of Allah." For this he is also called *Habib-e-Ilah*.

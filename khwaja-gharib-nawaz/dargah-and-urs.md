@@ -15,6 +15,8 @@ write: true
 ---
 Our family has kept this rhythm for generations. This is how a day passes at the door of Khwaja Gharib Nawaz.
 
+<figure class="photo wide">{% include pic.html n="dargah-colour-lights" w="1400" h="567" small=true sizes="(min-width:72rem) 68rem, 100vw" alt="The lit dome of the Dargah at night under strings of red, blue and green lights" %}<figcaption>The Dargah under the lights of the Urs.</figcaption></figure>
+
 ## The day at the Dargah
 
 <dl class="dates">
@@ -26,7 +28,7 @@ Our family has kept this rhythm for generations. This is how a day passes at the
 <dt>All day</dt><dd><b>Langar</b>, the free kitchen, serves whoever comes.</dd>
 </dl>
 
-<figure class="photo"><img loading="lazy" src="{{ '/assets/img/qawwali.webp' | relative_url }}" width="1400" height="700" alt="Qawwals and listeners seated in the lamplit courtyard of the Dargah at night"><figcaption>Qawwali in the courtyard during the Urs.</figcaption></figure>
+<figure class="photo wide">{% include pic.html n="hauz-roses" w="1080" h="311" small=true sizes="(min-width:72rem) 68rem, 100vw" alt="People making wudu around a marble pool whose water is covered with rose petals" %}<figcaption>The pool where visitors make wudu, covered with rose petals.</figcaption></figure>
 
 ## The Urs
 
@@ -34,11 +36,19 @@ Our family has kept this rhythm for generations. This is how a day passes at the
 
 The Urs of Khwaja Gharib Nawaz is held from the first to the sixth of Rajab. The nights are given to dhikr, Qur'an and sama.
 
+<figure class="photo"><img loading="lazy" decoding="async" src="{{ '/assets/img/qawwali.webp' | relative_url }}" width="1400" height="700" alt="Qawwals and listeners seated in the lamplit courtyard of the Dargah at night"><figcaption>Qawwali in the courtyard during the Urs.</figcaption></figure>
+
+In the days before it, pilgrims walk to Ajmer from all over Hindustan, and many of them carry flags.
+
+<figure class="photo"><video muted playsinline loop controls preload="none" width="860" height="446" poster="{{ '/assets/img/urs-flags.webp' | relative_url }}" src="{{ '/assets/img/urs-flags.mp4' | relative_url }}" aria-label="Green, red and white flags carried through a street of Ajmer"></video><figcaption>Flags in a street of Ajmer. Eight seconds, without sound.</figcaption></figure>
+
 ### Chhati Sharif, the sixth of Rajab
 
 The sixth day is the centre of the Urs. In the morning the Khadims gather at the Mazar Sharif for the **reading of the Shijra**, the chain of masters, followed by *fariyad*, the prayer of petition.
 
 Before the closing, the qawwals sing the **Rang**, a song of joy associated with Amir Khusrau, at the door of the shrine, accompanied by rhythmic clapping. Then comes the **Qul**: the closing recitation and Fatiha. Its end is announced by the firing of a cannon, at about half past one in the afternoon.
+
+<figure class="photo">{% include pic.html n="dargah-golden-wide" w="1170" h="935" small=true sizes="(min-width:72rem) 68rem, 100vw" alt="The dome of the Dargah at night under strings of golden lights" %}<figcaption>Golden lights over the Dargah.</figcaption></figure>
 
 ### Dates
 

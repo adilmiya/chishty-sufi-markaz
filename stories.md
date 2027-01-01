@@ -3,7 +3,7 @@ title: Stories of the Masters
 permalink: /stories/
 seo_title: "Chishti Sufi stories: Khwaja Gharib Nawaz, Baba Farid, Nizamuddin"
 lead: The Chishtis taught by telling stories. Read one slowly, and carry it with you for a day.
-description: "Nine short stories of the Chishti Sufi masters, with what each one asks of us: Khwaja Gharib Nawaz, Baba Farid, Nizamuddin Awliya, Qutbuddin Kaki and others."
+description: "Twelve short stories of the Chishti Sufi masters, and what each one asks of us: Khwaja Gharib Nawaz, Baba Farid, Nizamuddin Awliya, Qutbuddin Kaki and others."
 section: stories
 crumbs: [{ t: Stories of the Masters, u: /stories/ }]
 refs: [fawaid, siyar-awliya, jamali, khayr, surur, kashf, qushayri]
@@ -39,4 +39,13 @@ write: true
 <section id="hunt"><h2>The hunt</h2>
 <p>Ibrahim ibn Adham was a prince of Balkh. He was riding after a deer when he heard a voice: “Were you created for this? Were you commanded to do this?” He got down from his horse and left the palace. Afterwards he earned his bread with his own hands, harvesting and guarding other people’s orchards.</p>
 <p class="ask">Ask yourself his question once today, in the middle of your work.</p></section>
+<section id="jug"><h2>The jug of water</h2>
+<p>On a cold night the mother of Bayazid of Bistam asked him for water. The jug was empty, so he went down to the river. When he came back, she had fallen asleep. He stood beside her with the jug in his hand. When she woke, his fingers had frozen to the handle. “Why did you not put it down?” she asked. “I was afraid,” he said, “that you might wake and not find me here.” She drank, and she prayed for him. In later years he said that everything he had looked for in all his striving came to him through that dua.</p>
+<p class="ask">Who in your house would be glad of a glass of water from your hand?</p></section>
+<section id="deer"><h2>The deer</h2>
+<p>Baba Farid told this one. Majnu had eaten nothing all day. At last a deer ran into his net. He bowed to her, and he opened the net. “Her eyes are like Layla’s eyes,” he said. “How could I hurt her?”</p>
+<p class="ask">If you love the Maker, whom will you be gentle with today?</p></section>
+<section id="water"><h2>The day the kitchen was empty</h2>
+<p>In the khanqah of Khwaja Qutbuddin at Delhi there were days with nothing to eat, and the guests still came. On those days he told his people to offer each guest water. Nobody was to leave that door without having been given something.</p>
+<p class="ask">You may have very little today. What is the glass of water that you can still offer?</p></section>
 </div>

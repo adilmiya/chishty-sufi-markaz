@@ -1,0 +1,3 @@
+{%- comment -%} One act at three depths. page.acts: h (the heads) and r (the rows). {%- endcomment -%}
+<table class="nbr acts3"><thead><tr><td></td>{% for h in page.acts.h %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+<tbody>{% for r in page.acts.r %}<tr><th scope="row">{{ r[0] }}</th>{% for h in page.acts.h %}<td data-l="{{ h }}">{{ r[forloop.index] }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>

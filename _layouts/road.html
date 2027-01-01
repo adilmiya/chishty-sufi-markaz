@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% include pagehead.html %}
+<div class="wrap prose-wrap kh-i"><div class="prose"><div class="answer"><h2>{{ page.answer_h }}</h2><p>{{ page.answer }}</p></div></div></div>
+<section class="band road-b" aria-labelledby="st-h"><div class="wrap road-in"><div class="road-f" data-in>{% include arches4.html %}</div>
+<div><h2 id="st-h">{{ page.st_h }}</h2><p class="big">{{ page.st_p }}</p>
+<ol class="road4">{% for s in page.st %}<li id="{{ s.id }}"><h3>{{ s.t }}{% if s.u %} <span lang="ur" dir="rtl">{{ s.u }}</span>{% endif %}</h3><p class="road-s">{{ s.s }}</p><p>{{ s.b }}</p></li>{% endfor %}</ol></div></div></section>
+<div class="wrap prose-wrap"><div class="prose">
+{{ content }}
+{% include more.html %}</div></div>
+{% include write.html %}

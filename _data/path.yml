@@ -1,13 +1,39 @@
 en:
-  kick: Chishty Sufi Markaz, Ajmer Sharif
   h: The door of Khwaja Gharib Nawaz is open
-  p: Come as you are, from any faith. Find a little remembrance for each day, the company of the masters, and someone at Ajmer to write to when your heart has a question.
+  p: His family has been in the khidmat of the Khwaja for more than eight hundred years, from the very beginning. Come as you are, from any faith. There is zikr here for each day, and someone at Ajmer to write to.
   a: Begin the path
-  b: Today’s practice
-  cap: The Dargah of Khwaja Gharib Nawaz, Ajmer Sharif
+  b: Ask for dua at the Dargah
+  cap: The dome of the Dargah of Khwaja Gharib Nawaz at night, under strings of golden lights
+  host_n: Syed Adil Ali Chishti
+  host_r: Hereditary Khadim of Khwaja Gharib Nawaz and Gaddi Nashin, Dargah Ajmer Sharif
+  kh_h: More than eight hundred years in his khidmat
+  kh: When Khwaja Gharib Nawaz came to Ajmer, his cousin Hazrat Khwaja Syed Fakhruddin Gurdezi came with him and stayed at his door. Syed Adil Ali Chishti is the twenty-fourth generation from him. His grandfather was in khidmat in the sanctum every day. The khidmat goes on today.
+  kh_f:
+    - { t: By blood, b: "A Sayyid family of Ajmer, in one unbroken line from the Khwaja’s cousin and Khadim-e-Khas.", u: /shijra-e-nasab/, l: Shijra-e-Nasab }
+    - { t: By Tariqat, b: "Murid and khalifa of Shah Zarif Ahmad Quddusi (R.A.), with ijazat to give bay‘at in the Chishti silsila.", u: /shijra-e-tariqat/, l: Shijra-e-Tariqat }
+    - { t: At the Dargah, b: "Hereditary Khadim, Gaddi Nashin and key holder at the greatest Sufi markaz of the Indian subcontinent.", u: /khadims-of-ajmer/, l: The Khadims of Ajmer }
+  kh_alt: "Syed Adil Ali Chishti and his father, Haji Syed Iqbal Ali Chishty, in turbans and saffron scarves before the silver door"
+  kh_c: With his father, Haji Syed Iqbal Ali Chishty, at the silver door of the Dargah
+  kh_b: { t: Our nisbat with the Khwaja, u: /our-nisbat/ }
+  kgn_h: The one whose path this is
+  kgn: Hazrat Khwaja Moinuddin Hasan Chishti (R.A.) is <b>Sultan-ul-Hind</b>, the Sultan of Hind. The world calls him <b>Gharib Nawaz</b>, the one who cherishes the poor.
+  kgn2: He came to Ajmer with no army and no treasury, and emperors later walked to his door. He asked three things of a seeker. Be generous like the river, affectionate like the sun and hospitable like the earth.
+  kgn_c:
+    - { t: His life, s: "An orphan with an orchard, and the road that led him to Ajmer.", u: /khwaja-gharib-nawaz/life/, i: card-life, w: 553, h: 692, a: "The dome shining at night" }
+    - { t: His rank in Hind, s: "Why the world calls him Sultan-ul-Hind.", u: /khwaja-gharib-nawaz/sultan-ul-hind/, i: card-rank, w: 600, h: 750, a: "The dome under the coloured lights of the Urs" }
+    - { t: Coming to Ajmer, s: "Who can come, and what happens when you arrive.", u: /khwaja-gharib-nawaz/ajmer-sharif/, i: card-ajmer, w: 600, h: 750, a: "The white dome in the morning, with the houses of Ajmer on the hill behind it" }
+    - { t: His langar, s: "One kitchen for every religion, for eight centuries.", u: /knowledge/khidmat-e-khalq/, i: card-langar, w: 600, h: 750, a: "Rows of bowls of sweet food in the courtyard at night" }
+  kgn_l:
+    - { t: His teachings, u: /khwaja-gharib-nawaz/teachings/ }
+    - { t: The Dargah and the Urs, u: /khwaja-gharib-nawaz/dargah-and-urs/ }
+    - { t: What is a silsila?, u: /silsila/ }
   today: Today
   act: One thing to do today
   next: Next Urs of the silsila
+  next6: The next Chhati Sharif
+  next6_b: The sixth of the Islamic month
+  next6_e: The sixth is the day he is remembered at Ajmer
+  all6: What happens on that day
   all_urs: See the whole year
   open_daily: Sit for today’s remembrance
   every_h: Every faith is welcome
@@ -20,6 +46,8 @@ en:
     - { t: How to do zikr, s: "A first sitting, step by step, and what to do when the mind runs away.", u: /zikr/ }
     - { t: Khatm-e-Khwajgan, s: "The remembrance that the Chishti masters read together. You read, and the page counts.", u: /khatm-e-khwajgan/ }
     - { t: Daily practice, s: "Five short remembrances for morning and night, with a counter.", u: /daily/ }
+    - { t: Awrad after each prayer, s: "What our silsila reads from Fajr to Tahajjud, counted for you.", u: /awrad/ }
+    - { t: The Twelve Tasbih, s: "The zikr aloud of the Chishtis, step by step.", u: /bara-tasbih/ }
   heart_h: What has brought you here today?
   heart_p: Choose what is nearest to your heart. You will find a verse, a word from the path, and one thing you can do before the day ends.
   heart_do: Do this today
@@ -27,13 +55,11 @@ en:
   steps_p: This is how the Chishtis have walked for eight centuries. Nobody walks it in a day. Take the first step and stay with it.
   steps_l: Read all seven steps
   steps_do: Begin here
-  who_h: Who will answer you
-  who: Syed Adil Ali Chishti is Gaddi Nashin at Dargah Ajmer Sharif. By blood he is the twenty-fourth generation from Hazrat Khwaja Syed Fakhruddin Gurdezi, Khadim-e-Khas of Khwaja Gharib Nawaz. By Tariqat he is in the Khwaja’s own silsila, through his murshid Shah Zarif Ahmad Quddusi (R.A.).
   who_l: Know him
   dada: Grandfather
   abbu: Father
   mur: Murshid
-  self: Gaddi Nashin, Dargah Ajmer Sharif
+  self: Hereditary Khadim and Gaddi Nashin, Dargah Ajmer Sharif
   write_h: You do not have to walk alone
   write_p: Write from any country and any faith, in English, Urdu or Hindi. Ask for dua, ask a question, or say that you wish to walk this path.
   write: Write to Syed Adil Ali Chishti
@@ -103,15 +129,41 @@ en:
   heart_t: For Your Heart
   heart_l: Ten doors for ten states of the heart. Behind each one is a verse, a word from the path, and something to do today.
 ur:
-  kick: چشتی صوفی مرکز، اجمیر شریف
   h: خواجہ غریب نواز کا در کھلا ہے
-  p: جیسے ہیں ویسے آئیے، کسی بھی مذہب سے۔ روز کا تھوڑا سا ذکر، بزرگوں کی صحبت، اور اجمیر میں کوئی جسے دل کا سوال لکھا جا سکے۔
+  p: ان کا خاندان آٹھ سو سال سے زیادہ عرصے سے، بالکل ابتدا سے، خواجہ صاحب کی خدمت میں ہے۔ جیسے ہیں ویسے آئیے، کسی بھی مذہب سے۔ یہاں ہر دن کے لیے ذکر ہے، اور اجمیر میں کوئی ہے جسے آپ لکھ سکتے ہیں۔
   a: راستہ شروع کیجیے
-  b: آج کا معمول
-  cap: درگاہ خواجہ غریب نواز، اجمیر شریف
+  b: درگاہ میں دعا کے لیے کہیے
+  cap: رات کو سنہری روشنیوں کی لڑیوں کے نیچے خواجہ غریب نواز کی درگاہ کا گنبد
+  host_n: سید عادل علی چشتی
+  host_r: موروثی خادمِ خواجہ غریب نوازؒ اور گدی نشین، درگاہ اجمیر شریف
+  kh_h: آٹھ سو سال سے زیادہ، خواجہ کی خدمت میں
+  kh: خواجہ غریب نوازؒ اجمیر تشریف لائے تو رشتے کے بھائی حضرت خواجہ سید فخر الدین گردیزیؒ ان کے ساتھ تھے، اور پھر وہ اسی در پر ٹھہر گئے۔ سید عادل علی چشتی ان کی چوبیسویں پشت میں ہیں۔ ان کے دادا ہر روز آستانے کے اندر خدمت میں رہتے تھے۔ یہ خدمت آج بھی جاری ہے۔
+  kh_f:
+    - { t: نسب سے, b: "اجمیر کا سید خاندان، جس کا سلسلہ خواجہ صاحب کے بھائی اور خادمِ خاص سے بغیر ٹوٹے چلا آتا ہے۔", u: /ur/shijra-e-nasab/, l: شجرۂ نسب }
+    - { t: طریقت سے, b: "شاہ ظریف احمد قدوسیؒ کے مرید اور خلیفہ و مجاز۔ چشتی سلسلے میں بیعت لینے کی اجازت رکھتے ہیں۔", u: /ur/shijra-e-tariqat/, l: شجرۂ طریقت }
+    - { t: درگاہ میں, b: "موروثی خادم، گدی نشین اور کلید بردار، برصغیر کے سب سے بڑے صوفی مرکز میں۔", u: /ur/khadims-of-ajmer/, l: اجمیر شریف کے خدام }
+  kh_alt: سید عادل علی چشتی اور ان کے والد حاجی سید اقبال علی چشتی، درگاہ کے چاندی کے دروازے کے سامنے
+  kh_c: اپنے والد حاجی سید اقبال علی چشتی کے ساتھ، درگاہ کے چاندی کے دروازے پر
+  kh_b: { t: اجمیر شریف کے خدام, u: /ur/khadims-of-ajmer/ }
+  kgn_h: یہ راہ جن کی ہے
+  kgn: حضرت خواجہ معین الدین حسن چشتیؒ <b>سلطان الہند</b> ہیں، ہند کے سلطان۔ دنیا انہیں <b>غریب نواز</b> کہتی ہے، یعنی غریبوں کو نوازنے والا۔
+  kgn2: وہ اجمیر آئے تو نہ لشکر ساتھ تھا نہ خزانہ۔ بعد میں بادشاہ ان کے در پر پیدل آئے۔ وہ طالب سے تین باتیں چاہتے تھے۔ دریا جیسی سخاوت، سورج جیسی شفقت اور زمین جیسی تواضع۔
+  kgn_c:
+    - { t: آپ کی زندگی, s: "ایک یتیم، ایک باغ، اور وہ سفر جو اجمیر پر ٹھہرا۔", u: /ur/khwaja-gharib-nawaz/, i: card-life, w: 553, h: 692, a: "رات کو چمکتا ہوا گنبد" }
+    - { t: ہند میں آپ کا مرتبہ, s: "دنیا انہیں سلطان الہند کیوں کہتی ہے۔", u: "/ur/khwaja-gharib-nawaz/#names", i: card-rank, w: 600, h: 750, a: "عرس کی رنگین روشنیوں میں گنبد" }
+    - { t: اجمیر شریف آنا, s: "کون آ سکتا ہے، اور پہنچ کر کیا ہوتا ہے۔", u: /ur/khwaja-gharib-nawaz/ajmer-sharif/, i: card-ajmer, w: 600, h: 750, a: "صبح کا سفید گنبد، پیچھے پہاڑی پر اجمیر کے مکان" }
+    - { t: آپ کا لنگر, s: "آٹھ صدیوں سے ہر مذہب کے لیے ایک باورچی خانہ۔", u: /ur/welcome/, i: card-langar, w: 600, h: 750, a: "رات کو صحن میں میٹھے کھانے کے پیالوں کی قطاریں" }
+  kgn_l:
+    - { t: بزرگوں کے اقوال, u: /ur/sayings/ }
+    - { t: سلسلہ کیا ہے؟, u: /ur/silsila/ }
+    - { t: سچے مرشد کی پہچان, u: /ur/murshid/ }
   today: آج
   act: آج کا ایک عمل
   next: سلسلے کا اگلا عرس
+  next6: اگلی چھٹی شریف
+  next6_b: اسلامی مہینے کی چھ تاریخ
+  next6_e: اس دن اجمیر میں خواجہ صاحب کو یاد کیا جاتا ہے
+  all6: اس دن کیا ہوتا ہے
   all_urs: پورے سال کے عرس دیکھیے
   open_daily: آج کے ذکر کے لیے بیٹھیے
   every_h: ہر مذہب کا استقبال ہے
@@ -124,6 +176,8 @@ ur:
     - { t: ذکر کیسے کریں, s: "پہلی بیٹھک قدم بہ قدم، اور دھیان بھٹکے تو کیا کریں۔", u: /ur/zikr/ }
     - { t: ختمِ خواجگان, s: "وہ ذکر جو چشتی بزرگ مل کر پڑھتے آئے ہیں۔ آپ پڑھیے، گنتی یہ صفحہ کرے گا۔", u: /ur/khatm-e-khwajgan/ }
     - { t: روز کا معمول, s: "صبح اور رات کے پانچ چھوٹے ذکر، گنتی کے ساتھ۔", u: /ur/daily/ }
+    - { t: نماز کے بعد کے اوراد, s: "فجر سے تہجد تک ہمارے سلسلے میں جو پڑھا جاتا ہے، گنتی کے ساتھ۔", u: /ur/awrad/ }
+    - { t: بارہ تسبیح, s: "چشتیوں کا ذکرِ جہر، قدم بہ قدم۔", u: /ur/bara-tasbih/ }
   heart_h: آج آپ کو یہاں کیا لے آیا؟
   heart_p: جو بات دل کے سب سے قریب ہو، اسے چنیے۔ وہاں ایک آیت، راستے کی ایک بات، اور آج ہی کرنے کا ایک کام ملے گا۔
   heart_do: آج یہ کیجیے
@@ -131,13 +185,11 @@ ur:
   steps_p: چشتی بزرگ آٹھ صدیوں سے اسی طرح چلتے آئے ہیں۔ کوئی اسے ایک دن میں طے نہیں کرتا۔ پہلا قدم اٹھائیے اور اس پر قائم رہیے۔
   steps_l: ساتوں قدم پڑھیے
   steps_do: یہاں سے شروع کیجیے
-  who_h: آپ کو جواب کون دے گا
-  who: سید عادل علی چشتی درگاہ اجمیر شریف کے گدی نشین ہیں۔ نسب سے وہ حضرت خواجہ سید فخرالدین گردیزیؒ کی چوبیسویں پشت ہیں، جو خواجہ غریب نوازؒ کے خادمِ خاص تھے۔ طریقت سے وہ اپنے مرشد شاہ ظریف احمد قدوسیؒ کے ذریعے خواجہ صاحب ہی کے سلسلے میں ہیں۔
   who_l: ان کے بارے میں پڑھیے
   dada: دادا
   abbu: والد
   mur: مرشد
-  self: گدی نشین، درگاہ اجمیر شریف
+  self: موروثی خادم اور گدی نشین، درگاہ اجمیر شریف
   write_h: آپ کو اکیلے نہیں چلنا
   write_p: کسی بھی ملک اور کسی بھی مذہب سے لکھیے، اردو، ہندی یا انگریزی میں۔ دعا کے لیے کہیے، سوال پوچھیے، یا بتائیے کہ آپ اس راستے پر چلنا چاہتے ہیں۔
   write: سید عادل علی چشتی کو لکھیے
@@ -210,15 +262,41 @@ ur:
   heart_t: آپ کے دل کے لیے
   heart_l: دل کی دس حالتیں، دس دروازے۔ ہر دروازے کے پیچھے ایک آیت، راستے کی ایک بات، اور آج کرنے کا ایک کام۔
 hi:
-  kick: चिश्ती सूफ़ी मरकज़, अजमेर शरीफ़
   h: ख़्वाजा ग़रीब नवाज़ का दर खुला है
-  p: जैसे हैं वैसे आइए, किसी भी मज़हब से। रोज़ का थोड़ा सा ज़िक्र, बुज़ुर्गों की सोहबत, और अजमेर में कोई, जिसे दिल का सवाल लिखा जा सके।
+  p: इनका ख़ानदान आठ सौ साल से ज़्यादा अरसे से, बिल्कुल शुरू से, ख़्वाजा साहब की ख़िदमत में है। जैसे हैं वैसे आइए, किसी भी मज़हब से। यहाँ हर दिन के लिए ज़िक्र है, और अजमेर में कोई है जिसे आप लिख सकते हैं।
   a: राह शुरू कीजिए
-  b: आज का मामूल
-  cap: दरगाह ख़्वाजा ग़रीब नवाज़, अजमेर शरीफ़
+  b: दरगाह में दुआ के लिए कहिए
+  cap: रात को सुनहरी रौशनियों की लड़ियों के नीचे ख़्वाजा ग़रीब नवाज़ की दरगाह का गुंबद
+  host_n: सैयद आदिल अली चिश्ती
+  host_r: मौरूसी ख़ादिम-ए-ख़्वाजा ग़रीब नवाज़ और गद्दी नशीन, दरगाह अजमेर शरीफ़
+  kh_h: आठ सौ साल से ज़्यादा, ख़्वाजा की ख़िदमत में
+  kh: ख़्वाजा ग़रीब नवाज़ अजमेर तशरीफ़ लाए तो रिश्ते के भाई हज़रत ख़्वाजा सैयद फ़ख़रुद्दीन गर्देज़ी (र.अ.) उनके साथ थे, और फिर वे इसी दर पर ठहर गए। सैयद आदिल अली चिश्ती उनकी चौबीसवीं पुश्त में हैं। इनके दादा हर रोज़ आस्ताने के अंदर ख़िदमत में रहते थे। यह ख़िदमत आज भी जारी है।
+  kh_f:
+    - { t: नसब से, b: "अजमेर का सैयद ख़ानदान, जिसका सिलसिला ख़्वाजा साहब के भाई और ख़ादिम-ए-ख़ास से बिना टूटे चला आता है।", u: /hi/shijra-e-nasab/, l: शजरा-ए-नसब }
+    - { t: तरीक़त से, b: "शाह ज़रीफ़ अहमद क़ुद्दूसी (र.अ.) के मुरीद और ख़लीफ़ा। चिश्ती सिलसिले में बैअत लेने की इजाज़त रखते हैं।", u: /hi/shijra-e-tariqat/, l: शजरा-ए-तरीक़त }
+    - { t: दरगाह में, b: "मौरूसी ख़ादिम, गद्दी नशीन और कलीद-बरदार, बर्र-ए-सग़ीर के सबसे बड़े सूफ़ी मरकज़ में।", u: /hi/khadims-of-ajmer/, l: अजमेर शरीफ़ के ख़ुद्दाम }
+  kh_alt: सैयद आदिल अली चिश्ती और उनके वालिद हाजी सैयद इक़बाल अली चिश्ती, दरगाह के चाँदी के दरवाज़े के सामने
+  kh_c: अपने वालिद हाजी सैयद इक़बाल अली चिश्ती के साथ, दरगाह के चाँदी के दरवाज़े पर
+  kh_b: { t: अजमेर शरीफ़ के ख़ुद्दाम, u: /hi/khadims-of-ajmer/ }
+  kgn_h: यह राह जिनकी है
+  kgn: हज़रत ख़्वाजा मोइनुद्दीन हसन चिश्ती (र.अ.) <b>सुल्तान-उल-हिन्द</b> हैं, हिन्द के सुल्तान। दुनिया उन्हें <b>ग़रीब नवाज़</b> कहती है, यानी ग़रीबों को नवाज़ने वाला।
+  kgn2: वे अजमेर आए तो न लश्कर साथ था, न ख़ज़ाना। बाद में बादशाह उनके दर पर पैदल आए। वे तालिब से तीन बातें चाहते थे। दरिया जैसी सख़ावत, सूरज जैसी शफ़क़त और ज़मीन जैसी तवाज़ो।
+  kgn_c:
+    - { t: आपकी ज़िंदगी, s: "एक यतीम, एक बाग़, और वह सफ़र जो अजमेर पर ठहरा।", u: /hi/khwaja-gharib-nawaz/, i: card-life, w: 553, h: 692, a: "रात को चमकता हुआ गुंबद" }
+    - { t: हिन्द में आपका मर्तबा, s: "दुनिया उन्हें सुल्तान-उल-हिन्द क्यों कहती है।", u: "/hi/khwaja-gharib-nawaz/#names", i: card-rank, w: 600, h: 750, a: "उर्स की रंगीन रौशनियों में गुंबद" }
+    - { t: अजमेर शरीफ़ आना, s: "कौन आ सकता है, और पहुँचकर क्या होता है।", u: /hi/khwaja-gharib-nawaz/ajmer-sharif/, i: card-ajmer, w: 600, h: 750, a: "सुबह का सफ़ेद गुंबद, पीछे पहाड़ी पर अजमेर के मकान" }
+    - { t: आपका लंगर, s: "आठ सदियों से हर मज़हब के लिए एक रसोई।", u: /hi/welcome/, i: card-langar, w: 600, h: 750, a: "रात को सहन में मीठे खाने के प्यालों की क़तारें" }
+  kgn_l:
+    - { t: बुज़ुर्गों की बातें, u: /hi/sayings/ }
+    - { t: सिलसिला क्या है?, u: /hi/silsila/ }
+    - { t: सच्चे मुर्शिद की पहचान, u: /hi/murshid/ }
   today: आज
   act: आज का एक अमल
   next: सिलसिले का अगला उर्स
+  next6: अगली छठी शरीफ़
+  next6_b: इस्लामी महीने की छह तारीख़
+  next6_e: इस दिन अजमेर में ख़्वाजा साहब को याद किया जाता है
+  all6: उस दिन क्या होता है
   all_urs: पूरे साल के उर्स देखिए
   open_daily: आज के ज़िक्र के लिए बैठिए
   every_h: हर मज़हब का स्वागत है
@@ -231,6 +309,8 @@ hi:
     - { t: ज़िक्र कैसे करें, s: "पहली बैठक क़दम ब क़दम, और ध्यान भटके तो क्या करें।", u: /hi/zikr/ }
     - { t: ख़त्म-ए-ख़्वाजगान, s: "वह ज़िक्र जो चिश्ती बुज़ुर्ग मिलकर पढ़ते आए हैं। आप पढ़िए, गिनती यह सफ़हा करेगा।", u: /hi/khatm-e-khwajgan/ }
     - { t: रोज़ का मामूल, s: "सुबह और रात के पाँच छोटे ज़िक्र, गिनती के साथ।", u: /hi/daily/ }
+    - { t: नमाज़ के बाद के औराद, s: "फ़ज्र से तहज्जुद तक हमारे सिलसिले में जो पढ़ा जाता है, गिनती के साथ।", u: /hi/awrad/ }
+    - { t: बारह तस्बीह, s: "चिश्तियों का ज़िक्र-ए-जहर, क़दम ब क़दम।", u: /hi/bara-tasbih/ }
   heart_h: आज आपको यहाँ क्या ले आया?
   heart_p: जो बात दिल के सबसे क़रीब हो, उसे चुनिए। वहाँ एक आयत, राह की एक बात और आज ही करने का एक काम मिलेगा।
   heart_do: आज यह कीजिए
@@ -238,13 +318,11 @@ hi:
   steps_p: चिश्ती बुज़ुर्ग आठ सदियों से इसी तरह चलते आए हैं। कोई इसे एक दिन में तय नहीं करता। पहला क़दम उठाइए और उस पर क़ायम रहिए।
   steps_l: सातों क़दम पढ़िए
   steps_do: यहाँ से शुरू कीजिए
-  who_h: आपको जवाब कौन देगा
-  who: सैयद आदिल अली चिश्ती दरगाह अजमेर शरीफ़ के गद्दी नशीन हैं। नसब से वे हज़रत ख़्वाजा सैयद फ़ख़रुद्दीन गर्देज़ी (र.अ.) की चौबीसवीं पुश्त हैं, जो ख़्वाजा ग़रीब नवाज़ के ख़ादिम-ए-ख़ास थे। तरीक़त से वे अपने मुर्शिद शाह ज़रीफ़ अहमद क़ुद्दूसी (र.अ.) के ज़रिए ख़्वाजा साहब ही के सिलसिले में हैं।
   who_l: उनके बारे में पढ़िए
   dada: दादा
   abbu: वालिद
   mur: मुर्शिद
-  self: गद्दी नशीन, दरगाह अजमेर शरीफ़
+  self: मौरूसी ख़ादिम और गद्दी नशीन, दरगाह अजमेर शरीफ़
   write_h: आपको अकेले नहीं चलना है
   write_p: किसी भी मुल्क और किसी भी मज़हब से लिखिए, हिन्दी, उर्दू या अंग्रेज़ी में। दुआ के लिए कहिए, सवाल पूछिए, या बताइए कि आप इस राह पर चलना चाहते हैं।
   write: सैयद आदिल अली चिश्ती को लिखिए
