@@ -1,0 +1,3 @@
+{%- comment -%} A dua or durood of _data/duas.yml: Arabic, how to read it, meaning and when. k: its key. {%- endcomment -%}
+{%- assign i = site.data.duas[include.k] -%}{%- assign l = i[page.lang] -%}
+<figure class="verse dua"><p lang="ar" dir="rtl" class="{% if i.q %}qar{% else %}har{% endif %}">{{ i.ar }}</p>{% if l.r %}<p class="kh-r">{{ l.r }}</p>{% endif %}<p class="dua-m">{{ l.m }}</p><figcaption>{{ l.w }}</figcaption></figure>

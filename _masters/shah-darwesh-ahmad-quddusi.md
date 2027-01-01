@@ -17,4 +17,4 @@ printed: "27 Dhu al-hijja 1355 AH, Gangoh"
 printed_ur: "۲۷ ذی الحجہ ۱۳۵۵ھ، گنگوہ"
 printed_hi: "27 ज़िलहिज्जा 1355 हिजरी, गंगोह"
 ---
-The printed Shijra describes Shah Darwesh Ahmad Quddusi as Sajjada Nashin of Hazrat Qutb-ul-Alam, that is, of the dargah of Shaykh Abd al-Quddus at Gangoh. With him the line, which had lived in Delhi for several generations, returned to Gangoh.
+Our Shijra describes Shah Darwesh Ahmad Quddusi as Sajjada Nashin of Hazrat Qutb-ul-Alam, that is, of the dargah of Shaykh Abd al-Quddus at Gangoh. With him the line, which had lived in Delhi for several generations, returned to Gangoh.

@@ -17,4 +17,4 @@ printed: "6 Rajab 1395 AH"
 printed_ur: "۶ رجب ۱۳۹۵ھ"
 printed_hi: "6 रजब 1395 हिजरी"
 ---
-The printed Shijra gives him the titles *Hadina wa Murshidana*, our guide and murshid, *Shaykh-e-Tariqat* and *Pir Dastgir Roshan Zamir*. It records his passing on 6 Rajab 1395 AH, the same day of the year as the passing of Khwaja Gharib Nawaz.
+Our Shijra gives him the titles *Hadina wa Murshidana*, our guide and murshid, *Shaykh-e-Tariqat* and *Pir Dastgir Roshan Zamir*. It records his passing on 6 Rajab 1395 AH, the same day of the year as the passing of Khwaja Gharib Nawaz.

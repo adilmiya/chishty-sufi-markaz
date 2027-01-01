@@ -36,6 +36,13 @@ if(sh){
   var openHash=function(){var id=decodeURIComponent(location.hash.slice(1)),n=id&&d.getElementById(id),x=n&&n.matches('.node')&&$('details',n);if(x){x.open=true;n.scrollIntoView()}};
   window.addEventListener('hashchange',openHash);openHash();
 }
+// the Shijra to read: one script, the other, or both
+var seg=$('[data-seg]');
+if(seg){
+  var sl=$('.sj-l'),see=function(v){sl.dataset.see=v;press($('[data-v='+v+']',seg))};
+  seg.hidden=false;see(matchMedia('(max-width:50rem)').matches?'own':'both');
+  seg.addEventListener('click',function(e){var b=e.target.closest('button');if(b)see(b.dataset.v)});
+}
 var beads=$('.beads'),here=beads&&$('.here',beads);
 if(here)beads.scrollLeft+=here.getBoundingClientRect().left+here.offsetWidth/2-beads.getBoundingClientRect().left-beads.clientWidth/2;
 
@@ -92,7 +99,8 @@ if(sf){
 
 // contact
 var cf=$('.cform');
-if(cf&&/[?&]about=path/.test(location.search))$('[data-about=path]',cf).selected=true;
+var ab=cf&&(location.search.match(/[?&]about=(path|dua|live|visit)/)||[])[1];
+if(ab)$('[data-about='+ab+']',cf).selected=true;
 if(cf)cf.addEventListener('submit',function(e){
   e.preventDefault();
   var n=cf.elements.name,m=cf.elements.message,bad=[n,m].filter(function(x){var b=!x.value.trim();x.setAttribute('aria-invalid',b);return b});
@@ -103,6 +111,8 @@ if(cf)cf.addEventListener('submit',function(e){
 
 // today: Ajmer time, one verse and one act a day
 var today=Math.floor((Date.now()+198e5)/864e5),lang=d.documentElement.lang;
+// the visitor's own day, so that a count kept abroad does not start again in the evening
+var here2=new Date(),mine=here2.getFullYear()*1e4+here2.getMonth()*100+here2.getDate();
 $$('[data-days]').forEach(function(ol){$$('li',ol).forEach(function(li,i,a){li.hidden=i!==today%a.length})});
 
 // Islamic date for India: one day after Umm al-Qura
@@ -111,7 +121,7 @@ var loc={en:'en-GB',ur:'ur-PK-u-nu-latn',hi:'hi-IN-u-nu-latn'}[lang]||'en-GB',hm
   ur:['محرم','صفر','ربیع الاول','ربیع الثانی','جمادی الاول','جمادی الثانی','رجب','شعبان','رمضان','شوال','ذی القعدہ','ذی الحجہ'],
   hi:['मुहर्रम','सफ़र','रबीउल अव्वल','रबीउस्सानी','जमादिउल अव्वल','जमादिउस्सानी','रजब','शाबान','रमज़ान','शव्वाल','ज़िलक़ादा','ज़िलहिज्जा']}[lang];
 var hf;try{hf=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric',year:'numeric',timeZone:'UTC'});if(hf.resolvedOptions().calendar!=='islamic-umalqura')hf=null}catch(x){hf=null}
-if(hf&&($('[data-hijri]')||$('[data-next]'))){
+if(hf&&$('[data-hijri],[data-next],[data-chhati],[data-next-chhati]')){
   var hij=function(n){var o={};hf.formatToParts(new Date((n-1)*864e5)).forEach(function(p){o[p.type]=parseInt(p.value,10)});return o};
   var greg=function(n,o){return new Intl.DateTimeFormat(loc,Object.assign({timeZone:'UTC',day:'numeric',month:'long'},o)).format(new Date(n*864e5))};
   var h0=hij(today);
@@ -123,6 +133,10 @@ if(hf&&($('[data-hijri]')||$('[data-next]'))){
     if(best){var na=$('a',nx);na.textContent=best.u[2];na.href=best.u[3];$('em',nx).textContent=best.u[1]+' '+hm[best.u[0]-1]+' \u00b7 '+greg(best.n);nx.hidden=false}
     $$('.cal li').forEach(function(li){var w=when[li.dataset.m+'-'+li.dataset.d];if(w){$('time',li).textContent=greg(w,{year:'numeric'});if(best&&w===best.n)li.classList.add('soon')}});
   }
+  $$('[data-next-chhati]').forEach(function(e){
+    var n=today,h=h0;while(h.day!==6)h=hij(++n);
+    $('b',e).textContent=greg(n,{weekday:'long',year:'numeric'});$('em',e).textContent='6 '+hm[h.month-1]+' '+h.year;
+  });
   $$('[data-chhati]').forEach(function(ol){
     for(var n=today,c=0;c<12;n++){var h=hij(n);if(h.day===6){c++;var li=d.createElement('li'),b=d.createElement('b'),t=d.createElement('span');b.textContent=greg(n,{year:'numeric'});t.textContent='6 '+hm[h.month-1]+(h.month===7?' \u00b7 Urs':'');li.appendChild(b);li.appendChild(t);ol.appendChild(li)}}
   });
@@ -133,7 +147,7 @@ var ca=$('[data-count-app]');
 if(ca){
   var tapper=$('.tapper',ca),num=$('.num',ca),of=$('.of',ca),ring=$('.ring',ca),tl=$('.tap-l',ca),cur,st={};
   try{st=JSON.parse(localStorage.getItem('dhikr'))||{}}catch(x){}
-  if(st.day!==today)st={day:today,c:{}};
+  if(st.day!==mine)st={day:mine,c:{}};
   var draw=function(){var c=st.c[cur.dataset.k]||0,g=+cur.dataset.n;num.textContent=c;of.textContent='/ '+g;ring.style.strokeDashoffset=100-Math.min(c/g,1)*100;var s=c>=g?tl.dataset.done:tl.dataset.tap;if(tl.textContent!==s)tl.textContent=s;ca.classList.toggle('full',c>=g)};
   var keep=function(){try{localStorage.setItem('dhikr',JSON.stringify(st))}catch(x){}};
   var pick=function(b){cur=b;press(b);$$('.dv',ca).forEach(function(v){v.toggleAttribute('data-off',v.dataset.v!==b.dataset.k)});draw()};
@@ -144,44 +158,63 @@ if(ca){
   pick($('.dk button',ca));
 }
 
-// Khatm-e-Khwajgan: one line at a time, the count shared between the people who sit
-var ka=$('[data-khatm]');
+// one wird at a time with its count: Khatm-e-Khwajgan (shared by the people who sit), the awrad of the day, the twelve tasbih
+var ka=$('[data-sheet]');
 if(ka){
-  var rows=$$('.khl>li'),ks={p:1,i:0,c:{}},kn=$('.num',ka),kl=$('.tap-l',ka),beads2=$$('.thread i',ka),ke=$('.kh-end',ka),now=$('[data-now]',ka),bk=$('[data-go="-1"]',ka),fw=$('[data-go="1"]',ka);
-  try{var s0=JSON.parse(localStorage.getItem('khatm'));if(s0&&s0.c&&rows[s0.i])ks=s0}catch(x){}
-  var share=function(li){return Math.ceil(+li.dataset.n/ks.p)};
+  var key=ka.dataset.sheet,day=ka.hasAttribute('data-daily')?mine:0,rows=$$('li[data-n]'),tabs=$$('[data-tab]',ka),ks={p:1,i:0,c:{}},kn=$('.num',ka),kl=$('.tap-l',ka),kth=$('.thread',ka),ke=$('.kh-end',ka),now=$('[data-now]',ka),bk=$('[data-go="-1"]',ka),fw=$('[data-go="1"]',ka),awake,rest;
+  try{var s0=JSON.parse(localStorage.getItem(key));if(s0&&s0.c&&rows[s0.i]&&(s0.day||0)===day)ks=s0}catch(x){}
+  ks.day=day;
+  var part=function(r){return r.closest('[data-g]')},set=function(r){var g=part(r);return rows.filter(function(x){return part(x)===g})};
+  var share=function(r){return Math.ceil(+r.dataset.n/ks.p)},done=function(r){return(ks.c[rows.indexOf(r)]||0)>=share(r)};
+  var ksave=function(){try{localStorage.setItem(key,JSON.stringify(ks))}catch(x){}};
   var kdraw=function(){
-    var c=ks.c[ks.i]||0,g=share(rows[ks.i]),full=c>=g;
+    var r=rows[ks.i],c=ks.c[ks.i]||0,g=share(r),full=c>=g,t=full?kl.dataset.done:kl.dataset.tap;
     kn.textContent=c;$('.of',ka).textContent='/ '+g;$('.ring',ka).style.strokeDashoffset=100-Math.min(c/g,1)*100;
-    var t=full?kl.dataset.done:kl.dataset.tap;if(kl.textContent!==t)kl.textContent=t;
+    if(kl.textContent!==t)kl.textContent=t;
     ka.classList.toggle('full',full);fw.classList.toggle('gold',full);fw.classList.toggle('line',!full);
+    rows.forEach(function(x){x.classList.toggle('ok',done(x))});
+    tabs.forEach(function(b){b.classList.toggle('all',$$('[data-g='+b.dataset.tab+'] li').every(done))});
   };
   var kshow=function(){
+    var r=rows[ks.i],g=set(r),k=g.indexOf(r),src=r.dataset.x?d.getElementById('w-'+r.dataset.x):r,a=$('.kh-a',src),st=$('.kh-step',ka),h;
     now.textContent='';
-    [].forEach.call($('.kh-w',rows[ks.i]).children,function(x){var y=x.cloneNode(true);if(y.nodeName==='H3'){var h=d.createElement('h2');h.textContent=y.textContent;y=h}now.appendChild(y)});
-    var a=$('.kh-a',rows[ks.i]);if(a){a=a.cloneNode(true);a.classList.remove('rep');now.insertBefore(a,now.children[1]||null)}
-    now.classList.toggle('long',rows[ks.i].classList.contains('long'));
-    var st=$('.kh-step',ka);st.textContent=st.dataset.step.replace('{a}',ks.i+1).replace('{b}',rows.length);
-    beads2.forEach(function(b,i){b.className=i<ks.i?'on':i===ks.i?'at':''});
-    rows.forEach(function(r,i){r.classList.toggle('at',i===ks.i)});
-    bk.disabled=!ks.i;kdraw();
+    if(r.parentNode.dataset.w){var w=d.createElement('p');w.className='kh-when';w.textContent=r.parentNode.dataset.w;now.appendChild(w)}
+    [].forEach.call($('.kh-w',src).children,function(x){var y=x.cloneNode(true);if(y.nodeName==='H3'){y=h=d.createElement('h2');h.textContent=x.textContent}now.appendChild(y)});
+    if(a){a=a.cloneNode(true);a.classList.remove('rep');now.insertBefore(a,h.nextSibling)}
+    now.classList.toggle('long',src.classList.contains('long'));
+    now.classList.remove('in');void now.offsetWidth;now.classList.add('in');
+    st.textContent=st.dataset.step.replace('{a}',k+1).replace('{b}',g.length);
+    kth.textContent='';g.forEach(function(x,i){var b=d.createElement('i');b.className=i===k?'at':i<k||done(x)?'on':'';kth.appendChild(b)});
+    rows.forEach(function(x){x.classList.toggle('at',x===r)});
+    tabs.forEach(function(b){b.setAttribute('aria-pressed',part(r).dataset.g===b.dataset.tab)});
+    bk.disabled=!k;kdraw();
   };
   var kpeople=function(){
+    if(!$('output',ka))return;
     $('output',ka).textContent=ks.p;$('[data-p="-1"]',ka).disabled=ks.p<2;
     rows.forEach(function(r){var e=$('[data-each]',r);e.hidden=ks.p<2;e.textContent=e.dataset.each.replace('{n}',share(r))});
   };
-  var ksave=function(){try{localStorage.setItem('khatm',JSON.stringify(ks))}catch(x){}};
-  var kend=function(o){ke.hidden=!o;$('.kh-now',ka).hidden=o;if(o)beads2.forEach(function(b){b.className='on'})};
+  var kend=function(o){ke.hidden=!o;$('.kh-now',ka).hidden=o;if(o)$$('i',kth).forEach(function(b){b.className='on'})};
+  var kgo=function(i){ks.i=i;kend(false);kshow();ksave()};
+  var open1=function(id){var g=$$('[data-g='+id+'] li'),f=g.filter(function(r){return!done(r)})[0]||g[0];kgo(rows.indexOf(f))};
+  // the screen stays lit while you count, and for two minutes after the last touch
+  var lit=function(){
+    clearTimeout(rest);rest=setTimeout(function(){if(awake){awake.release().catch(function(){});awake=null}},12e4);
+    if(!awake&&navigator.wakeLock)navigator.wakeLock.request('screen').then(function(l){awake=l;l.addEventListener('release',function(){awake=null})}).catch(function(){});
+  };
   ka.hidden=false;
   $$('[data-p]',ka).forEach(function(b){b.addEventListener('click',function(){ks.p=Math.min(99,Math.max(1,ks.p+Number(b.dataset.p)));kpeople();kdraw();ksave()})});
-  $('.tap',ka).addEventListener('click',function(){ks.c[ks.i]=(ks.c[ks.i]||0)+1;kdraw();ksave();if(navigator.vibrate)navigator.vibrate(ks.c[ks.i]===share(rows[ks.i])?[60,60,120]:12)});
+  tabs.forEach(function(b){b.addEventListener('click',function(){open1(b.dataset.tab)})});
+  $('.tap',ka).addEventListener('click',function(){ks.c[ks.i]=(ks.c[ks.i]||0)+1;kdraw();ksave();lit();if(navigator.vibrate)navigator.vibrate(ks.c[ks.i]===share(rows[ks.i])?[60,60,120]:12)});
   $$('[data-go]',ka).forEach(function(b){b.addEventListener('click',function(){
-    var n=ks.i+Number(b.dataset.go);if(n<0)return;
-    if(n>=rows.length){kend(true);ke.focus();return}
-    ks.i=n;kshow();ksave();
+    var g=set(rows[ks.i]),n=g.indexOf(rows[ks.i])+Number(b.dataset.go);if(n<0)return;
+    if(n>=g.length){kend(true);ke.focus();return}
+    kgo(rows.indexOf(g[n]));
   })});
-  $('[data-reset]',ka).addEventListener('click',function(){ks.i=0;ks.c={};kend(false);kshow();ksave();$('.tap',ka).focus()});
-  kpeople();kshow();
+  $('[data-reset]',ka).addEventListener('click',function(){var g=set(rows[ks.i]);g.forEach(function(r){delete ks.c[rows.indexOf(r)]});kgo(rows.indexOf(g[0]));$('.tap',ka).focus()});
+  rows.forEach(function(r,i){var a=r.dataset.x&&$('a',r);if(a)a.addEventListener('click',function(e){e.preventDefault();kgo(i);ka.scrollIntoView();$('.tap',ka).focus({preventScroll:true})})});
+  kpeople();
+  if(tabs.length){var hr=new Date().getHours();open1(hr<4?'sleep':hr<12?'fajr':hr<16?'zuhr':hr<18?'asr':hr<20?'maghrib':hr<22?'isha':'sleep')}else kshow();
 }
 $$('[data-print]').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){window.print()})});
 
@@ -271,6 +304,7 @@ if(wu&&wp&&!wl)fetch(wu).then(function(r){return r.json()}).then(function(list){
       used[w.i]=1;left--;
       var mid=t.splitText(s),b=d.createElement('button');t=mid.splitText(m[2].length);
       b.type='button';b.className='term-b';b.dataset.w=w.i;b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');
+      if(/^[.,;:!?)]/.test(t.data))t.data='\u2060'+t.data;
       mid.parentNode.replaceChild(b,mid);b.appendChild(mid);b._w=w;re.lastIndex=0;
     }
   });

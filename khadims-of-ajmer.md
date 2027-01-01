@@ -2,7 +2,7 @@
 title: The Khadims of Ajmer
 permalink: /khadims-of-ajmer/
 seo_title: "Who are the Khadims of Ajmer Sharif? The Syedzadgan and their work"
-lead: For eight hundred years they have opened his door before dawn, lit his lamps at sunset and received his guests.
+lead: For more than eight hundred years they have opened his door before dawn, lit his lamps at sunset and received his guests.
 description: "Who are the Khadims of Ajmer Sharif? The Syedzadgan, descendants of Khwaja Fakhruddin Gurdezi, what they do at the Dargah each day, and how it all began."
 section: khadims
 term_ar: خادم
@@ -54,12 +54,12 @@ The family has had its scholars and poets as well. They wrote down the life and 
 
 ## Our own house
 
-From Hazrat Fakhruddin the khidmat passed to his eldest son, Maulana Syed Masood, and from him, parent to child, down to our own time. Syed Adil Ali Chishti is the twenty-fourth generation. [Every name is in the Shijra-e-Nasab]({{ '/shijra-e-nasab/' | relative_url }}).
+From Hazrat Fakhruddin the khidmat passed to his eldest son, Maulana Syed Masood, and from him, parent to child, down to our own time. That is more than eight hundred years at one door. Syed Adil Ali Chishti is the twenty-fourth generation. [Every name is in the Shijra-e-Nasab]({{ '/shijra-e-nasab/' | relative_url }}).
 
 <ul class="who-p p3">
-<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>Pir Syed Shaukat Ali Chishty (R.A.)</b><small>Grandfather</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>Pir Syed Shaukat Ali Chishty (R.A.)</b><small>Grandfather. In the sanctum every day</small></a></li>
 <li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}"><img src="{{ '/assets/img/haji-syed-iqbal-ali-chishty.webp' | relative_url }}" width="800" height="1039" loading="lazy" alt=""><b>Haji Syed Iqbal Ali Chishty</b><small>Father</small></a></li>
-<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>Syed Adil Ali Chishti</b><small>Gaddi Nashin</small></a></li>
+<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>Syed Adil Ali Chishti</b><small>Hereditary Khadim and Gaddi Nashin</small></a></li>
 </ul>
 
 ## Questions people ask

@@ -17,4 +17,4 @@ printed: "23 Sha‘ban 1303 AH, Daryaganj, Delhi"
 printed_ur: "۲۳ شعبان ۱۳۰۳ھ، دریا گنج، دہلی"
 printed_hi: "23 शाबान 1303 हिजरी, दरियागंज, दिल्ली"
 ---
-The printed Shijra calls him *Shaykh-e-Tariqat* and records his resting place at Daryaganj, Delhi.
+Our Shijra calls him *Shaykh-e-Tariqat* and records his resting place at Daryaganj, Delhi.

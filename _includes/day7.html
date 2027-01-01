@@ -1,0 +1,2 @@
+{%- comment -%} The day of a murid as seven beads on a thread. Uses page.day. {%- endcomment -%}
+<ol class="day7">{% for d in page.day %}<li><a href="{% assign c = d.u | slice: 0 %}{% if c == '#' %}{{ d.u }}{% else %}{{ d.u | relative_url }}{% endif %}"><b>{{ d.t }}</b><span>{{ d.s }}</span></a></li>{% endfor %}</ol>

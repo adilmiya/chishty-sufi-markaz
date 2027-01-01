@@ -17,4 +17,4 @@ printed: "12 Rabi al-awwal 1100 AH, Rampur Maniharan"
 printed_ur: "۱۲ ربیع الاول ۱۱۰۰ھ، رامپور منیہاران"
 printed_hi: "12 रबीउल अव्वल 1100 हिजरी, रामपुर मनिहारान"
 ---
-The printed Shijra names Shaykh Muhammad Ibrahim Bandagi as the disciple of Shaykh Abu Saeed Gangohi and places his resting place at Rampur Maniharan.
+Our Shijra names Shaykh Muhammad Ibrahim Bandagi as the disciple of Shaykh Abu Saeed Gangohi and places his resting place at Rampur Maniharan.

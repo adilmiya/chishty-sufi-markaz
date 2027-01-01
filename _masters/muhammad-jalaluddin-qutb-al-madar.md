@@ -17,4 +17,4 @@ printed: "24 Muharram 1165 AH, Delhi"
 printed_ur: "۲۴ محرم ۱۱۶۵ھ، دہلی"
 printed_hi: "24 मुहर्रम 1165 हिजरी, दिल्ली"
 ---
-The printed Shijra gives him the title *Qutb al-Madar* and places his resting place in Delhi.
+Our Shijra gives him the title *Qutb al-Madar* and places his resting place in Delhi.

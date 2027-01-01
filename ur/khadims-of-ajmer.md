@@ -2,7 +2,7 @@
 title: اجمیر شریف کے خدام
 permalink: /ur/khadims-of-ajmer/
 seo_title: "اجمیر شریف کے خدام کون ہیں؟ سیدزادگان اور خواجہ فخر الدین گردیزیؒ"
-lead: آٹھ سو سال سے وہ فجر سے پہلے در کھولتے ہیں، شام کو چراغ روشن کرتے ہیں اور آنے والوں کا استقبال کرتے ہیں۔
+lead: آٹھ سو سال سے بھی زیادہ ہوئے، وہ فجر سے پہلے در کھولتے ہیں، شام کو چراغ روشن کرتے ہیں اور آنے والوں کا استقبال کرتے ہیں۔
 description: "اجمیر شریف کے خدام کون ہیں؟ حضرت خواجہ سید فخر الدین گردیزیؒ کی زندگی، ان کی اولاد سیدزادگان، اور درگاہ میں ان کی روز کی خدمت۔"
 section: khadims
 crumbs: [{ t: شجرۂ نسب, u: /ur/shijra-e-nasab/ }, { t: اجمیر شریف کے خدام, u: /ur/khadims-of-ajmer/ }]
@@ -62,12 +62,12 @@ write: true
 
 ## ہمارا گھر
 
-یہ خدمت حضرت فخر الدینؒ سے ان کے بڑے صاحبزادے مولانا سید مسعودؒ کو ملی، اور پھر باپ سے بیٹے تک چلتی ہوئی ہمارے زمانے تک پہنچی۔ سید عادل علی چشتی چوبیسویں پشت میں ہیں۔ [ہر نام شجرۂ نسب میں ہے]({{ '/ur/shijra-e-nasab/' | relative_url }})۔
+یہ خدمت حضرت فخر الدینؒ سے ان کے بڑے صاحبزادے مولانا سید مسعودؒ کو ملی، اور پھر باپ سے بیٹے تک چلتی ہوئی ہمارے زمانے تک پہنچی۔ آٹھ سو سال سے زیادہ ہو گئے، در وہی ہے۔ سید عادل علی چشتی چوبیسویں پشت میں ہیں۔ [ہر نام شجرۂ نسب میں ہے]({{ '/ur/shijra-e-nasab/' | relative_url }})۔
 
 <ul class="who-p p3">
-<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>پیر سید شوکت علی چشتیؒ</b><small>دادا</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>پیر سید شوکت علی چشتیؒ</b><small>دادا، ہر روز آستانے کے اندر خدمت میں</small></a></li>
 <li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/haji-syed-iqbal-ali-chishty.webp' | relative_url }}" width="800" height="1039" loading="lazy" alt=""><b>حاجی سید اقبال علی چشتی</b><small>والد</small></a></li>
-<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>سید عادل علی چشتی</b><small>گدی نشین</small></a></li>
+<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>سید عادل علی چشتی</b><small>موروثی خادم اور گدی نشین</small></a></li>
 </ul>
 
 ## عام سوال

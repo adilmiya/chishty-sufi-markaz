@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% assign w = site.data.awrad %}{% assign t = w[page.lang] %}{% assign k = site.data.khatm[page.lang] %}{% assign bis = site.data.quran['1:1'].ar %}{% capture xs %}{% for g in w.times %}{% for p in g.g %}{% for r in p.l %}{{ r.x }} {% endfor %}{% endfor %}{% endfor %}{% endcapture %}{% assign xs = xs | strip | split: ' ' | uniq %}{% include pagehead.html %}
+<div class="wrap prose-wrap kh-i"><div class="prose"><div class="answer"><h2>{{ page.answer_h }}</h2><p>{{ page.answer }}</p></div>{% if page.before %}<p>{{ page.before }}</p>{% endif %}</div></div>
+{% include counter.html key="awrad" daily=true tabs=true end_h=t.end_h end=t.end again=t.again saved=t.saved %}
+<section class="band kh-s"><div class="wrap"><header class="kh-h"><div><h2 id="sheet">{{ t.list_h }}</h2><p class="big">{{ t.list_p }}</p></div><p><button type="button" class="btn small" data-print hidden>{{ k.print }}</button></p></header>
+<div class="day6">{% for g in w.times %}<section id="{{ g.id }}" data-g="{{ g.id }}"><h3>{{ g[page.lang] }}</h3>{% for p in g.g %}{% include sheet-rows.html %}{% endfor %}</section>
+{% endfor %}</div></div></section>
+<section class="band rest"><div class="wrap"><header class="kh-h"><div><h2 id="words">{{ t.words_h }}</h2><p class="big">{{ t.words_p }}</p></div></header>
+{% include sheet-words.html %}</div></section>
+<div class="wrap prose-wrap"><div class="prose">{{ content }}{% include more.html %}</div></div>
+{% include write.html %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":{{ page.title | jsonify }},"inLanguage":"{{ page.lang }}","description":{{ page.answer | jsonify }},"step":[{% for g in w.times %}{"@type":"HowToSection","position":{{ forloop.index }},"name":{{ g[page.lang] | jsonify }},"itemListElement":[{% for p in g.g %}{% assign pl = forloop.last %}{% for r in p.l %}{% assign i = w.texts[r.x] %}{% if i.kh %}{% assign i = site.data.khatm.items[i.kh] %}{% endif %}{% capture nm %}{{ i[page.lang].t }}, {{ r.n }} {{ k.times }}{% endcapture %}{"@type":"HowToStep","name":{{ nm | jsonify }},"text":{{ i[page.lang].m | jsonify }}}{% unless pl and forloop.last %},{% endunless %}{% endfor %}{% endfor %}]}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>

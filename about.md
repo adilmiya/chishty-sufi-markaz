@@ -2,13 +2,13 @@
 title: About the Markaz
 permalink: /about/
 seo_title: "About Chishty Sufi Markaz, Ajmer Sharif"
-lead: A house of learning at the door of Khwaja Gharib Nawaz, founded by a family that has served him for eight centuries.
+lead: A house of learning at the door of Khwaja Gharib Nawaz, founded by a family that has been in his khidmat for more than eight hundred years.
 description: "Chishty Sufi Markaz, Ajmer, was founded by Syed Adil Ali Chishti, Gaddi Nashin of Dargah Ajmer Sharif, to share the teaching of Khwaja Gharib Nawaz and the Chishtis."
 section: about
 redirect_from: [/about.html]
 crumbs: [{ t: About the Markaz, u: /about/ }]
 answer_h: What is Chishty Sufi Markaz?
-answer: Chishty Sufi Markaz is a centre of Chishti learning at Ajmer, India. It was founded by Syed Adil Ali Chishti, Gaddi Nashin and hereditary Khadim of the Dargah of Khwaja Gharib Nawaz. It shares the life and teaching of the Khwaja, the Chishti Tariqat, its two Shijras and the path of Tasawwuf.
+answer: Chishty Sufi Markaz is a centre of Chishti learning at Ajmer, India. It was founded by Syed Adil Ali Chishti, hereditary Khadim of Khwaja Gharib Nawaz and Gaddi Nashin at his Dargah. It shares the life and teaching of the Khwaja, the Chishti Tariqat, its two Shijras and the path of Tasawwuf.
 nosend: true
 ---
 ## What the name means
@@ -19,7 +19,7 @@ nosend: true
 
 <figure class="photo portrait"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" alt="Syed Adil Ali Chishti in an embroidered black cap and a saffron scarf" loading="lazy"><figcaption>Syed Adil Ali Chishti</figcaption></figure>
 
-**Syed Adil Ali Chishti** is Gaddi Nashin, hereditary Khadim and key holder of Dargah Ajmer Sharif. He is the twenty-fourth generation from Hazrat Khwaja Syed Fakhruddin Gurdezi and a murid of Shah Zarif Ahmad Quddusi (R.A.) in the Chishti Sabiri Quddusi line. [Read more about him]({{ '/syed-adil-ali-chishti/' | relative_url }}).
+**Syed Adil Ali Chishti** is a hereditary Khadim of Khwaja Gharib Nawaz, Gaddi Nashin and key holder at Dargah Ajmer Sharif, the greatest Sufi markaz of the Indian subcontinent. He is the twenty-fourth generation from Hazrat Khwaja Syed Fakhruddin Gurdezi. He is also the khalifa of Shah Zarif Ahmad Quddusi (R.A.), with ijazat in the Chishti Sabiri Quddusi line. [Read more about him]({{ '/syed-adil-ali-chishti/' | relative_url }}).
 
 ## What we do
 

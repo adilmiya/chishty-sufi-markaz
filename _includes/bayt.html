@@ -1,0 +1,2 @@
+{%- comment -%} One line of verse: two halves in Urdu or Persian, how to read it, and its meaning. Needs: b. l: the language of the verse. {%- endcomment -%}
+<li><div class="by-u" lang="{{ include.l }}" dir="rtl"><span>{{ b.a }}</span><span>{{ b.b }}</span></div>{% unless page.lang == 'ur' %}{% assign rd = b[page.lang] %}<div class="by-r"><span>{{ rd[0] }}</span><span>{{ rd[1] }}</span></div>{% endunless %}{% if b.m %}<p class="by-m">{{ b.m[page.lang] }}</p>{% endif %}</li>

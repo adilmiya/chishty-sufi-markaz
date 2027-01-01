@@ -17,6 +17,7 @@ qa:
   - { q: What is the best time to come?, a: "A little before sunset, for roshni, and again before Fajr, when it is quiet. The busiest times are Thursday evening, Friday, and the first six days of Rajab, when the Urs is held." }
   - { q: Do I have to bring flowers or a chadar?, a: "No. Flowers and a cloth for the tomb are a custom of love. A prayer is enough, and so is silence." }
   - { q: How long should I stay?, a: "One hour is enough to say salam. If you can, stay a night. Then you will see the lamps lit in the evening and the door opened before dawn." }
+  - { q: Where can I meet Syed Adil Ali Chishti?, a: "At his khanqah in the Dargah Sharif. Write to him before you travel, and he will tell you when to come and where.", u: /contact/?about=visit, t: Write to him }
   - { q: What is the Jannati Darwaza?, a: "A small door of the shrine that is kept closed for most of the year. It is opened for the Urs of the Khwaja, for the two Eids, and for the Urs of his murshid, Khwaja Usman Harooni, in Shawwal." }
 write: true
 ---
@@ -59,9 +60,14 @@ Ajmer Junction, the railway station, is between one and two kilometres from the 
 
 If you have another hour, go up to the *chilla* above the Ana Sagar lake. It is the place where he first lived and prayed, and it is usually quiet.
 
+{: #khanqah}
+## Come and sit with us
+
+Syed Adil Ali Chishti, hereditary Khadim and Gaddi Nashin, has his khanqah in the Dargah Sharif. Come for dua, for Fatiha, for a question, or only for a cup of tea. Please [write to him]({{ '/contact/' | relative_url }}?about=visit) before you travel, so that he can expect you.
+
 ## If you cannot come
 
-Distance is no barrier here. Recite Surah al-Fatiha where you are and send its reward to him. Feed someone in his name. [Sit by the lamp]({{ '/lamp/' | relative_url }}) for a few minutes at the hour of roshni. And if there is something for which you would like us to make dua at his door, [write to us]({{ '/contact/' | relative_url }}).
+Distance is no barrier here. Recite Surah al-Fatiha where you are and send its reward to him. Feed someone in his name. [Sit by the lamp]({{ '/lamp/' | relative_url }}) for a few minutes at the hour of roshni. And if there is something for which you would like a dua at his door, [ask for it here]({{ '/dua/' | relative_url }}).
 
 ## Questions people ask
 

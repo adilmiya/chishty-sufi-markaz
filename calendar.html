@@ -15,7 +15,7 @@ layout: default
 <div class="months">{% for m in mn %}{% assign i = forloop.index %}<section><h2>{{ m }}</h2><ol>
 {% for u in site.data.urs %}{% if u.m == i %}{% assign p = site.masters | where: 'slug_id', u.s | first %}<li data-m="{{ u.m }}" data-d="{{ u.d }}"><b>{{ u.d }}</b><a href="{{ p.url | relative_url }}">{% if u.s == 'prophet-muhammad' %}Eid Milad-un-Nabi, Hazrat Muhammad Mustafa ﷺ{% else %}{{ p.title }}{% endif %}</a><time></time></li>{% endif %}{% endfor %}
 {% if i == 7 %}<li data-m="7" data-d="26"><b>26</b><a href="{{ '/shijra-e-nasab/khwaja-fakhruddin-gurdezi/' | relative_url }}">Hazrat Khwaja Syed Fakhruddin Gurdezi</a><time></time></li>{% endif %}</ol></section>{% endfor %}</div>
-<div class="prose cal-e"><h2 id="chhati">Chhati Sharif, every month</h2><p>Khwaja Gharib Nawaz passed away on the sixth of Rajab. His lovers remember him on the sixth of every Islamic month. You can do the same at home: recite Surah al-Fatiha, send its reward to him, and share some food.</p>
+<div class="prose cal-e"><h2 id="chhati">Chhati Sharif, every month</h2><p>Khwaja Gharib Nawaz passed away on the sixth of Rajab. His lovers remember him on the sixth of every Islamic month. You can do the same at home: recite Surah al-Fatiha, send its reward to him, and share some food. <a href="{{ '/chhati-sharif/' | relative_url }}">How to keep Chhati Sharif</a></p>
 <ol class="chh" data-chhati aria-label="Chhati Sharif in the coming months"></ol>
-<p>Days are given as our family’s printed Shijra has them, wherever it names a day.</p>{% include send.html %}</div>
+<p>Days are given as our own Shijra has them, wherever it names a day.</p>{% include send.html %}</div>
 {% include urs-data.html %}</div>

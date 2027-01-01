@@ -1,0 +1,12 @@
+{%- comment -%} One wird at a time with a counter. key: where the count is kept. daily: starts again each day. people: shared between several. tabs: the prayers of _data/awrad.yml. {%- endcomment -%}
+{%- assign kt = site.data.khatm[page.lang] -%}{%- assign at = site.data.awrad[page.lang] -%}
+<section class="kh-app" id="count" data-sheet="{{ include.key }}"{% if include.daily %} data-daily{% endif %} aria-label="{{ kt.begin_h }}" hidden><div class="wrap">
+{% if include.tabs %}<div class="dk kh-tabs" role="group" aria-label="{{ at.tabs }}">{% for g in site.data.awrad.times %}<button type="button" data-tab="{{ g.id }}" aria-pressed="false">{{ g[page.lang] }}</button>{% endfor %}</div>
+{% endif %}<div class="kh-top">{% if include.people %}<div class="ppl" role="group" aria-labelledby="ppl-l"><span id="ppl-l">{{ kt.people }}</span><button type="button" data-p="-1" aria-label="{{ kt.fewer }}">&ndash;</button><output aria-live="polite">1</output><button type="button" data-p="1" aria-label="{{ kt.more }}">+</button></div>{% endif %}<p class="kh-step" data-step="{{ kt.step }}"></p></div>
+<div class="thread" aria-hidden="true"></div>
+<div class="kh-now"><div class="kh-txt" data-now></div>
+<div class="kh-c"><button type="button" class="tap" aria-describedby="kh-l"><svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="102"/><circle class="ring" cx="110" cy="110" r="102" pathLength="100" transform="rotate(-90 110 110)"/></svg><span class="num">0</span><span class="of" dir="ltr">/ 7</span></button>
+<p id="kh-l" class="tap-l" data-tap="{{ kt.tap }}" data-done="{{ kt.done }}" aria-live="polite">{{ kt.tap }}</p>
+<p class="kh-nav"><button type="button" class="btn line" data-go="-1">{{ kt.back }}</button><button type="button" class="btn line" data-go="1">{{ kt.next }}</button></p></div></div>
+<div class="kh-end" hidden tabindex="-1"><h2>{{ include.end_h }}</h2><p class="big">{{ include.end }}</p>{% if include.dua %}<p>{{ include.dua }}</p>{% endif %}<p><button type="button" class="btn line" data-reset>{{ include.again | default: kt.again }}</button></p></div>
+<p class="rev">{{ include.saved | default: kt.saved }}</p></div></section>

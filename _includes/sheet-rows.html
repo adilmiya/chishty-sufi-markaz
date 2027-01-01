@@ -1,0 +1,2 @@
+{%- comment -%} The lines of one sitting, each with its count. Needs: p (a group of _data/awrad.yml), w (that file). {%- endcomment -%}
+{% assign hh = include.h | default: 'h4' %}<{{ hh }}>{{ p[page.lang] }}</{{ hh }}><ol data-w="{{ p[page.lang] }}">{% for r in p.l %}{% assign i = w.texts[r.x] %}{% if i.kh %}{% assign i = site.data.khatm.items[i.kh] %}{% endif %}{% assign l = i[page.lang] %}<li data-n="{{ r.n }}" data-x="{{ r.x }}"><a href="#w-{{ r.x }}">{{ l.t }}</a><b>{{ r.n }}</b></li>{% endfor %}</ol>

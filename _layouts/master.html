@@ -13,13 +13,13 @@ layout: default
 {% include refs.html %}
 <nav class="chain-nav" aria-label="In the chain">
 {% if prev %}<a href="{{ prev.url | relative_url }}"><small>Received from</small>{{ prev.title }}</a>{% endif %}
-{% for n in next %}<a href="{{ n.url | relative_url }}"><small>Passed to</small>{{ n.title }}</a>{% endfor %}
+{% for n in next %}<a href="{{ n.url | relative_url }}"><small>Passed to</small>{{ n.title }}</a>{% endfor %}{% if page.order == 38 %}<a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><small>Passed to</small>Syed Adil Ali Chishti</a>{% endif %}
 </nav>
 {% include send.html %}
 </article>
 <aside class="side"><h2>At a glance</h2>{% if page.photo %}<img src="{{ page.photo | relative_url }}" width="800" height="1040" alt="{{ page.photo_alt }}">{% endif %}<dl class="facts">
-{% if page.died %}<dt>Passed away{% if page.order > 20 and page.order < 38 %} (printed Shijra){% endif %}</dt><dd>{{ page.died }}</dd>{% endif %}
-{% if page.printed and page.line == 'root' or page.printed and page.order < 21 %}<dt>In our printed Shijra</dt><dd>{{ page.printed }}</dd>{% endif %}
+{% if page.died %}<dt>Passed away{% if page.order > 20 and page.order < 38 %} (our Shijra){% endif %}</dt><dd>{{ page.died }}</dd>{% endif %}
+{% if page.printed and page.line == 'root' or page.printed and page.order < 21 %}<dt>In our Shijra</dt><dd>{{ page.printed }}</dd>{% endif %}
 {% if page.place != '' and page.place %}<dt>Associated with</dt><dd>{{ page.place }}</dd>{% endif %}
 {% if prev %}<dt>{{ page.rel_label | default: 'Disciple of' }}</dt><dd><a href="{{ prev.url | relative_url }}">{{ prev.title }}</a></dd>{% endif %}
 <dt>In Hindi</dt><dd lang="hi">{{ page.hi }}</dd>

@@ -50,6 +50,6 @@ Khwaja Qutbuddin Bakhtiyar Kaki and Shaykh Hamiduddin Nagauri were trained by hi
 
 ## His passing
 
-He passed away on 6 Rajab 633 AH / March 1236 CE and was laid to rest in the room where he had lived and prayed. The tradition says that on his forehead was seen written: *Habib Allah mata fi hubb Allah*, "The beloved of Allah died in the love of Allah."
+He passed away on 6 Rajab 633 AH / March 1236 CE and was laid to rest in the room where he had lived and prayed. The tradition says that on his forehead was seen written: *Habib Allah mata fi hubb Allah*, "The beloved of Allah died in the love of Allah." For this he is also called *Habib-e-Ilah*.
 
-Hazrat Fakhruddin Gurdezi remained at the threshold and served it. His descendants serve it today.
+Hazrat Fakhruddin Gurdezi remained at the threshold and cared for it. More than eight hundred years later his descendants are still in khidmat there.

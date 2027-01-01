@@ -2,7 +2,7 @@
 title: अजमेर शरीफ़ के ख़ुद्दाम
 permalink: /hi/khadims-of-ajmer/
 seo_title: "अजमेर शरीफ़ के ख़ादिम कौन हैं? ख़्वाजा फ़ख़रुद्दीन गर्देज़ी की औलाद"
-lead: आठ सौ साल से वे फ़ज्र से पहले दर खोलते हैं, शाम को चिराग़ रौशन करते हैं और आने वालों का स्वागत करते हैं।
+lead: आठ सौ साल से भी ज़्यादा हुए, वे फ़ज्र से पहले दर खोलते हैं, शाम को चिराग़ रौशन करते हैं और आने वालों का स्वागत करते हैं।
 description: "अजमेर शरीफ़ के ख़ादिम कौन हैं? हज़रत ख़्वाजा सैयद फ़ख़रुद्दीन गर्देज़ी की ज़िंदगी, उनकी औलाद सैयदज़ादगान, और दरगाह में उनकी रोज़ की ख़िदमत।"
 section: khadims
 crumbs: [{ t: शजरा-ए-नसब, u: /hi/shijra-e-nasab/ }, { t: अजमेर शरीफ़ के ख़ुद्दाम, u: /hi/khadims-of-ajmer/ }]
@@ -62,12 +62,12 @@ write: true
 
 ## हमारा घर
 
-यह ख़िदमत हज़रत फ़ख़रुद्दीन से उनके बड़े साहबज़ादे मौलाना सैयद मसऊद को मिली, और फिर बाप से बेटे तक चलती हुई हमारे ज़माने तक पहुँची। सैयद आदिल अली चिश्ती चौबीसवीं पुश्त में हैं। [हर नाम शजरा-ए-नसब में है]({{ '/hi/shijra-e-nasab/' | relative_url }})।
+यह ख़िदमत हज़रत फ़ख़रुद्दीन से उनके बड़े साहबज़ादे मौलाना सैयद मसऊद को मिली, और फिर बाप से बेटे तक चलती हुई हमारे ज़माने तक पहुँची। आठ सौ साल से ज़्यादा हो गए, दर वही है। सैयद आदिल अली चिश्ती चौबीसवीं पुश्त में हैं। [हर नाम शजरा-ए-नसब में है]({{ '/hi/shijra-e-nasab/' | relative_url }})।
 
 <ul class="who-p p3">
-<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>पीर सैयद शौकत अली चिश्ती (र.अ.)</b><small>दादा</small></a></li>
+<li><a href="{{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-shaukat-ali-chishty.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>पीर सैयद शौकत अली चिश्ती (र.अ.)</b><small>दादा, हर रोज़ आस्ताने के अंदर ख़िदमत में</small></a></li>
 <li><a href="{{ '/shijra-e-nasab/haji-syed-iqbal-ali-chishty/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/haji-syed-iqbal-ali-chishty.webp' | relative_url }}" width="800" height="1039" loading="lazy" alt=""><b>हाजी सैयद इक़बाल अली चिश्ती</b><small>वालिद</small></a></li>
-<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>सैयद आदिल अली चिश्ती</b><small>गद्दी नशीन</small></a></li>
+<li><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><img src="{{ '/assets/img/syed-adil-ali-chishti.webp' | relative_url }}" width="800" height="1040" loading="lazy" alt=""><b>सैयद आदिल अली चिश्ती</b><small>मौरूसी ख़ादिम और गद्दी नशीन</small></a></li>
 </ul>
 
 ## आम सवाल

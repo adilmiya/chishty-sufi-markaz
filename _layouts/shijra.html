@@ -5,24 +5,22 @@ layout: default
 <div class="wrap s-wrap">
 <div class="prose">
 <div class="answer"><h2>What is a Shijra-e-Tariqat?</h2><p>A Shijra-e-Tariqat is the written record of a Sufi order’s spiritual lineage. It names each master and the teacher from whom he received the path, back to the Prophet Muhammad ﷺ. It records instruction and permission, not family descent.</p></div>
-<p>The chain below follows the printed Shijra held by our family, <a href="#pages">whose pages are shown on this page</a>. It is the line known as Chishti, Sabiri and Quddusi, and Khwaja Gharib Nawaz stands at its heart. Choose a name to open it.</p>
+<p>The chain below is the Shijra of our silsila, Chishtiya Sabiriya Quddusiya. Khwaja Gharib Nawaz stands at its heart, and the hand that is held out in it today is that of Syed Adil Ali Chishti. Choose a name to open it.</p>
+<p class="acts"><a class="btn" href="{{ '/shijra-chishtiya/' | relative_url }}">Read the Shijra as a dua</a></p>
 </div>
 {% include shijra-tools.html %}
 <div class="shijra" data-shijra data-n-show="en">
 <h2 class="s-h">From the Prophet ﷺ to Khwaja Gharib Nawaz</h2>
 <ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'root' %}{% if m.slug_id == 'khwaja-gharib-nawaz' %}{% include master-node.html open=true kids='' %}{% else %}{% include master-node.html kids='' %}{% endif %}{% endif %}{% endfor %}</ol>
 <h2 class="s-h">From Khwaja Gharib Nawaz to Makhdoom Sabir and Gangoh</h2>
-<ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'ours' %}{% include master-node.html kids='' %}{% endif %}{% endfor %}<li class="node plain gen key" id="syed-adil-ali-chishti"><div><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><b data-n="en" lang="en">Syed Adil Ali Chishti</b><b data-n="ur" lang="ur" dir="rtl">سید عادل علی چشتی</b><b data-n="hi" lang="hi">सैयद आदिल अली चिश्ती</b></a><small>Disciple of Shah Zarif Ahmad Quddusi, and founder of this Markaz</small></div></li></ol>
-<p class="s-note">The printed Shijra ends with Shah Zarif Ahmad Quddusi. Syed Adil Ali Chishti is his murid.</p>
+<ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'ours' %}{% include master-node.html kids='' %}{% endif %}{% endfor %}<li class="node plain gen key" id="syed-adil-ali-chishti"><div><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><b data-n="en" lang="en">Syed Adil Ali Chishti</b><b data-n="ur" lang="ur" dir="rtl">سید عادل علی چشتی</b><b data-n="hi" lang="hi">सैयद आदिल अली चिश्ती</b></a><small>Khalifa of Shah Zarif Ahmad Quddusi (R.A.), with ijazat. Hereditary Khadim and Gaddi Nashin, Dargah Ajmer Sharif</small></div></li></ol>
+<p class="s-note">Shah Zarif Ahmad Quddusi (R.A.) gave khilafat and ijazat to Syed Adil Ali Chishti on 5 December 2020, the 19th of Rabi al-thani 1442 AH. The path that left Ajmer with Khwaja Qutbuddin has come home to Ajmer.</p>
 <h2 class="s-h">Other branches of the order</h2>
 <p class="s-note">These masters belong to the shared history of the Chishtis. They are not links in the chain above.</p>
 <ol class="branch">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == 'other' %}{% include master-node.html kids='' %}{% endif %}{% endfor %}</ol>
 </div>
-<section class="pages" id="pages"><h2>The printed Shijra</h2>
-<p class="s-note">Pages 5 to 9 of the family’s booklet, <i>Shajra-e-Aaliya Qadiriya Chishtiya Sabiriya Quddusiya</i>, in Urdu. Open a page to read it at full size.</p>
-<ul>{% assign ps = "5,6,7,8,9" | split: "," %}{% for n in ps %}<li><a href="{{ '/assets/img/shijra-tariqat-p' | append: n | append: '.webp' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/shijra-tariqat-p' | append: n | append: '.webp' | relative_url }}" width="1000" height="1640" alt="Page {{ n }} of the printed Shijra-e-Tariqat in Urdu"><span>Page {{ n }}</span></a></li>{% endfor %}</ul></section>
 <div class="prose">
-<nav class="more"><h2>Continue reading</h2><ul><li><a href="{{ '/shijra-e-nasab/' | relative_url }}">Shijra-e-Nasab, the family genealogy</a></li><li><a href="{{ '/our-nisbat/' | relative_url }}">Our Nisbat with Khwaja Gharib Nawaz</a></li></ul></nav>
+<nav class="more"><h2>Continue reading</h2><ul><li><a href="{{ '/shijra-e-nasab/' | relative_url }}">Shijra-e-Nasab, the family genealogy</a></li><li><a href="{{ '/our-nisbat/' | relative_url }}">Our Nisbat with Khwaja Gharib Nawaz</a></li><li><a href="{{ '/bayat/' | relative_url }}">Bay‘at: giving your hand</a></li></ul></nav>
 {% include send.html %}
 </div>
 </div>

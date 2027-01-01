@@ -19,4 +19,4 @@ printed_hi: "14 जमादिउस्सानी 837 हिजरी, रु
 ---
 Shaykh Ahmad Abdul Haq is the first master of the Sabiri branch whose life can be followed in some detail. He travelled widely in search of a guide, found him in Shaykh Jalaluddin at Panipat, and founded a khanqah in his home town of Rudauli, in Awadh, which became the centre of the branch.
 
-He is associated with the remembrance *Haqq, Haqq, Haqq*. The same words stand at the head of the printed Shijra reproduced on this website. The Shijra also gives him the title *Tosha*. His life was written by Shaykh Abd al-Quddus Gangohi in *Anwar al-uyun*.
+He is associated with the remembrance *Haqq, Haqq, Haqq*. The same words stand at the head of our Shijra. The Shijra also gives him the title *Tosha*. His life was written by Shaykh Abd al-Quddus Gangohi in *Anwar al-uyun*.

@@ -1,0 +1,3 @@
+{%- comment -%} Every text of a page once, in Arabic with reading and meaning. Needs: w, xs (the keys, in order). {%- endcomment -%}
+<ol class="khl kh-words">{% for x in xs %}{% assign i = w.texts[x] %}{% if i.kh %}{% assign i = site.data.khatm.items[i.kh] %}{% endif %}{% assign l = i[page.lang] %}<li id="w-{{ x }}"{% if l.r and i.ar == nil or x == 'ibrahimi' %} class="long"{% endif %}>{% include wird.html %}</li>
+{% endfor %}</ol>

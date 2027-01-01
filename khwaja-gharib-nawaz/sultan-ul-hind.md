@@ -1,7 +1,7 @@
 ---
 title: "Sultan-ul-Hind: His Rank in Hindustan"
 seo_title: "Sultan-ul-Hind: the rank of Khwaja Gharib Nawaz in India"
-lead: Kings ruled Hindustan for a season. Khwaja Gharib Nawaz has ruled its hearts for eight hundred years.
+lead: Kings ruled Hindustan for a season. Khwaja Gharib Nawaz has ruled its hearts for more than eight hundred years.
 description: "Why Khwaja Gharib Nawaz is called Sultan-ul-Hind, Ata-e-Rasul and Khwaja-e-Khwajagan: his titles, his rank among the saints of India and the emperors at his door."
 section: khwaja
 term_ar: سلطان الہند
@@ -19,6 +19,7 @@ more: [{ t: "His life and journey", u: /khwaja-gharib-nawaz/life/ }, { t: "Our N
 <dt><span lang="ur" dir="rtl">عطائے رسول</span>Ata-e-Rasul</dt><dd>The gift of the Messenger ﷺ. At Madinah, the Chishtis relate, he was given the command to go to Hindustan.</dd>
 <dt><span lang="ur" dir="rtl">نائبِ رسول فی الہند</span>Na’ib-e-Rasul fil-Hind</dt><dd>The deputy of the Messenger ﷺ in Hind, who carried his mercy to a new land.</dd>
 <dt><span lang="ur" dir="rtl">خواجۂ خواجگان</span>Khwaja-e-Khwajagan</dt><dd>The master of the masters, because the great Chishti saints of India trace their path to him.</dd>
+<dt><span lang="ur" dir="rtl">حبیبِ الٰہ</span>Habib-e-Ilah</dt><dd>The beloved of Allah. When he had passed away, the Chishtis relate, these words were seen on his forehead: “The beloved of Allah died in the love of Allah.”</dd>
 <dt><span lang="ur" dir="rtl">غریب نواز</span>Gharib Nawaz</dt><dd>The one who cherishes the poor. Of all his names, this is the one people say first.</dd>
 </dl>
 

@@ -19,7 +19,8 @@ qa:
   - { q: Can a woman take a murshid?, a: "Yes. She gives her word without touching his hand, as the women did with the Prophet ﷺ. She should not have to meet him alone." }
   - { q: Can I leave a murshid who has harmed me?, a: "Yes. A pledge made to Allah does not bind you to someone who breaks His commands. Leave, tell your family, and keep your prayers." }
   - { q: Can I have a murshid who has passed away?, a: "You can love him, read him and follow his example. For daily guidance the masters advised a living teacher, who can see you and correct you." }
-  - { q: Can bay‘at be done by phone or online?, a: "A conversation may begin anywhere. But a pledge between two people deserves that they know each other. Do not hurry it." }
+  - { q: Can bay‘at be done by phone or online?, a: "A conversation may begin anywhere. But a pledge between two people deserves that they know each other, and Syed Adil Ali Chishti prefers to meet you in person. Do not hurry it." }
+  - { q: Does Syed Adil Ali Chishti accept murids?, a: "Yes. He is the khalifa of Shah Zarif Ahmad Quddusi (R.A.), with ijazat in the Chishti silsila. He likes to meet people at Ajmer first, and you can begin by writing to him.", u: /bayat/, t: "Read about bay‘at" }
 write: true
 ---
 You can read many books about swimming. At some point you need someone in the water beside you. A murshid is that person. He knows the tricks of the self because he has met them in himself.
@@ -84,9 +85,9 @@ You never owe him obedience in something that Allah has forbidden.
 
 ## Our own line
 
-Put the same questions to us. Syed Adil Ali Chishti received the Tariqat from Shah Zarif Ahmad Quddusi (R.A.) of Gangoh, in the *Chishti Sabiri Quddusi* line of Khwaja Gharib Nawaz. Every name from him to the Prophet ﷺ is written in the [Shijra-e-Tariqat]({{ '/shijra-e-tariqat/' | relative_url }}), and anyone may read it.
+Put the same questions to us. Syed Adil Ali Chishti is the khalifa of Shah Zarif Ahmad Quddusi (R.A.) of Gangoh, with [written ijazat]({{ '/syed-adil-ali-chishti/' | relative_url }}#khilafat), in the *Chishti Sabiri Quddusi* line of Khwaja Gharib Nawaz. Every name from him to the Prophet ﷺ is written in the [Shijra-e-Tariqat]({{ '/shijra-e-tariqat/' | relative_url }}), and anyone may read it.
 
-If you would like to talk, write to him. The first step is only a conversation.
+He accepts murids, and he prefers to meet them in person. If you would like to talk, write to him. The first step is only a conversation.
 
 <p><a class="btn" href="{{ '/contact/' | relative_url }}?about=path">Write to Syed Adil Ali Chishti</a></p>
 

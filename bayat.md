@@ -3,7 +3,7 @@ title: "Bay‘at: Giving Your Hand"
 permalink: /bayat/
 seo_title: "What is bay‘at? Joining the Chishti silsila"
 lead: The promise that joins a seeker to the silsila. What it means, what it asks, and how to take your time over it.
-description: "What is bay‘at in the Chishti silsila? What a murid promises, what a murshid owes, how to recognise a true guide, and how to write to Ajmer Sharif."
+description: "What is bay‘at in the Chishti silsila? What a murid promises, what a murshid owes, how to recognise a true guide, and how to take the next step at Ajmer Sharif."
 term_ar: بيعت
 term_lang: ur
 section: bayat
@@ -47,8 +47,8 @@ Take your time. Walk the first steps of [the path]({{ '/begin/' | relative_url }
 
 ## The line this Markaz belongs to
 
-Syed Adil Ali Chishti received the Tariqat from Shah Zarif Ahmad Quddusi of Gangoh (R.A.), in the *Chishti Sabiri Quddusi* line. Every name in that chain, from him up to Khwaja Gharib Nawaz and on to the Prophet ﷺ, is written in our [Shijra-e-Tariqat]({{ '/shijra-e-tariqat/' | relative_url }}).
+Syed Adil Ali Chishti is the khalifa of Shah Zarif Ahmad Quddusi of Gangoh (R.A.), who gave him [written ijazat]({{ '/syed-adil-ali-chishti/' | relative_url }}#khilafat) to take the hand of others in the *Chishti Sabiri Quddusi* line. Every name in that chain, from him up to Khwaja Gharib Nawaz and on to the Prophet ﷺ, is written in our [Shijra-e-Tariqat]({{ '/shijra-e-tariqat/' | relative_url }}).
 
-If your heart inclines to this silsila, write to him and say a little about yourself. The first step is only a conversation.
+He accepts murids, and he prefers to meet them in person, at Ajmer. If your heart inclines to this silsila, write to him and say a little about yourself. The first step is only a conversation.
 
 <p><a class="btn" href="{{ '/contact/' | relative_url }}?about=path">Write about walking this path</a></p>

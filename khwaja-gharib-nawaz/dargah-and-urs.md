@@ -54,6 +54,6 @@ The Islamic calendar follows the moon, so the Urs moves about eleven days earlie
 <tr><th scope="row">820th <small>1453 AH</small></th><td>19 October 2031</td><td>24 October 2031</td></tr>
 </tbody></table>
 
-His lovers also remember him on the sixth of every Islamic month. [See the next Chhati Sharif]({{ '/calendar/' | relative_url }}#chhati).
+His lovers also remember him on the sixth of every Islamic month. [See the next Chhati Sharif, and how to keep it at home]({{ '/chhati-sharif/' | relative_url }}).
 
 <figure class="photo tall"><img loading="lazy" src="{{ '/assets/img/dargah-night.webp' | relative_url }}" width="1000" height="1500" alt="The illuminated dome of the Dargah at night above a crowd of visitors"><figcaption>The dome of the Dargah illuminated at night.</figcaption></figure>

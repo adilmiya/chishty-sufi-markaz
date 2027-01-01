@@ -1,0 +1,19 @@
+# Duas and durood of the silsila. n: how many times. en, hi, ur: title, how to read it, its meaning, when.
+d300:
+  n: 300
+  ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ وَعَلَىٰ آلِ سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ كَمَا تُحِبُّ وَتَرْضَىٰ لَهُ، اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلَىٰ سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ وَعَلَىٰ آلِ سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ بِعَدَدِ كُلِّ مَعْلُومٍ لَكَ"
+  en: { r: "Allahumma salli ‘ala sayyidina wa mawlana Muhammadin wa ‘ala ali sayyidina wa mawlana Muhammadin kama tuhibbu wa tarda lah. Allahumma salli wa sallim ‘ala sayyidina wa mawlana Muhammadin wa ‘ala ali sayyidina wa mawlana Muhammadin bi ‘adadi kulli ma‘lumin lak.", m: "O Allah, send Your mercy on our master Muhammad and on his family, as You love it for him and as it pleases You. O Allah, send Your mercy and peace on our master Muhammad and on his family, as many times as there are things that You know.", w: "Three hundred times each day" }
+  hi: { r: "अल्लाहुम्म सल्लि अला सय्यिदिना व मौलाना मुहम्मदिंव व अला आलि सय्यिदिना व मौलाना मुहम्मदिन कमा तुहिब्बु व तर्ज़ा लह। अल्लाहुम्म सल्लि व सल्लिम अला सय्यिदिना व मौलाना मुहम्मदिंव व अला आलि सय्यिदिना व मौलाना मुहम्मदिम बिअददि कुल्लि मअलूमिल लक।", m: "ऐ अल्लाह, हमारे आक़ा मुहम्मद ﷺ और आपकी आल पर ऐसी रहमत नाज़िल फ़रमा जैसी तू उनके लिए पसंद करता है। ऐ अल्लाह, हमारे आक़ा मुहम्मद ﷺ और आपकी आल पर इतनी बार रहमत और सलामती भेज जितनी चीज़ें तेरे इल्म में हैं।", w: "रोज़ तीन सौ बार" }
+  ur: { m: "اے اللہ، ہمارے آقا محمد ﷺ اور آپ کی آل پر ایسی رحمت نازل فرما جیسی تو ان کے لیے پسند کرتا ہے۔ اے اللہ، ہمارے آقا محمد ﷺ اور آپ کی آل پر اتنی بار رحمت اور سلامتی بھیج جتنی چیزیں تیرے علم میں ہیں۔", w: "روز تین سو بار" }
+eleven:
+  n: 11
+  ar: "أَعُوذُ بِاللّٰهِ مِنَ الْفَضِيحَتَيْنِ مِنْ ظُلْمَةِ الْعَيْنَيْنِ وَمِنْ عَذَابِ الدَّيْنِ بِحُرْمَةِ جَدِّ الْحَسَنِ وَالْحُسَيْنِ ﷺ"
+  en: { r: "A‘uzu billahi minal fadihatayn, min zulmatil ‘aynayn, wa min ‘azabid-dayn, bi hurmati jaddil Hasani wal Husayn.", m: "I ask Allah to protect me from two sorrows, from the darkness of the eyes and from the torment of debt, for the honour of the grandfather of Hasan and Husain ﷺ.", w: "Eleven times, between the sunnah of Isha and the witr" }
+  hi: { r: "अऊज़ु बिल्लाहि मिनल फ़ज़ीहतैन, मिन ज़ुल्मतिल ऐनैन, व मिन अज़ाबिद्दैन, बि हुर्मति जद्दिल हसनि वल हुसैन।", m: "मैं दो मुसीबतों से अल्लाह की पनाह माँगता हूँ, आँखों के अंधेरे से और क़र्ज़ के अज़ाब से, हसन और हुसैन के नाना ﷺ की हुरमत के सदक़े।", w: "ग्यारह बार, इशा की सुन्नत और वित्र के दरमियान" }
+  ur: { m: "میں دو مصیبتوں سے اللہ کی پناہ مانگتا ہوں، آنکھوں کے اندھیرے سے اور قرض کے عذاب سے، حسن اور حسین کے نانا ﷺ کی حرمت کے صدقے۔", w: "گیارہ بار، عشاء کی سنت اور وتر کے درمیان" }
+ufawwidu:
+  ar: "وَأُفَوِّضُ أَمْرِىٓ إِلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ بَصِيرٌۢ بِٱلْعِبَادِ"
+  q: true
+  en: { r: "Wa ufawwidu amri ilallah. Innallaha basirum bil ‘ibad.", m: "I entrust my affair to Allah. Indeed, Allah is Seeing of His servants.", w: "Qur’an, Ghafir 40:44 (extract)" }
+  hi: { r: "व उफ़व्विज़ु अम्री इलल्लाह। इन्नल्लाह बसीरुम बिल इबाद।", m: "मैं अपना मामला अल्लाह के सिपुर्द करता हूँ। बेशक अल्लाह अपने बंदों को देख रहा है।", w: "क़ुरआन 40:44 (हिस्सा)" }
+  ur: { m: "میں اپنا معاملہ اللہ کے سپرد کرتا ہوں۔ بے شک اللہ اپنے بندوں کو دیکھ رہا ہے۔", w: "القرآن 40:44 (حصہ)" }

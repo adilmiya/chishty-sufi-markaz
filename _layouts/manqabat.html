@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign k = site.data.khatm[page.lang] %}{% include pagehead.html %}
+<section class="band bayt-b first" id="read"><div class="wrap"><ol class="bayt six">{% for b in site.data.manqabat %}{% include bayt.html l='fa' %}
+{% endfor %}</ol><p class="by-p"><button type="button" class="btn line small" data-print hidden>{{ k.print }}</button></p></div></section>
+<div class="wrap prose-wrap"><div class="prose"><div class="answer"><h2>{{ page.answer_h }}</h2><p>{{ page.answer }}</p></div>{{ content }}
+<h2>{{ page.named_h }}</h2><ol class="chapters">{% assign ns = 'qutbuddin-bakhtiyar-kaki,fariduddin-ganjshakar,alauddin-sabir-kaliyari,shamsuddin-turk-panipati,jalaluddin-kabir-ul-awliya,ahmad-abdul-haq-rudaulvi,abdul-quddus-gangohi' | split: ',' %}{% for s in ns %}{% assign m = site.masters | where: 'slug_id', s | first %}<li><a href="{{ m.url | relative_url }}"{% unless page.lang == 'en' %} hreflang="en"{% endunless %}><b>{% if page.lang == 'en' %}{{ m.title }}{% else %}{{ m[page.lang] }}{% endif %}</b></a></li>{% endfor %}</ol>
+{% include more.html %}</div></div>
+{% include write.html %}

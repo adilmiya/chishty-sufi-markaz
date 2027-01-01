@@ -17,4 +17,4 @@ printed: "17 Safar 879 AH, Rudauli Sharif"
 printed_ur: "۱۷ صفر ۸۷۹ھ، ردولی شریف"
 printed_hi: "17 सफ़र 879 हिजरी, रुदौली शरीफ़"
 ---
-Shaykh Ahmad Arif followed Shaykh Ahmad Abdul Haq at Rudauli and kept the khanqah that his predecessor had founded. The printed Shijra calls him *Fakhr-e-Alam*, "pride of the world".
+Shaykh Ahmad Arif followed Shaykh Ahmad Abdul Haq at Rudauli and kept the khanqah that his predecessor had founded. Our Shijra calls him *Fakhr-e-Alam*, "pride of the world".

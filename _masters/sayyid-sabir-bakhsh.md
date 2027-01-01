@@ -17,4 +17,4 @@ printed: "12 Rabi al-awwal 1223 AH, Delhi"
 printed_ur: "۱۲ ربیع الاول ۱۲۲۳ھ، دہلی"
 printed_hi: "12 रबीउल अव्वल 1223 हिजरी, दिल्ली"
 ---
-The printed Shijra records his passing on 12 Rabi al-awwal 1223 AH and his resting place in Delhi.
+Our Shijra records his passing on 12 Rabi al-awwal 1223 AH and his resting place in Delhi.

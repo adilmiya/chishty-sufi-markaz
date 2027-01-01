@@ -7,7 +7,7 @@
     - { q: "Khwaja sahab ko Sultan-ul-Hind aur Ata-e-Rasool kyon kehte hain?", a: "Sultan-ul-Hind yaani Hind ke Sultan. Yeh saltanat zameen ki nahin, dilon ki hai. Ata-e-Rasool is liye ke Chishti buzurg sunate hain ke Hindustan jaane ka hukm aap ko Madina Sharif mein Huzoor ﷺ ki taraf se mila.", u: /khwaja-gharib-nawaz/sultan-ul-hind/ }
     - { q: "Khwaja Gharib Nawaz ke peer kaun the?", a: "Hazrat Khwaja Usman Harooni. Aap ne bees saal un ki khidmat ki. Safar mein un ka bistar khud uthate the. Khilafat is ke baad mili.", u: /khwaja-gharib-nawaz/his-murshid/ }
     - { q: "Khwaja Gharib Nawaz ka Urs kab hai?", a: "Har saal Rajab ki pehli se chhati tareekh tak. Agla Urs 816va hoga. Andaza hai ke 30 November 2027 se shuru hoga aur Chhati Sharif 5 December 2027 ko hogi. Aakhri faisla chaand ka hai.", u: /khwaja-gharib-nawaz/dargah-and-urs/ }
-    - { q: "Chhati Sharif kya hai?", a: "Khwaja sahab ka visaal 6 Rajab ko hua tha. Is liye chahne wale har Islami mahine ki chhati tareekh ko aap ko yaad karte hain, Fatiha padhte hain aur kisi ko khana khilate hain.", u: /calendar/ }
+    - { q: "Chhati Sharif kya hai?", a: "Khwaja sahab ka visaal 6 Rajab ko hua tha. Is liye chahne wale har Islami mahine ki chhati tareekh ko aap ko yaad karte hain, Fatiha padhte hain aur kisi ko khana khilate hain.", u: /chhati-sharif/, tr: true }
 - h: Ajmer Sharif
   id: ajmer
   items:
@@ -46,5 +46,7 @@
 - h: Syed Adil Ali Chishti
   id: syed-adil
   items:
-    - { q: "Syed Adil Ali Chishti kaun hain?", a: "Dargah Ajmer Sharif ke khaandani Khadim aur Gaddi Nashin. Hazrat Khwaja Syed Fakhruddin Gurdezi ki chaubeesvi peedhi se hain, aur Shah Zarif Ahmad Quddusi (R.A.) ke mureed. Chishty Sufi Markaz aap hi ne qaayam kiya.", u: /our-nisbat/ }
+    - { q: "Syed Adil Ali Chishti kaun hain?", a: "Khwaja Gharib Nawaz ke khaandani Khadim aur Dargah Ajmer Sharif ke Gaddi Nashin. Un ka khaandan aath sau saal se zyada se Khwaja sahab ki khidmat mein hai. Hazrat Khwaja Syed Fakhruddin Gurdezi ki chaubeesvi peedhi se hain, aur Shah Zarif Ahmad Quddusi (R.A.) ke mureed aur khalifa.", u: /our-nisbat/ }
+    - { q: "Kya woh mureed karte hain?", a: "Ji haan. Un ke paas apne murshid ki likhi hui khilafat aur ijazat hai. Bay‘at se pehle aamne saamne milna pasand karte hain. Pehle un ko likh dijiye.", u: /bayat/ }
+    - { q: "Kya woh Dargah mein mere liye dua kar sakte hain?", a: "Ji haan. Apni baat chand lafzon mein likh bhejiye. Woh Dargah mein aap ke liye dua karte hain aur us ki recording aap ko bhej dete hain. Dua ka qubool hona Allah ke haath mein hai.", u: /dua/, tr: true }
     - { q: "Un se baat kaise karein?", a: "WhatsApp par likhiye, Hindi, Urdu ya English mein. Sawaal chhota ho ya bada, sharmaiye nahin.", u: /contact/ }

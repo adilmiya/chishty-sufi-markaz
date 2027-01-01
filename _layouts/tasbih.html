@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% assign w = site.data.awrad %}{% assign t = w[page.lang] %}{% assign k = site.data.khatm[page.lang] %}{% assign bis = site.data.quran['1:1'].ar %}{% capture xs %}{% for p in w.tasbih %}{% for r in p.l %}{{ r.x }} {% endfor %}{% endfor %}{% endcapture %}{% assign xs = xs | strip | split: ' ' | uniq %}{% include pagehead.html %}
+<div class="wrap prose-wrap kh-i"><div class="prose"><div class="answer"><h2>{{ page.answer_h }}</h2><p>{{ page.answer }}</p></div></div></div>
+<section class="fall-w"><div class="wrap"><h2>{{ page.fall_h }}</h2><p class="big">{{ page.fall_p }}</p>
+<ol class="fall">{% for f in page.fall %}<li><p class="loops" aria-hidden="true">{% for n in (1..f.n) %}<i></i>{% endfor %}</p><p class="fall-a" lang="ar" dir="rtl">{{ f.ar }}</p><h3>{{ f.t }}</h3><p>{{ f.m }}</p></li>{% endfor %}</ol></div></section>
+<div class="wrap prose-wrap"><div class="prose"><h2>{{ page.sit_h }}</h2><ol>{% for s in page.sit %}<li>{{ s }}</li>{% endfor %}</ol></div></div>
+{% include counter.html key="tasbih" daily=true end_h=t.end_h end=t.end_t again=t.again saved=t.saved %}
+<section class="band kh-s"><div class="wrap"><header class="kh-h"><div><h2 id="sheet">{{ page.list_h }}</h2><p class="big">{{ page.list_p }}</p></div><p><button type="button" class="btn small" data-print hidden>{{ k.print }}</button></p></header>
+<div class="day6 four">{% for p in w.tasbih %}<section>{% include sheet-rows.html h='h3' %}</section>
+{% endfor %}</div></div></section>
+<section class="band rest"><div class="wrap"><header class="kh-h"><div><h2 id="words">{{ t.words_h }}</h2></div></header>
+{% include sheet-words.html %}</div></section>
+<div class="wrap prose-wrap"><div class="prose">{{ content }}{% include more.html %}</div></div>
+{% include write.html %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":{{ page.title | jsonify }},"inLanguage":"{{ page.lang }}","description":{{ page.answer | jsonify }},"step":[{% for p in w.tasbih %}{% assign pl = forloop.last %}{% for r in p.l %}{% assign l = w.texts[r.x][page.lang] %}{% capture nm %}{{ l.t }}, {{ r.n }} {{ k.times }}{% endcapture %}{"@type":"HowToStep","name":{{ nm | jsonify }},"text":{{ l.m | jsonify }}}{% unless pl and forloop.last %},{% endunless %}{% endfor %}{% endfor %}]}</script>

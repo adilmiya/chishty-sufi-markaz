@@ -28,9 +28,10 @@ items:
     ur: { t: "سورۂ فاتحہ، دوبارہ", m: "وہی سورت دوسری بار۔ ختم کا قرآنی حصہ اسی پر مکمل ہوتا ہے۔" }
     hi: { t: "सूरह फ़ातिहा, दोबारा", m: "वही सूरत दूसरी बार। ख़त्म का क़ुरआनी हिस्सा इसी पर मुकम्मल होता है।" }
   - n: 100
-    en: { t: Durood of the Khatm, m: "The durood of the Khatm-e-Khwajgan, as your elders taught it to you. If nobody has taught it to you, recite any durood you know." }
-    ur: { t: درودِ ختمِ خواجگان, m: "ختمِ خواجگان کا درود، جیسے آپ کے بزرگوں نے سکھایا ہو۔ اگر نہیں سیکھا تو جو درود یاد ہو وہ پڑھیے۔" }
-    hi: { t: दुरूद-ए-ख़त्म-ए-ख़्वाजगान, m: "ख़त्म-ए-ख़्वाजगान का दुरूद, जैसे आपके बुज़ुर्गों ने सिखाया हो। अगर नहीं सीखा तो जो दुरूद याद हो वह पढ़िए।" }
+    ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ بِعَدَدِ كُلِّ ذَرَّةٍ مِائَةَ أَلْفِ أَلْفِ مَرَّةٍ وَبَارِكْ وَسَلِّمْ"
+    en: { t: Durood Chishtiya Sabiriya, r: "Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammad, bi ‘adadi kulli zarratin mi’ata alfi alfi marratin wa barik wa sallim.", m: "The durood of our silsila. O Allah, send Your mercy on Muhammad and on his family, a hundred million times over for every particle that exists, and send Your blessing and peace." }
+    ur: { t: درودِ چشتیہ صابریہ, m: "ہمارے سلسلے کا درود۔ اے اللہ، محمد ﷺ اور آلِ محمد پر رحمت نازل فرما، کائنات کے ہر ذرے کی گنتی کے برابر دس کروڑ مرتبہ، اور برکت اور سلامتی نازل فرما۔" }
+    hi: { t: दुरूद-ए-चिश्तिया साबिरिया, r: "अल्लाहुम्म सल्लि अला मुहम्मदिंव व अला आलि मुहम्मद, बिअददि कुल्लि ज़र्रतिम मिअत अल्फ़ि अल्फ़ि मर्रतिंव व बारिक व सल्लिम।", m: "हमारे सिलसिले का दुरूद। ऐ अल्लाह, मुहम्मद ﷺ और आल-ए-मुहम्मद पर रहमत नाज़िल फ़रमा, कायनात के हर ज़र्रे की गिनती के बराबर दस करोड़ बार, और बरकत और सलामती नाज़िल फ़रमा।" }
   - n: 100
     ar: "يَا قَاضِيَ الْحَاجَاتِ"
     en: { t: Ya Qadiyal Hajat, m: "O You who fulfil every need." }

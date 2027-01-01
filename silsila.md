@@ -36,7 +36,7 @@ Here are twelve of the names in [our own Shijra]({{ '/shijra-e-tariqat/' | relat
 
 {% include lights.html %}
 
-From Shah Zarif Ahmad Quddusi the flame came back to Ajmer, to Syed Adil Ali Chishti. The whole chain has thirty-nine names.
+From Shah Zarif Ahmad Quddusi the flame came back to Ajmer, to his khalifa Syed Adil Ali Chishti. The whole chain has thirty-nine names.
 
 ## The four great silsilas of Hindustan
 
@@ -49,7 +49,7 @@ The Muslim world has many silsilas. Four of them became known in every corner of
 <dt><span lang="ur" dir="rtl">نقشبندی</span>Naqshbandi</dt><dd>From Khwaja Bahauddin Naqshband of Bukhara. Its zikr is silent, in the heart. Khwaja Baqi Billah brought it to Delhi.</dd>
 </dl>
 
-These are four roads up one mountain. Many masters had permission in more than one. Our own printed Shijra carries the names *Qadiriya* and *Chishtiya* side by side.
+These are four roads up one mountain. Many masters had permission in more than one. Our road is the Chishti one: *Chishtiya, Sabiriya, Quddusiya*. You can [read the whole chain, name by name]({{ '/shijra-chishtiya/' | relative_url }}).
 
 ## The Chishti silsila in one minute
 

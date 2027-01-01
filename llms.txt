@@ -7,9 +7,9 @@ sitemap: false
 > {{ site.description }} Based at Ajmer, India. This is the family’s own independent website.
 
 ## Syed Adil Ali Chishti
-- [Profile]({{ '/syed-adil-ali-chishti/' | absolute_url }}): Hereditary Khadim, Gaddi Nashin and key holder of Dargah Ajmer Sharif. Author of The Divine Light, published under the name Syed Adil Hussain Chishty.
+- [Profile]({{ '/syed-adil-ali-chishti/' | absolute_url }}): Hereditary Khadim of Khwaja Gharib Nawaz, Gaddi Nashin and key holder at Dargah Ajmer Sharif. His family has been in the khidmat of the Khwaja for more than eight hundred years. Author of The Divine Light, published under the name Syed Adil Hussain Chishty.
 - By descent, according to the family Shijra: twenty-fourth generation from Khwaja Syed Fakhruddin Gurdezi, cousin and Khadim-e-Khas of Khwaja Gharib Nawaz.
-- By Tariqat: murid of Shah Zarif Ahmad Quddusi (d. 1 Shawwal 1447 AH / March 2026), in the Chishti Sabiri Quddusi line.
+- By Tariqat: murid and khalifa of Shah Zarif Ahmad Quddusi (d. 1 Shawwal 1447 AH / 21 March 2026), with written ijazat given on 5 December 2020. Chishti silsila, Sabiri Quddusi line. He accepts murids and prefers to meet them in person.
 
 ## Khwaja Gharib Nawaz and Ajmer Sharif
 Also written Khwaja Garib Nawaz. His name is Khwaja Moinuddin (Muinuddin) Hasan Chishti, Sultan-ul-Hind.

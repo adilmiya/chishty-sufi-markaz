@@ -25,10 +25,6 @@ texts:
     en: { t: "Ya Razzaq, Ya Latif, Ya Quddus, Ya Basit", m: "O You who feed every creature, O Gentle One, O Most Holy, O You who open wide what was narrow." }
     ur: { t: یا رزاق یا لطیف یا قدوس یا باسط, m: "اے سب کو روزی دینے والے، اے مہربان، اے پاک ذات، اے تنگی کو کشادگی میں بدلنے والے۔" }
     hi: { t: "या रज़्ज़ाक़, या लतीफ़, या क़ुद्दूस, या बासित", m: "ऐ सबको रोज़ी देने वाले, ऐ मेहरबान, ऐ पाक ज़ात, ऐ तंगी को कुशादगी में बदलने वाले।" }
-  qadiri:
-    en: { t: The Qadiri Shijra, m: "The names of the masters from whom this line comes, read once, slowly, with a dua for each.", u: /shijra-qadiriya/, ut: Read the Shijra }
-    ur: { t: شجرۂ قادریہ, m: "جن بزرگوں سے یہ سلسلہ چلا ان کے نام، ایک بار، ٹھہر ٹھہر کر، دعا کے ساتھ۔", u: /ur/shijra-qadiriya/, ut: شجرہ پڑھیے }
-    hi: { t: शजरा-ए-क़ादिरिया, m: "जिन बुज़ुर्गों से यह सिलसिला चला उनके नाम, एक बार, ठहर-ठहर कर, दुआ के साथ।", u: /hi/shijra-qadiriya/, ut: शजरा पढ़िए }
   nasr:
     q: "110:1 110:2 110:3"
     en: { t: Surah an-Nasr, r: "Iza ja’a nasrullahi wal-fath. Wa ra’aytan-nasa yadkhuluna fi dinillahi afwaja. Fa sabbih bi hamdi rabbika wastaghfirh, innahu kana tawwaba.", m: "The surah of help. When help comes, it asks for two things only: praise your Lord, and ask Him to forgive you." }
@@ -76,9 +72,9 @@ texts:
     ur: { t: یا صابر یا حافظ, m: "اے صبر والے، اے حفاظت کرنے والے۔" }
     hi: { t: "या साबिर, या हाफ़िज़", m: "ऐ सब्र वाले, ऐ हिफ़ाज़त करने वाले।" }
   shijra:
-    en: { t: The Shijra of the silsila, m: "Our Chishti chain, name by name, from the Prophet ﷺ to your own murshid, read once.", u: /shijra-e-tariqat/, ut: Read the Shijra }
-    ur: { t: سلسلے کا شجرہ, m: "ہمارا چشتی شجرہ، نام بہ نام، حضور ﷺ سے آپ کے مرشد تک، ایک بار۔", u: /ur/shijra-e-tariqat/, ut: شجرہ پڑھیے }
-    hi: { t: सिलसिले का शजरा, m: "हमारा चिश्ती शजरा, नाम ब नाम, हुज़ूर ﷺ से आपके मुर्शिद तक, एक बार।", u: /hi/shijra-e-tariqat/, ut: शजरा पढ़िए }
+    en: { t: The Shijra of the silsila, m: "Our Chishti chain, name by name, from the Prophet ﷺ to your own murshid, read once.", u: /shijra-chishtiya/, ut: Read the Shijra }
+    ur: { t: سلسلے کا شجرہ, m: "ہمارا چشتی شجرہ، نام بہ نام، حضور ﷺ سے آپ کے مرشد تک، ایک بار۔", u: /ur/shijra-chishtiya/, ut: شجرہ پڑھیے }
+    hi: { t: सिलसिले का शजरा, m: "हमारा चिश्ती शजरा, नाम ब नाम, हुज़ूर ﷺ से आपके मुर्शिद तक, एक बार।", u: /hi/shijra-chishtiya/, ut: शजरा पढ़िए }
   shahadat:
     ar: "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"
     en: { t: Kalima Shahadat, r: "Ashhadu al-la ilaha illallahu wahdahu la sharika lahu wa ashhadu anna Muhammadan ‘abduhu wa rasuluh.", m: "I bear witness that there is no god but Allah. He is One, and nothing is His partner. And I bear witness that Muhammad ﷺ is His servant and His Messenger." }
@@ -111,7 +107,7 @@ times:
     hi: फ़ज्र
     g:
       - { en: Between the sunnah and the fard, ur: سنتوں اور فرض کے درمیان, hi: सुन्नतों और फ़र्ज़ के दरमियान, l: [{ x: durood, n: 11 }, { x: fatiha, n: 41 }, { x: durood, n: 11 }] }
-      - { en: After the prayer, ur: نماز کے بعد, hi: नमाज़ के बाद, l: [{ x: ibrahimi, n: 33 }, { x: kalima, n: 100 }, { x: durood, n: 100 }, { x: razzaq, n: 100 }, { x: qadiri, n: 1 }] }
+      - { en: After the prayer, ur: نماز کے بعد, hi: नमाज़ के बाद, l: [{ x: ibrahimi, n: 33 }, { x: kalima, n: 100 }, { x: durood, n: 100 }, { x: razzaq, n: 100 }] }
   - id: zuhr
     en: Zuhr
     ur: ظہر
@@ -152,7 +148,7 @@ en:
   list_h: The whole day on one sheet
   list_p: Touch a line and it opens in the counter. You can also print this sheet and keep it in your prayer book.
   words_h: The words and what they mean
-  words_p: Sixteen texts make up the whole day. Learn one this week, and another when that one has settled.
+  words_p: Fifteen texts make up the whole day. Learn one this week, and another when that one has settled.
   end_h: Complete
   end: The awrad of this prayer are complete. May Allah accept them. Now make dua, and ask for someone else first.
   end_t: The twelve tasbih are complete. May Allah accept them. Do not get up yet. Sit in silence for a few minutes.
@@ -163,7 +159,7 @@ ur:
   list_h: پورا دن ایک صفحے پر
   list_p: کسی سطر کو چھوئیے تو وہ گنتی کے لیے کھل جائے گی۔ یہ صفحہ چھاپ کر اپنے پاس بھی رکھ سکتے ہیں۔
   words_h: کلمات اور ان کے معنی
-  words_p: پورے دن میں یہی سولہ چیزیں پڑھی جاتی ہیں۔ اس ہفتے ایک یاد کیجیے، وہ پختہ ہو جائے تو دوسری۔
+  words_p: پورے دن میں یہی پندرہ چیزیں پڑھی جاتی ہیں۔ اس ہفتے ایک یاد کیجیے، وہ پختہ ہو جائے تو دوسری۔
   end_h: مکمل ہوا
   end: اس نماز کے اوراد مکمل ہوئے۔ اللہ قبول فرمائے۔ اب دعا کیجیے، اور پہلے کسی اور کے لیے مانگیے۔
   end_t: بارہ تسبیح مکمل ہوئیں۔ اللہ قبول فرمائے۔ ابھی نہ اٹھیے، چند منٹ خاموش بیٹھیے۔
@@ -174,7 +170,7 @@ hi:
   list_h: पूरा दिन एक सफ़हे पर
   list_p: किसी सतर को छुइए तो वह गिनती के लिए खुल जाएगी। यह सफ़हा छापकर अपने पास भी रख सकते हैं।
   words_h: कलिमात और उनके मानी
-  words_p: पूरे दिन में यही सोलह चीज़ें पढ़ी जाती हैं। इस हफ़्ते एक याद कीजिए, वह पक्की हो जाए तो दूसरी।
+  words_p: पूरे दिन में यही पंद्रह चीज़ें पढ़ी जाती हैं। इस हफ़्ते एक याद कीजिए, वह पक्की हो जाए तो दूसरी।
   end_h: मुकम्मल हुआ
   end: इस नमाज़ के औराद मुकम्मल हुए। अल्लाह क़ुबूल फ़रमाए। अब दुआ कीजिए, और पहले किसी और के लिए माँगिए।
   end_t: बारह तस्बीह मुकम्मल हुईं। अल्लाह क़ुबूल फ़रमाए। अभी न उठिए, कुछ मिनट ख़ामोश बैठिए।

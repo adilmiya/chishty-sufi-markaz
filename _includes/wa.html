@@ -1,1 +1,2 @@
-{%- if page.lang == 'en' -%}{{ '/contact/' | relative_url }}{%- else -%}https://wa.me/919828033441?text={{ site.data.path[page.lang].wa | url_encode | replace: '+', '%20' }}{%- endif -%}
+{%- comment %} Where "write to him" leads. about: dua or path. {% endcomment -%}
+{%- if page.lang == 'en' -%}{{ '/contact/' | relative_url }}{% if include.about %}?about={{ include.about }}{% endif %}{%- else -%}{%- capture wk -%}wa{% if include.about %}_{{ include.about }}{% endif %}{%- endcapture -%}https://wa.me/919828033441?text={{ site.data.path[page.lang][wk] | url_encode | replace: '+', '%20' }}{%- endif -%}

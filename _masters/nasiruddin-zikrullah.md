@@ -16,4 +16,4 @@ printed: "7 Dhu al-hijja 1200 AH"
 printed_ur: "۷ ذی الحجہ ۱۲۰۰ھ"
 printed_hi: "7 ज़िलहिज्जा 1200 हिजरी"
 ---
-The printed Shijra names him between Hazrat Muhammad Jalaluddin and Hazrat Sayyid Ghulam Sadat. It does not state his resting place.
+Our Shijra names him between Hazrat Muhammad Jalaluddin and Hazrat Sayyid Ghulam Sadat. It does not state his resting place.

@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% assign w = site.data.shijra %}{% assign t = w[page.lang] %}{% assign k = site.data.khatm[page.lang] %}{% include pagehead.html %}
+<div class="wrap prose-wrap kh-i"><div class="prose"><div class="answer"><h2>{{ page.answer_h }}</h2><p>{{ page.answer }}</p></div></div></div>
+<section class="sj" id="read"><div class="wrap"><header class="kh-h"><div><h2>{{ page.read_h }}</h2><p class="big">{{ page.read_p }}</p></div><div class="sj-s">{% unless page.lang == 'ur' %}<div class="seg" role="group" aria-label="{{ t.see }}" data-seg hidden><button type="button" data-v="own" aria-pressed="false">{{ t.own }}</button><button type="button" data-v="ur" aria-pressed="false" lang="ur">اردو</button><button type="button" data-v="both" aria-pressed="false">{{ t.both }}</button></div>{% endunless %}<button type="button" class="btn line small" data-print hidden>{{ k.print }}</button></div></header>
+<ol class="sj-l">{% for l in w.lines %}{% assign x = l[page.lang] | split: '*' %}{% assign u = l.ur | split: '*' %}<li id="r-{{ l.s }}"{% if l.k %} class="key"{% endif %}><p class="sj-t"><i>{{ t.pre }}</i> {% unless l.q == false %}{{ t.sh }} {% endunless %}{{ x[0] }}<a href="{{ '/masters/' | append: l.s | append: '/' | relative_url }}"><b>{{ x[1] }}</b></a>{{ x[2] }}{% unless l.q == false %} <em>{{ t.end }}</em>{% endunless %}</p>{% unless page.lang == 'ur' %}<p class="sj-u" lang="ur" dir="rtl"><i>{{ w.ur.pre }}</i> {% unless l.q == false %}{{ w.ur.sh }} {% endunless %}{{ u[0] }}<b>{{ u[1] }}</b>{{ u[2] }}{% unless l.q == false %} <em>{{ w.ur.end }}</em>{% endunless %}</p>{% endunless %}</li>
+{% endfor %}{% assign x = w.me[page.lang] | split: '*' %}{% assign u = w.me.ur | split: '*' %}<li class="key me-l"><small>{{ page.me_p }}</small><p class="sj-t"><i>{{ t.pre }}</i> {{ x[0] }}<a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"><b>{{ x[1] }}</b></a>{{ x[2] }}</p>{% unless page.lang == 'ur' %}<p class="sj-u" lang="ur" dir="rtl"><i>{{ w.ur.pre }}</i> {{ u[0] }}<b>{{ u[1] }}</b>{{ u[2] }}</p>{% endunless %}</li></ol>
+<p class="sj-e big">{{ page.close }}</p></div></section>
+<div class="wrap prose-wrap"><div class="prose">{{ content }}{% include more.html %}</div></div>
+{% include write.html %}

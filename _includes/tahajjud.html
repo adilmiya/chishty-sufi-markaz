@@ -1,0 +1,7 @@
+{%- comment -%} Eight rak'at of Tahajjud, two by two: how often Surah al-Ikhlas is read in each. label, cap: words in the page's language. {%- endcomment -%}
+<figure class="tj"><svg viewBox="0 0 680 252" role="img" aria-label="{{ include.label }}">
+{%- assign ns = '3,3,3,4,5,6,7,8' | split: ',' -%}{%- assign x = 6 -%}
+{%- for n in ns -%}{%- assign h = n | times: 21 | plus: 28 -%}{%- assign y = 206 | minus: h -%}{%- assign s = y | plus: 34 -%}{%- assign a = x | plus: 8 -%}{%- assign m = x | plus: 33 -%}{%- assign b = x | plus: 58 -%}{%- assign e = x | plus: 66 -%}{%- assign s1 = y | plus: 20 -%}{%- assign s2 = y | plus: 12 -%}
+<path d="M{{ x }} 206V{{ s }}C{{ x }} {{ s1 }} {{ a }} {{ s1 }} {{ a }} {{ s2 }} {{ x | plus: 20 }} {{ s2 }} {{ x | plus: 26 }} {{ y | plus: 6 }} {{ m }} {{ y }} {{ x | plus: 40 }} {{ y | plus: 6 }} {{ x | plus: 46 }} {{ s2 }} {{ b }} {{ s2 }} {{ b }} {{ s1 }} {{ e }} {{ s1 }} {{ e }} {{ s }}V206z"/><text x="{{ m }}" y="{{ y | plus: 62 }}">{{ n }}</text>
+{%- assign o = forloop.index | modulo: 2 -%}{%- if o == 1 -%}<path class="tj-p" d="M{{ x }} 220h152"/><text class="tj-n" x="{{ x | plus: 76 }}" y="246">{{ forloop.index }} + {{ forloop.index | plus: 1 }}</text>{%- assign x = x | plus: 86 -%}{%- else -%}{%- assign x = x | plus: 86 -%}{%- endif -%}{%- endfor -%}
+</svg><figcaption>{{ include.cap }}</figcaption></figure>

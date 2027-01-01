@@ -13,4 +13,6 @@ photo_alt: "Portrait of Haji Syed Iqbal Ali Chishty with a white beard, spectacl
 ---
 Haji Syed Iqbal Ali Chishty is the son of [Pir Syed Shaukat Ali Chishty]({{ '/shijra-e-nasab/syed-shaukat-ali-chishty/' | relative_url }}), from whom he received the khidmat of Khwaja Gharib Nawaz. The family Shijra gives his name as *Pir Faqir Syed Iqbal Ali Chishti*.
 
-He is the father of [Syed Adil Ali Chishti]({{ '/syed-adil-ali-chishti/' | relative_url }}), who serves as Gaddi Nashin today.
+He is the father of [Syed Adil Ali Chishti]({{ '/syed-adil-ali-chishti/' | relative_url }}), hereditary Khadim and Gaddi Nashin.
+
+<figure class="photo">{% include pic.html n="syed-adil-with-abbu" w="1000" h="1020" small=true alt="Haji Syed Iqbal Ali Chishty and his son Syed Adil Ali Chishti, in turbans and saffron scarves before the silver door" %}<figcaption>With his son, Syed Adil Ali Chishti, at the silver door of the Dargah</figcaption></figure>
