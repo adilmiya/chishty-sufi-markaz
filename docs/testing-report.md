@@ -1,6 +1,6 @@
 # Testing report
 
-Tested on 1 January 2027 with a local build using the GitHub Pages version of Jekyll, in Chromium.
+Tested on 1 January 2027 with a local build using the GitHub Pages version of Jekyll. Everything was tested in Chromium, the engine of Chrome, Edge and most Android phones. The last table shows what was also tested in the engines of Safari and Firefox.
 
 | Test | Result |
 |---|---|
@@ -31,6 +31,19 @@ Tested on 1 January 2027 with a local build using the GitHub Pages version of Je
 | Old addresses redirect, 404 page, sitemap, robots | Passed |
 | `CNAME` unchanged | Passed |
 
+## Safari and Firefox
+
+Tested in WebKit 2.52 and 2.44, the engine of Safari on iPhone, iPad and Mac, and in Firefox 162, all on Linux.
+
+| Test | Result |
+|---|---|
+| 163 pages, on a computer and on a phone screen | No script errors, nothing missing, no sideways scrolling, no cut text |
+| Place, size and alignment of every part of 163 pages, compared with Chromium | The same, apart from where a few lines break |
+| Khatm, awrad, twelve tasbih, daily practice: counting, kept after closing, end, start again | Passed |
+| Lamp, saying of the day with its picture, meaning boxes, search, phone menu, gentle motion, film of the flags | Passed |
+
+WebKit 2.52 on Linux draws Nastaliq letters flat. WebKit 2.44 draws the same pages correctly, and Safari draws letters with Apple's own system, so iPhones should not have this fault. Please look at one Urdu page on a real iPhone to be sure.
+
 ## Speed
 
 Measured with a slowed phone (1.6 Mbit/s, processor four times slower) and with a normal computer.
@@ -44,4 +57,4 @@ Measured with a slowed phone (1.6 Mbit/s, processor four times slower) and with 
 
 On the computer the four pages show their largest picture or text within 0.3 seconds. Google counts up to 2.5 seconds and a movement up to 0.1 as good.
 
-**Not tested:** Safari and Firefox, real phones, screen readers with a human user, and the live server. Automatic accessibility tests find only part of the possible problems.
+**Not tested:** Safari itself on an iPhone or a Mac, real phones, screen readers with a human user, and the live server. Automatic accessibility tests find only part of the possible problems.

@@ -14,20 +14,24 @@ if('IntersectionObserver' in window&&!still){
 }
 
 // navigation
-var burger=$('.burger'),nav=$('#nav');
-function setNav(o){nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)}
+var burger=$('.burger'),nav=$('#nav'),subs=[];
+// on a phone the menu opens with the part of the website the visitor is in
+function setNav(o){nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);if(o)subs.forEach(function(s){if(s.here)s.set(true)})}
 if(burger)burger.addEventListener('click',function(){setNav(!nav.classList.contains('open'))});
 function folded(){return burger&&getComputedStyle(burger).display!=='none'}
 $$('.has').forEach(function(li){
   var b=$('button',li);
   function set(o){li.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
-  if(b.classList.contains('on')&&folded())set(true);
+  subs.push({set:set,here:b.classList.contains('on')});
   b.addEventListener('click',function(){set(!li.classList.contains('open'))});
   li.addEventListener('focusout',function(e){if(!folded()&&!li.contains(e.relatedTarget))set(false)});
   d.addEventListener('click',function(e){if(!folded()&&!li.contains(e.target))set(false)});
   li.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);b.focus();e.stopPropagation()}});
 });
 d.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav&&nav.classList.contains('open')){setNav(false);burger.focus()}});
+// a tablet turned on its side gets the long menu, with nothing open
+var wideNav=burger&&window.matchMedia&&matchMedia('(min-width:79.01rem)');
+if(wideNav&&wideNav.addEventListener)wideNav.addEventListener('change',function(e){if(e.matches){setNav(false);subs.forEach(function(s){s.set(false)})}});
 
 // shijra
 var sh=$('[data-shijra]'),tools=$('[data-tools]');
@@ -396,7 +400,7 @@ if(wu&&wp&&!wl)fetch(wu).then(function(r){return r.json()}).then(function(list){
   if(tb){
     var li=says[today*17%says.length];
     $('.sy-big p',tb).textContent=$('blockquote p',li).textContent;$('.sy-big figcaption',tb).textContent=$('figcaption',li).textContent;
-    tb.hidden=false;name(tb,li);
+    tb.hidden=false;name(tb,li);$('[data-pic]',tb).disabled=true;
     if(!('IntersectionObserver' in window))fill(tb,li);
     else{var near=new IntersectionObserver(function(l){if(l.some(function(x){return x.isIntersecting})){near.disconnect();fill(tb,li)}},{rootMargin:'900px'});near.observe(tb)}
   }
