@@ -48,7 +48,7 @@ Names are in `_data/nasab.json`, in order. `url` links a name to a profile in `_
 ## Photographs
 
 - Use photographs you own, or for which you have written permission. Credit the photographer.
-- Reduce them to about 1,600 pixels wide and save as WebP or JPEG under 300 KB.
+- Reduce them to about 1,600 pixels wide and save as WebP or JPEG under 300 KB. Save a copy 720 pixels wide as `name-s.webp`, and write `{% include pic.html n="name" w="1600" h="900" small=true alt="..." %}`. Phones then load the small one.
 - Never remove a photographer's mark.
 - Do not publish the faces of visitors or children without permission.
 

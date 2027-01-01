@@ -145,7 +145,7 @@ figcaption{font-size:.98rem;color:var(--soft);margin-top:.6rem;line-height:1.5}
 .verse summary{cursor:pointer;color:var(--leaf);font-size:.98rem;padding:.5rem 0}
 .verse details p{margin:.4rem 0}
 .refs{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--line);font-size:1.02rem}
-.prose .refs h2,.prose .more h2,.side h2{font-size:1.4rem;margin:0 0 .8rem}
+.prose .more h2,.side h2{font-size:1.4rem;margin:0 0 .8rem}
 .refs ol{padding-inline-start:1.3em}
 .rev{color:var(--soft);font-size:.98rem;margin-top:1rem}
 .more{margin-top:3rem}
@@ -205,10 +205,7 @@ html[lang=hi] .send a{font-family:Tiro,Gentium,serif;font-weight:400}
 .triad{list-style:none;display:grid;gap:1.2rem;margin:1.5rem 0 2rem}
 .triad b{display:block;font:500 1.4rem/1.25 var(--head);color:var(--emerald)}
 .triad li{border-inline-start:1px solid var(--gold);padding-inline-start:1.1rem;margin:0}
-.bonds{display:grid;gap:0;margin:1.5rem 0 2.5rem}
-.bonds section{border-top:1px solid var(--line);padding:1.4rem 0 .4rem}
-.bonds h3{margin:0}
-.b-m{color:var(--goldink);margin-bottom:.4rem}
+
 .bib{list-style:none}
 .bib li{border-top:1px solid var(--line);padding:1rem 0;scroll-margin-top:7rem}
 .bib b{display:block;font:italic 500 1.3rem/1.3 var(--head)}
@@ -239,7 +236,7 @@ html[lang=hi] .send a{font-family:Tiro,Gentium,serif;font-weight:400}
 .node details[open]>summary::after{content:"\2013"}
 .node summary:hover b{color:var(--leaf);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1px}
 .n-main{flex:1}
-.n-main small{display:block;color:var(--goldink);font-size:.97rem}
+
 .n-main b{display:none;font:500 1.35rem/1.3 var(--head)}
 [data-n-show=en] [data-n=en],[data-n-show=ur] [data-n=ur],[data-n-show=hi] [data-n=hi]{display:block}
 .n-main b[lang=ur]{font:400 1.2rem/2.3 Nastaliq}
@@ -247,7 +244,7 @@ html[lang=hi] .send a{font-family:Tiro,Gentium,serif;font-weight:400}
 .n-date{font-size:.98rem;color:var(--soft);text-align:end;max-width:17rem;line-height:1.4}
 .n-body{padding:0 0 1.2rem;max-width:40rem}
 .n-meta{font-size:1.02rem;color:var(--soft)}
-.sib{font-size:1rem}
+
 .text-only .chain,.text-only .branch{padding-inline-start:1.6rem;list-style:decimal}
 .text-only .chain::before,.text-only .node::before,.text-only .node::after,.text-only .node summary::after{display:none}
 .text-only .node{border:0}
@@ -265,7 +262,7 @@ input,select,textarea{width:100%;min-height:2.9rem;padding:.6rem .8rem;border:1p
 .items li{break-inside:avoid}
 .items.one{columns:1;max-width:44rem}
 .count{color:var(--soft);margin:0 0 .5rem}
-.lib-note{margin-top:3rem}
+
 .subjects{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:0 2.5rem;margin:3rem 0}
 .subjects a{display:block;height:100%;padding:1.5rem 0 1.8rem;border-top:1px solid var(--gold);text-decoration:none;color:var(--ink)}
 .s-ar{display:block;font-size:2.3rem;line-height:1.7;color:var(--emerald);text-align:left}
@@ -276,6 +273,7 @@ input,select,textarea{width:100%;min-height:2.9rem;padding:.6rem .8rem;border:1p
 .two h2{margin-top:0}
 .cform .err{color:#8c2413}
 .sform{margin-bottom:2rem}.sline{display:flex;gap:.6rem}
+.s-hint{color:var(--soft)}
 .notice{background:var(--ivory2);border-top:3px solid var(--gold);padding:1rem 1.4rem;margin-bottom:2.2rem}
 .notice p:last-child{margin:0}
 
@@ -283,71 +281,32 @@ input,select,textarea{width:100%;min-height:2.9rem;padding:.6rem .8rem;border:1p
 .hero{background:radial-gradient(60rem 40rem at 78% 40%,#14503f 0,#0b332900 70%),var(--jali),var(--night);color:var(--ivory);overflow:hidden}
 .hero-in{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem 5rem;align-items:end;min-height:min(46rem,calc(100vh - 4.75rem))}
 .hero-t{align-self:center;padding:4rem 0}
-.site-l{color:var(--gold);font:italic 400 1.35rem/1.4 var(--head);margin-bottom:1.1rem}
+
 .hero h1{font-size:clamp(3.1rem,7.4vw,6.4rem);line-height:.96;letter-spacing:-.022em;max-width:8ch}
 .hero .lead{max-width:29em;margin-top:1.8rem}
 .acts{display:flex;flex-wrap:wrap;gap:.8rem;margin:2.2rem 0 0}
-.mihrab{position:relative;align-self:end;width:min(100%,27rem);aspect-ratio:400/520;justify-self:end}
-.mihrab svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.m-out{fill:#06241c99;stroke:var(--gold);stroke-width:2}
-.m-in{fill:none;stroke:var(--gold);stroke-opacity:.45}
-.m-text{position:absolute;inset:34% 14% 5%;display:flex;flex-direction:column;justify-content:center;text-align:center}
-.m-ar{font-family:"Amiri Quran",serif!important;color:var(--gold);font-size:clamp(2rem,3.5vw,2.9rem);line-height:2;margin:0 0 .6rem}
-.m-ar span{display:block;white-space:nowrap}
-.m-en{font:italic 400 1.3rem/1.35 var(--head);margin:0}
-.mihrab figcaption{color:var(--sand);font-size:.95rem}
+
 .band{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .band h2{font-size:clamp(2rem,3.9vw,3.1rem);letter-spacing:-.01em}
 .split{display:grid;grid-template-columns:5fr 7fr;gap:1.5rem 5rem}
 .big{font-size:clamp(1.2rem,1.7vw,1.4rem);line-height:1.55}
 .more-l{font:500 1.25rem/1.4 var(--head)}
-.khwaja{background:var(--ivory2)}
-.k-grid{display:grid;grid-template-columns:5fr 7fr;gap:3rem 5rem;align-items:center}
+
 .arch img,.gate img,.gt img,.host img,.gate::after{-webkit-mask:var(--arch) center/100% 100% no-repeat;mask:var(--arch) center/100% 100% no-repeat}
 .arch img{display:block;width:100%}
-.khwaja h2{margin-bottom:1.4rem}
+
 .hon{display:block;font-size:1.2rem;color:var(--goldink);line-height:2.4;text-align:left}
-.k-links{list-style:none;columns:2;column-gap:2rem;margin-top:1.8rem}
-.k-links a{display:block;padding:.65rem 0;border-top:1px solid var(--line);text-decoration:none;font:500 1.2rem/1.4 var(--head);break-inside:avoid}
-.k-links a:hover{text-decoration:underline}
-html[lang=ur] .k-links a{font:400 1.1rem/2.1 Nastaliq,Gentium,serif}
-html[lang=hi] .k-links a{font:400 1.15rem/1.5 Tiro,Gentium,serif}
+
 .triad.wide{grid-template-columns:repeat(3,1fr);gap:2.5rem;margin:2.5rem 0}
 .triad.wide b{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:.4rem}
 .triad.wide li{border:0;border-top:1px solid var(--gold);padding:1.2rem 0 0}
-.t-note{color:var(--soft);max-width:44rem;margin:0}
-.silsila{background:var(--emerald) var(--jali);color:var(--ivory);padding-bottom:3rem}
-.silsila a{color:var(--ivory)}
-.beads{list-style:none;display:flex;overflow-x:auto;padding:3.2rem max(var(--gap),calc((100vw - 76rem)/2)) 1.5rem;background:linear-gradient(var(--gold),var(--gold)) 0 3.65rem/100% 1px no-repeat local;scrollbar-color:var(--gold) transparent;scroll-snap-type:x proximity}
-.beads li{flex:0 0 12rem;scroll-snap-align:center;position:relative;padding:2.2rem .8rem 0;text-align:center}
-.beads li::before{content:"";position:absolute;top:0;left:50%;width:.85rem;height:.85rem;margin-left:-.42rem;background:var(--emerald);border:2px solid var(--gold);transform:rotate(45deg)}
-.beads .here::before{background:var(--gold);box-shadow:0 0 0 5px var(--emerald),0 0 0 6px var(--gold)}
-.beads a{display:block;text-decoration:none}
-.beads span{display:block;color:var(--gold);font-size:.92rem;min-height:4.6em}
-.beads b{font:500 1.15rem/1.25 var(--head)}
-.beads a:hover b{text-decoration:underline;text-decoration-color:var(--gold)}
-.beads .here b{font-size:1.4rem}
-.nisbat h2{margin-bottom:1.4rem}
-.four div{display:grid;grid-template-columns:12rem 1fr;gap:.2rem 1.5rem;border-top:1px solid var(--line);padding:1.05rem 0}
-.four dt{font:500 1.35rem/1.3 var(--head);color:var(--emerald)}
-.twins{display:grid;grid-template-columns:1fr 1fr}
-.twin{padding:clamp(3rem,6vw,5.5rem) max(var(--gap),calc((100vw - 76rem)/2)) clamp(3rem,6vw,5rem) var(--gap);text-decoration:none;color:var(--ivory);background:var(--night) var(--jali)}
-.t1{padding-inline:max(var(--gap),calc((100vw - 76rem)/2)) clamp(1.5rem,5vw,4rem)}
-.t2{background:var(--sand);color:var(--ink);padding-inline-start:clamp(1.5rem,5vw,4rem)}
-.t-ur{display:block;font-size:clamp(1.8rem,3.6vw,2.9rem);color:var(--gold);line-height:2.2;text-align:left}
-.t2 .t-ur{color:#5f4714}
-.twin h2{font-size:clamp(2rem,3.6vw,2.9rem);margin:.8rem 0}
-.twin b{font:500 1.25rem/1.4 var(--head);border-bottom:1px solid var(--gold)}
-.t2 b{border-color:#5f4714}
-.twin:hover b{border-bottom-width:2px}
+
 .terms{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:3rem;border-top:1px solid var(--line)}
 .terms a{display:block;height:100%;padding:1.4rem 1rem 1.6rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .terms span{display:block;font-size:1.95rem;line-height:1.7;color:var(--emerald);text-align:left}
 .terms b{display:block;font:500 1.3rem/1.25 var(--head)}
 .terms em{font-size:1rem;color:var(--goldink)}
 .terms a:hover b{text-decoration:underline;text-decoration-color:var(--gold)}
-.latest{background:var(--ivory2)}
-.latest .items{margin:2.5rem 0}
 
 /* footer */
 .foot{background:var(--night);color:#e6dcc3;padding:4rem 0 1.5rem;font-size:1.02rem}
@@ -368,16 +327,20 @@ html[lang=ur] .hero h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:2;max-widt
 html[lang=ur] .phead h1{font-size:clamp(1.9rem,3.6vw,2.8rem);max-width:none}
 html[lang=ur] .band h2{font-size:clamp(1.6rem,2.8vw,2.3rem)}
 html[lang=ur] .lead{font-size:1.15rem;line-height:2.3}
-html[lang=ur] .twin b,html[lang=ur] .answer h2{font-size:1.1rem!important}
+html[lang=ur] .answer h2{font-size:1.1rem!important}
 html[lang=ur] .top [lang=en]{font-family:var(--body)}
 html[lang=ur] .brand{font:500 1.3rem/1.1 var(--head);direction:ltr}
 html[lang=ur] .nav>li>a{font-size:.95rem;line-height:2}
-html[lang=ur] .terms span,html[lang=ur] .s-ar,html[lang=ur] .t-ur{text-align:right;font-family:Amiri,Gentium,serif}
-html[lang=ur] .mihrab{justify-self:end}
+/* Nastaliq and Devanagari have no italics: a stressed word takes the colour of the headings */
+html:is([lang=ur],[lang=hi]) :is(em,i){font-style:normal}
+html:is([lang=ur],[lang=hi]) .prose p em{color:var(--emerald)}
+html[lang=ur] .terms span{text-align:right;font-family:Amiri,Gentium,serif}
+
 html[lang=ur] .terms a{padding-inline:0 1rem}
 /* Hindi */
 html[lang=hi] body{font:400 1.12rem/1.8 Tiro,var(--body)}
 html[lang=hi] :is(h1,h2,h3),html[lang=hi] main :is(b,.lead,.site-l,.btn,.more a,.m-en,.n-main b,button,.more-l){font-family:Tiro,Gentium,serif;font-style:normal;letter-spacing:0;line-height:1.4}
+html[lang=hi] main [lang=ur] :is(b,button),html[lang=hi] main :is(b,button)[lang=ur]{font-family:Nastaliq,Gentium,serif;line-height:2.1}
 html[lang=hi] .hero h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.25}
 html[lang=hi] .lead{line-height:1.7}
 
@@ -392,28 +355,28 @@ html[lang=hi] .lead{line-height:1.7}
 html[dir=ltr] .term{text-align:left}
 .hero-in{grid-template-columns:1fr;min-height:0;gap:0}
 .hero-t{padding:3.2rem 0 2.5rem}
-.mihrab{justify-self:center!important;width:min(82%,21rem)}
-.split,.k-grid,.twins,.two{grid-template-columns:minmax(0,1fr)}
+
+.split,.two{grid-template-columns:minmax(0,1fr)}
 .triad.wide{grid-template-columns:1fr;gap:1.6rem}
-.t1,.t2{padding-inline:var(--gap)}
+
 .arch{max-width:22rem;margin-inline:auto}
 .items{columns:1}
 .terms{grid-template-columns:1fr 1fr}
 .node summary{flex-wrap:wrap}.n-date{order:4;width:100%;text-align:start;max-width:none}
-.four div{grid-template-columns:1fr}}
+}
 @media(max-width:34rem){
 body{font-size:1.08rem}
 .filters{grid-template-columns:1fr}
-.k-links{columns:1}
+
 .brand{font-size:1.15rem;gap:.5rem}.brand img{width:40px;height:40px}
 .top-in{gap:.8rem;min-height:4.2rem}
-.beads li{flex-basis:10rem}
+
 .sline{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.top,.foot,.s-tools,.more,.send,.crumbs,.side{display:none}.phead,body{background:none;color:#000}.lead,.term{color:#000}.article{display:block}}
 .plain{display:flex;justify-content:space-between;align-items:baseline;gap:.2rem 1.5rem;padding:.9rem 0;flex-wrap:wrap}
 .plain a{text-decoration:none}.plain b{font-weight:400;font-size:1.15rem}
-.beads li:not(:has(b)) span{color:var(--ivory);font-size:1rem}
+
 .measure{max-width:41rem}
 .gen b{font:500 1.3rem/1.35 var(--head)}
 .gen b[lang=ur]{font:400 1.15rem/2.3 Nastaliq}.gen b[lang=hi]{font:400 1.2rem/1.6 Tiro}
@@ -434,7 +397,7 @@ body{font-size:1.08rem}
 html[lang=ur] .gen b,html[lang=ur] .plain b{font-size:1.1rem;line-height:2.3}
 html[lang=ur] .gen small{font-size:.9rem;line-height:2.3}
 @media(max-width:50rem){.fork2{grid-template-columns:1fr}.fork2::after{display:none}}
-.chain+.s-note,.s-row+.s-note{margin-top:1.4rem}
+.s-row+.s-note{margin-top:1.4rem}
 .s-wrap .more,.shijra+.measure{margin-top:3.5rem}
 /* the people beside the names */
 .s-side a{display:block;text-decoration:none;color:var(--ink);text-align:center}
@@ -457,19 +420,9 @@ html[lang=hi] .s-side b{font:400 1.2rem/1.5 Tiro,Gentium,serif}
 .two .big+h2{margin-top:2.4rem;margin-bottom:.6rem}.two h2{margin-bottom:1rem}
 html[lang=ur] .big{line-height:2.4;font-size:1.15rem}
 html[lang=hi] .hero h1{max-width:none}
-html[lang=ur] .m-en{font-size:1.05rem;line-height:2.1}
-html[lang=ur] .m-text{inset:27% 13% 3%}
-html[lang=ur] .m-ar{line-height:1.8;margin:0}
-html[lang=ur] .mihrab figcaption{font-size:.8rem;line-height:2;margin:0}
-@media(max-width:50rem){html[lang=ur] .mihrab{aspect-ratio:400/580}}
 
 /* founder in the arch */
-.m-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 520' preserveAspectRatio='none'%3E%3Cpath d='M14 520V214c0-40 14-60 34-74 4-34 30-56 62-58 14-30 44-46 90-72 46 26 76 42 90 72 32 2 58 24 62 58 20 14 34 34 34 74v306z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 520' preserveAspectRatio='none'%3E%3Cpath d='M14 520V214c0-40 14-60 34-74 4-34 30-56 62-58 14-30 44-46 90-72 46 26 76 42 90 72 32 2 58 24 62 58 20 14 34 34 34 74v306z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
-.mihrab .m-out{fill:none}
-.hero .mihrab figcaption{position:absolute;inset:auto 3.5% 0;margin:0;padding:4.5rem 1rem 1.2rem;text-align:center;background:linear-gradient(#06241c00,#06241cf2 58%);color:var(--ivory);font-size:1.05rem}
-.mihrab figcaption b{display:block;font:500 1.65rem/1.25 var(--head)}
-.mihrab figcaption span{color:#e6dcc3}
-.khwaja p.hon{font-size:1.45rem;margin:0}
+
 /* two chains, one man */
 .lines{background:var(--emerald) var(--jali);color:var(--ivory);padding:clamp(3.5rem,8vw,6.5rem) 0;--th:2px}
 .lines header{max-width:50rem}
@@ -515,15 +468,13 @@ html[lang=ur] .mihrab figcaption{font-size:.8rem;line-height:2;margin:0}
 .titles dd{padding-bottom:1.1rem}
 .titles{margin-bottom:2.5rem}
 .call{background:radial-gradient(50rem 30rem at 50% 0,#14503f 0,#0b332900 70%),var(--jali),var(--night);color:var(--ivory);text-align:center}
-.call .m-ar span{display:inline}
-.call .m-c{color:var(--sand);font-size:.98rem;margin-bottom:3.5rem}
+
 .call h2{max-width:none}
 .call .big{margin-top:1rem}
 .call .acts{justify-content:center}
 .refs summary{cursor:pointer;font:500 1.25rem/1.6 var(--head)}
 .refs ol{margin-top:.8rem}
-html[lang=ur] .mihrab figcaption b{font-size:1.3rem;line-height:2}
-html[lang=ur] .hero .mihrab figcaption{font-size:.95rem;line-height:2}
+
 @media(max-width:50rem){
 .me{grid-template-columns:minmax(0,1fr)}.me-p{max-width:24rem}
 .l-two{grid-template-columns:minmax(0,1fr);gap:0;margin-inline-start:.8rem}
@@ -590,8 +541,7 @@ html[lang=ur] .hero .mihrab figcaption{font-size:.95rem;line-height:2}
 .who-p b{display:block;font:500 1.25rem/1.3 var(--head);margin-top:.8rem}
 .who-p a:hover b{text-decoration:underline;text-decoration-color:var(--gold)}
 .who-p small{font-size:1rem;color:var(--goldink)}
-.tale{padding-block:clamp(3rem,7vw,5.5rem)}
-.tale blockquote p{font:500 clamp(1.7rem,3.6vw,2.9rem)/1.25 var(--head);max-width:24em;text-wrap:balance;margin-bottom:1.4rem}
+
 /* seven steps */
 .steps-w{padding-block:clamp(2.5rem,6vw,4.5rem)}
 .steps7{list-style:none;position:relative;max-width:62rem;padding-inline-start:2.8rem}
@@ -801,6 +751,7 @@ html[lang=hi] .khl .kh-m{line-height:1.7}
 html[lang=ur] .day6 :is(h3,h4,a){line-height:2.1}
 html[lang=ur] .day6 h3{font-family:Nastaliq,Gentium,serif}
 html[lang=ur] .day6.four h3{font:400 1.2rem/2 Nastaliq,Gentium,serif}
+html[lang=hi] .day6.four h3{font:400 1.5rem/1.45 Tiro,Gentium,serif}
 html[lang=ur] .day6 h4{font:400 .98rem/2 Nastaliq,Gentium,serif}
 html[lang=hi] .day6 h4{font-family:Tiro,Gentium,serif}
 html[lang=ur] .fall li>p:last-child{line-height:2.25}
@@ -808,7 +759,7 @@ html[lang=ur] .fall li>p:last-child{line-height:2.25}
 @media(max-width:62rem){.day6{grid-template-columns:repeat(2,minmax(0,1fr))}.kh-words>li{grid-template-columns:2rem minmax(0,1fr)}.kh-words h3{padding:0}}
 @media(max-width:50rem){.day6,.day6.four{grid-template-columns:minmax(0,1fr);gap:2rem}
 .fall{grid-template-columns:minmax(0,1fr)}.fall li{padding:1.4rem 0}.fall li+li{border:0;border-top:1px solid var(--line)}.loops{height:auto}}
-@media print{.day6{grid-template-columns:repeat(3,1fr);gap:.7rem 1.6rem}.day6 a{padding:.14rem 0;font-size:.95rem}.day6 h3{font-size:1.15rem}.day6 h4{font-size:.85rem;margin:.3rem 0 0}.day6 b{font-size:1rem}.fall-w,.kh-i+.prose-wrap{display:none}}
+@media print{.day6{grid-template-columns:repeat(3,1fr);gap:.7rem 1.6rem}.day6 a{padding:.14rem 0;font-size:.95rem}.day6 h3{font-size:1.15rem}.day6 h4{font-size:.85rem;margin:.3rem 0 0}.day6 b{font-size:1rem}.fall-w{display:none}}
 
 /* the Shijra to read, and the manqabat */
 [lang=fa]{font-family:Nastaliq,"Noto Nastaliq Urdu",Gentium,serif;line-height:2.3;letter-spacing:0}
@@ -1194,7 +1145,7 @@ html[lang=hi] .foot :is(h2,.foot-name){font-family:Tiro,Gentium,serif;line-heigh
 @media(max-width:34rem){.st-b .more-l+.more-l{margin:0;display:block}}
 
 /* his khilafat, the next Chhati, the one you write to */
-.prose>.khf{border:0;border-block:1px solid var(--gold);padding:1.5rem 0 .5rem;margin:2rem 0;font-style:normal}
+
 .khf [lang=ur]{font-size:1.25rem;line-height:2.4;color:var(--emerald);margin-bottom:.9rem}
 .big-nx{background:var(--ivory2);border-top:3px solid var(--gold);padding:1.2rem 1.6rem 1.3rem;margin:0 0 2.4rem}
 .big-nx b{display:block;font:500 clamp(1.55rem,3.4vw,2.2rem)/1.3 var(--head);color:var(--emerald);font-variant-numeric:lining-nums}

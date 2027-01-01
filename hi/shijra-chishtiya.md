@@ -6,6 +6,8 @@ lead: पूरा चिश्ती शजरा दुआ की सूरत
 description: "शजरा चिश्तिया साबिरिया क़ुद्दूसिया, जैसे पढ़ा जाता है: हुज़ूर ﷺ से ख़्वाजा ग़रीब नवाज़ और आज तक हर बुज़ुर्ग का नाम, हिन्दी और उर्दू में, छापने के लिए तैयार।"
 layout: shijra-read
 section: tariqat
+term_ar: شجرۂ چشتیہ
+term_lang: ur
 crumbs: [{ t: शजरा-ए-तरीक़त, u: /hi/shijra-e-tariqat/ }, { t: शजरा पढ़िए, u: /hi/shijra-chishtiya/ }]
 alt: { en: /shijra-chishtiya/, ur: /ur/shijra-chishtiya/, hi: /hi/shijra-chishtiya/ }
 answer_h: शजरा चिश्तिया साबिरिया क़ुद्दूसिया क्या है?

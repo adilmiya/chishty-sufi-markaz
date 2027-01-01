@@ -23,4 +23,6 @@
 - No stock photographs, clip-art domes or crescents, and no invented "old" documents.
 - Portraits show the person as they are. Light and background may be improved, the face may not be changed.
 - Light is the second image of the website: the lamp on the home page and on *Sit by the Lamp*, and the flame that passes from hand to hand on *What is a silsila?* Both are drawn in code (`lamp-art.html`, `lights.html`). The flame flickers for a few seconds, and all the time only while somebody is sitting by it. It stays still for visitors who switch motion off.
+- Small arches show people only beside the two Shijras and next to the founder's name on the home page.
+- Urdu and Hindi have no italics. A stressed word takes the colour of the headings.
 - Components: `verse`, `hadith`, `answer`, `refs`, `chain`, `items`, `say`, `depths`, `purities`, `lights`. See `_includes/` and `assets/css/site.css`.

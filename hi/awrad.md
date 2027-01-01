@@ -6,6 +6,8 @@ lead: हर सिलसिला अपने मुरीदों को न
 description: "चिश्ती साबिरी सिलसिले के रोज़ाना औराद और वज़ीफ़े, नमाज़ ब नमाज़: अरबी, हिन्दी में पढ़ने का ढंग, मानी और तादाद, साथ में काउंटर जो हर सतर पूरी होने पर निशान लगाता है।"
 layout: awrad
 section: zikr
+term_ar: اوراد
+term_lang: ur
 crumbs: [{ t: ज़िक्र, u: /hi/zikr/ }, { t: औराद, u: /hi/awrad/ }]
 alt: { en: /awrad/, ur: /ur/awrad/, hi: /hi/awrad/ }
 answer_h: औराद क्या हैं?

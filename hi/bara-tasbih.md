@@ -6,6 +6,8 @@ lead: दो, फिर चार, फिर छह। एक ही जुम�
 description: "चिश्ती साबिरी सिलसिले की बारह तस्बीह: ला इलाह इल्लल्लाह 200, इल्लल्लाह 400, अल्लाहु अल्लाह 600। बैठने का ढंग, शुरू के कलिमात, मानी और काउंटर।"
 layout: tasbih
 section: zikr
+term_ar: بارہ تسبیح
+term_lang: ur
 crumbs: [{ t: ज़िक्र, u: /hi/zikr/ }, { t: बारह तस्बीह, u: /hi/bara-tasbih/ }]
 alt: { en: /bara-tasbih/, ur: /ur/bara-tasbih/, hi: /hi/bara-tasbih/ }
 answer_h: बारह तस्बीह क्या है?

@@ -6,6 +6,8 @@ lead: फ़ारसी के छह शेर जो हमारे सि�
 description: "या मुईनुद्दीन हसन, या ख़्वाजा-ए-हिन्दुस्ताँ: ख़्वाजा ग़रीब नवाज़ की मनक़बत जो चिश्ती साबिरी सिलसिले में पढ़ी जाती है, हिन्दी में, हर शेर के मानी के साथ।"
 layout: manqabat
 section: manqabat
+term_ar: منقبت
+term_lang: ur
 crumbs: [{ t: ज़िक्र, u: /hi/zikr/ }, { t: मनक़बत, u: /hi/manqabat/ }]
 alt: { en: /manqabat/, ur: /ur/manqabat/, hi: /hi/manqabat/ }
 answer_h: मनक़बत क्या है?

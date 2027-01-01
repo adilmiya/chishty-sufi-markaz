@@ -53,8 +53,6 @@ if(seg){
   seg.hidden=false;see(matchMedia('(max-width:50rem)').matches?'own':'both');
   seg.addEventListener('click',function(e){var b=e.target.closest('button');if(b)see(b.dataset.v)});
 }
-var beads=$('.beads'),here=beads&&$('.here',beads);
-if(here)beads.scrollLeft+=here.getBoundingClientRect().left+here.offsetWidth/2-beads.getBoundingClientRect().left-beads.clientWidth/2;
 
 // text folding for search: case, Latin accents and apostrophes
 function fold(s){return(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u093c\u064b-\u065f\u0670\u0612-\u0614\u2018\u2019\u02bb\u02bc'`]/g,'').replace(/\u064a/g,'\u06cc').replace(/\u0643/g,'\u06a9').replace(/\s+/g,' ').trim()}
@@ -371,11 +369,15 @@ if(wu&&wp&&!wl)fetch(wu).then(function(r){return r.json()}).then(function(list){
       c.font='28px Gentium';c.fillStyle='#d8c6a4';c.fillText('chishtysufimarkaz.com',540,1304);
     });
   }
+  function name(box,li){
+    var t=$('blockquote p',li).textContent,by=$('figcaption',li).textContent;
+    $('canvas',box).setAttribute('aria-label',t+' '+by);
+    $('[data-wa]',box).href='https://wa.me/?text='+encodeURIComponent(t+'\n'+by+'\n\n'+dlg.dataset.url+'#'+li.id);
+  }
   function fill(box,li){
     var t=$('blockquote p',li).textContent,by=$('figcaption',li).textContent,cv=$('canvas',box),b=$('[data-pic]',box),f=null,can=false;
     if(!b.dataset.save)b.dataset.save=b.textContent;
-    cv.setAttribute('aria-label',t+' '+by);
-    $('[data-wa]',box).href='https://wa.me/?text='+encodeURIComponent(t+'\n'+by+'\n\n'+dlg.dataset.url+'#'+li.id);
+    name(box,li);
     b.disabled=true;
     draw(cv,t,by).then(function(){cv.toBlob(function(x){
       if(!x)return;
@@ -394,7 +396,7 @@ if(wu&&wp&&!wl)fetch(wu).then(function(r){return r.json()}).then(function(list){
   if(tb){
     var li=says[today*17%says.length];
     $('.sy-big p',tb).textContent=$('blockquote p',li).textContent;$('.sy-big figcaption',tb).textContent=$('figcaption',li).textContent;
-    tb.hidden=false;
+    tb.hidden=false;name(tb,li);
     if(!('IntersectionObserver' in window))fill(tb,li);
     else{var near=new IntersectionObserver(function(l){if(l.some(function(x){return x.isIntersecting})){near.disconnect();fill(tb,li)}},{rootMargin:'900px'});near.observe(tb)}
   }

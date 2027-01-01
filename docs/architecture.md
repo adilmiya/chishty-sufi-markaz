@@ -27,6 +27,10 @@
 | `/stories/`, `/bayat/`, `/calendar/` | `stories.md`, `bayat.md`, `calendar.html` with `_data/urs.yml` |
 | `/zikr/`, `/silsila/`, `/murshid/`, `/welcome/`, `/khadims-of-ajmer/` * | files of the same name, figures in `_data/figures.yml` |
 | `/khatm-e-khwajgan/` * | 24 lines in `_data/khatm.yml`, layout `khatm` |
+| `/awrad/`, `/bara-tasbih/` * | the recitations after each prayer and the twelve tasbih, layouts of the same name. They use the counter of the Khatm |
+| `/hidayat/`, `/manqabat/`, `/shijra-chishtiya/` * | counsel to a murid, the manqabat, and the Chishti Shijra to read aloud |
+| `/shariat-tariqat-marifat-haqiqat/` * | the four stations of the road |
+| `/dua/`, `/chhati-sharif/` * | asking for dua, and the sixth of each Islamic month with its next dates |
 | `/lamp/` * | text in `_data/lamp.yml`, layout `lamp` |
 | `/words/` * | 90 words in `_data/words.yml`, layout `words`. `words.json` feeds the "tap for the meaning" box on English pages |
 | `/sayings/` * | 40 sayings in `_data/sayings.yml`, layout `sayings`. The picture is drawn in the browser |
@@ -38,6 +42,8 @@
 | `/ur/…`, `/hi/…` | `ur/`, `hi/`, text in `_data/tr.yml` |
 
 \* Also under `/ur/` and `/hi/`.
+
+The people shown beside the two Shijras are in `_data/side.yml`.
 
 The two Shijras share no data. Counting the Prophet ﷺ as the first, each has 39 names, and the founder is the last in both. Check this count if a name is ever added.
 
@@ -57,6 +63,13 @@ GitHub Pages uses Jekyll 3, which ignores `sort_by` for collections. Every loop 
 - The site search (`search.json`) covers all three languages and knows other spellings, such as *garib*, *peer* and *khatam*. The list is in `assets/js/site.js`, in the line that begins `var same=`.
 - `robots.txt` admits all crawlers, `sitemap.xml` is generated, and `llms.txt` summarises the website for AI assistants.
 
+## Speed
+
+- A page asks for its own font first: Garamond, Nastaliq or Tiro. The Arabic and Urdu fonts hold only the letters that Arabic, Persian and Urdu need. A letter of another language, such as Sindhi, would need the full font again.
+- Photographs have a small copy for phones: `name-s.webp` is 720 pixels wide, `name-t.webp` is for the small portraits. `_includes/pic.html` and `_includes/face.html` choose between them.
+- When a visitor points at a link or touches it, the browser fetches that page in advance (`speculationrules` in `_includes/head.html`).
+- Movement is in the last part of `assets/css/site.css`. Visitors who switch motion off in their phone see none of it.
+
 ## Languages
 
-English is complete. Urdu and Hindi have a home page, both Shijras, the twelve subjects, the seeker's pages, zikr, Khatm-e-Khwajgan, the lamp, silsila, murshid, sayings, stories, words, the life of the Khwaja, a first visit to Ajmer and the Khadims. They are marked as drafts until reviewed. A missing translation links to the English page, and nothing is translated automatically.
+English is complete. Urdu and Hindi have a home page, both Shijras, the twelve subjects, the seeker's pages, zikr, Khatm-e-Khwajgan, the awrad, the twelve tasbih, counsel to a murid, the manqabat, the Shijra to read aloud, the four stations, dua, Chhati Sharif, the lamp, silsila, murshid, sayings, stories, words, the life of the Khwaja, a first visit to Ajmer and the Khadims. Text that the founder or a reader fluent in Urdu should check is listed in [owner-review.md](owner-review.md). A missing translation links to the English page, and nothing is translated automatically.

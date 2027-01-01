@@ -9,6 +9,8 @@ const out = path.join(__dirname, '..', 'assets', 'share'), port = 8147, base = '
 // What stands on the right of the picture. The first line that fits the address wins; /ur/ and /hi/ are taken off first.
 // Any other page shows the Urdu or Arabic word from its own heading, or the Dargah if it has none.
 const art = [
+  [/^\/$/, { arch: 'dargah-golden-arch', at: '50% 100%' }],
+  [/^\/shariat-tariqat-marifat-haqiqat\/$/, { word: 'شریعت\u00a0طریقت معرفت\u00a0حقیقت' }],
   [/^\/syed-adil-ali-chishti\/$/, { arch: 'syed-adil-ali-chishti', whole: true }],
   [/^\/masters\/shah-zarif-ahmad-quddusi\/$/, { portrait: 'shah-zarif-ahmad-quddusi' }],
   [/^\/shijra-e-nasab\/haji-syed-iqbal-ali-chishty\/$/, { portrait: 'haji-syed-iqbal-ali-chishty' }],
@@ -76,7 +78,7 @@ const name = u => u.replace(/^\/|\/$/g, '').replace(/\//g, '-') || 'home';
     let u;
     while ((u = all.pop())) {
       const plain = u.replace(/^\/(ur|hi)\//, '/'); let a = (art.find(x => x[0].test(plain)) || [])[1];
-      if (!a) { const t = plain === '/' ? null : await term(plain); a = t || { arch: 'dargah-arch' }; }
+      if (!a) a = await term(plain) || { arch: 'dargah-arch' };
       await read.goto(base + u);
       const p = await read.evaluate(() => ({ h: document.querySelector('main h1').textContent.replace(/\s+/g, ' ').trim(), up: (c => c.length > 2 ? c[c.length - 2].textContent.trim() : '')([...document.querySelectorAll('.crumbs li')]), lang: document.documentElement.lang, dir: document.documentElement.dir || 'ltr' }));
       await card.evaluate(async ({ p, a, niche, lamp }) => {

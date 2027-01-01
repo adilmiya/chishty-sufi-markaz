@@ -4,20 +4,24 @@
 
 - [ ] The names in both Shijras, read against the originals.
 - [ ] The photographs, and permission for those taken by others.
-- [ ] Bank details and the QR code are left out of the new website. They remain in the repository's history.
+- [ ] The names in the Shijra to read aloud, with the titles before each name, and how the founder's own name should be read at its end.
+- Payment details are left out of the new website on purpose.
 
 ## Decided by the founder
 
 - The website uses the name *Syed Adil Ali Chishti*. His book was published under *Syed Adil Hussain Chishty*, so that name is mentioned once on his profile and on the About page.
-- His murshid is Shah Zarif Ahmad Quddusi, whose wisaal was on Eid al-Fitr 2026.
+- His murshid is Shah Zarif Ahmad Quddusi, whose wisaal was on Eid al-Fitr, 1 Shawwal 1447 AH, 21 March 2026. He gave the founder khilafat and ijazat on 5 December 2020, 19 Rabi al-thani 1442 AH.
 - Living relatives are not named, except the founder and his father.
 - Syed Masood was the eldest son of Khwaja Fakhruddin Gurdezi.
+- The website names no book, writer or translator for the silsila's own texts. It does not link to the founder's other website or his social accounts.
+- Pictures of the silsila's papers are not shown. Their content is used.
 
 ## Zikr and Khatm-e-Khwajgan
 
 - [ ] The 24 lines of the Khatm, read against the original sheet. A few Arabic spellings that were misprinted have been corrected.
-- [ ] Line 6, the Durood of the Khatm: its text is still needed from the founder. Until then the page asks the reader to recite the durood their own elders taught them.
-- The special wazifas, zikr with the breath and long retreats are only mentioned. The website sends the reader to a murshid for them.
+- [ ] Line 6, the Durood of the Khatm: the durood of the silsila stands here now. Is that the right one?
+- [ ] The awrad, the twelve tasbih, the counsel to a murid and the manqabat, read against the original pages by somebody who reads Urdu and Arabic. The last line of the manqabat was hard to read.
+- The long wazifas, zikr with the breath and long retreats are only mentioned. The website sends the reader to a murshid for them.
 
 ## Questions about the printed Shijra-e-Tariqat
 
@@ -39,8 +43,9 @@
 
 ## Welcome when available
 
-- Khilafat document, handwritten Shijra-e-Nasab, old deeds and letters
-- More photographs of the founder's grandfather and murshid
+- Handwritten Shijra-e-Nasab, old deeds and letters
+- The Chishti Shijra in verse
+- More photographs of the founder's grandfather and murshid, and the place of his murshid's mazar
 - An account of the lives of Pir Syed Shaukat Ali and Haji Syed Iqbal Ali
 
 ## Taken off the website at the founder's request
