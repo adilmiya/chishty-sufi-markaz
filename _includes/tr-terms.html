@@ -1,0 +1,1 @@
+{% capture ln %}line_{{ page.lang }}{% endcapture %}{% capture tn %}term_{{ page.lang }}{% endcapture %}<ol class="terms">{% assign kk = site.knowledge | sort: 'order' %}{% for k in kk %}<li><a href="{{ k.url | relative_url }}" hreflang="en"><span lang="ar" dir="rtl">{{ k.term_ar }}</span><b>{{ k[tn] }}</b><em>{{ k[ln] }}</em></a></li>{% endfor %}</ol>

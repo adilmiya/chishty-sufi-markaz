@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% include pagehead.html %}
+<div class="wrap article">
+<article class="prose">
+{% if page.answer %}<div class="answer"><h2>{{ page.answer_h | default: 'In brief' }}</h2><p>{{ page.answer }}</p></div>{% endif %}
+{% if page.pdf %}<p><a class="btn" href="{{ page.pdf | relative_url }}">Open the PDF</a></p>{% endif %}
+{% if page.audio %}<audio controls preload="none" src="{{ page.audio | relative_url }}"></audio>{% endif %}
+{% if page.video %}<video controls preload="none" playsinline src="{{ page.video | relative_url }}"></video>{% endif %}
+{{ content }}
+{% include refs.html %}
+{% include more.html %}
+</article>
+<aside class="side">
+{% if page.section == 'knowledge' %}<h2>All twelve subjects</h2><ol class="subj">{% assign kk = site.knowledge | sort: 'order' %}{% for k in kk %}<li><a href="{{ k.url | relative_url }}"{% if k.url == page.url %} aria-current="page"{% endif %}>{{ k.title }}</a></li>{% endfor %}</ol>
+{% else %}<h2>About this piece</h2><dl class="facts"><dt>Type</dt><dd>{{ page.kind }}</dd>{% if page.subject %}<dt>Subject</dt><dd>{{ page.subject }}</dd>{% endif %}{% if page.person %}<dt>Master</dt><dd>{{ page.person }}</dd>{% endif %}{% if page.period %}<dt>Period</dt><dd>{{ page.period }}</dd>{% endif %}<dt>By</dt><dd>{{ page.author | default: 'Chishty Sufi Markaz' }}</dd></dl><p><a href="{{ '/library/' | relative_url }}">Back to the library</a></p>{% endif %}
+</aside>
+</div>

@@ -1,0 +1,4 @@
+{%- comment %} A page, or one part of it, sent to a friend on WhatsApp. id, t and label are for a part. {% endcomment -%}
+{%- assign sq = include.t | default: page.title | strip_html | url_encode | replace: '+', '%20' -%}
+{%- assign sl = page.url | replace: 'index.html', '' | append: include.id | absolute_url | url_encode -%}
+<p class="send"><a href="https://wa.me/?text={{ sq }}%0A{{ sl }}" rel="noopener external">{{ include.label | default: site.data.ui[page.lang].send }}</a></p>

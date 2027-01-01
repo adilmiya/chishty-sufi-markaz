@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% assign t = site.data.tr[page.lang] %}{% include pagehead.html %}
+<div class="wrap know"><div class="prose"><div class="notice"><p>{{ t.notice }}</p></div>{% assign v = site.data.quran['29:69'] %}<figure class="verse"><blockquote><p lang="ar" dir="rtl" class="qar">{{ v.ar }}</p><p>{{ v[page.lang] }}</p></blockquote><figcaption>29:69</figcaption></figure></div>
+{% include tr-terms.html %}</div>

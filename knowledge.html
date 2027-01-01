@@ -1,0 +1,20 @@
+---
+title: Knowledge & Ma’rifat
+permalink: /knowledge/
+seo_title: "Knowledge & Ma’rifat: twelve subjects of the Chishti path"
+lead: Twelve subjects that describe the journey of the seeker, from purification to the recognition of Allah.
+description: "Twelve core subjects of Chishti Sufism explained with Qur’an, Hadith and sources: Ma’rifat, Ishq, Tazkiya, Dhikr, Faqr, Tawakkul, Khidmat, Adab, Sohbat, Haqiqat, Tasawwuf."
+term_ar: علم و معرفت
+term_lang: ur
+section: knowledge
+crumbs: [{ t: "Knowledge & Ma’rifat", u: /knowledge/ }]
+alt: { en: /knowledge/, ur: /ur/knowledge/, hi: /hi/knowledge/ }
+layout: default
+---
+{% include pagehead.html %}
+<div class="wrap know">
+<div class="prose">{% include quran.html ref="29:69" %}
+<p>The subjects can be read in any order. A reader who is new to the path may begin with <a href="{{ '/knowledge/tasawwuf/' | relative_url }}">Tasawwuf</a>. Each article opens with a short answer, then gives the Qur’anic and prophetic foundation and the understanding of the Chishti masters.</p></div>
+<ol class="subjects">{% assign kk = site.knowledge | sort: 'order' %}{% for k in kk %}<li><a href="{{ k.url | relative_url }}"><span class="s-ar" lang="ar" dir="rtl">{{ k.term_ar }}</span><b>{{ k.title }}</b><em>{{ k.subtitle }}</em><span>{{ k.lead }}</span></a></li>{% endfor %}</ol>
+<div class="prose"><p class="rev">These articles are educational. They are not religious rulings, and they do not replace learning from a qualified teacher.</p></div>
+</div>

@@ -1,0 +1,39 @@
+en:
+  dir: ltr
+  name: English
+  skip: Skip to content
+  menu: Menu
+  close: Close
+  search: Search
+  home: Home
+  sources: References
+  related: Continue reading
+  send: Send this page on WhatsApp
+  send1: Send this to someone
+  updated: Reviewed
+ur:
+  dir: rtl
+  name: اردو
+  skip: اصل مواد پر جائیں
+  menu: فہرست
+  close: بند کریں
+  search: تلاش
+  home: سرورق
+  sources: حوالہ جات
+  related: مزید پڑھیں
+  send: یہ صفحہ واٹس ایپ پر بھیجیے
+  send1: یہ کسی کو بھیجیے
+  updated: نظرِ ثانی
+hi:
+  dir: ltr
+  name: हिन्दी
+  skip: मुख्य सामग्री पर जाएँ
+  menu: सूची
+  close: बंद करें
+  search: खोज
+  home: मुखपृष्ठ
+  sources: संदर्भ
+  related: आगे पढ़ें
+  send: यह पेज व्हाट्सऐप पर भेजिए
+  send1: यह किसी को भेजिए
+  updated: समीक्षा

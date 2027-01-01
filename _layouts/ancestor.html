@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<header class="phead"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ '/' | relative_url }}">Home</a></li><li><a href="{{ '/shijra-e-nasab/' | relative_url }}">Shijra-e-Nasab</a></li><li><span aria-current="page">{{ page.title }}</span></li></ol></nav>
+<div class="phead-in"><div><h1>{{ page.title }}</h1><p class="lead">{{ page.summary }}</p></div>{% if page.ur %}<p class="term" lang="ur" dir="rtl">{{ page.ur }}</p>{% endif %}</div></div></header>
+<div class="wrap article"><article class="prose">
+{{ content }}
+{% include refs.html %}
+{% include more.html %}
+</article>
+<aside class="side"><h2>At a glance</h2>
+{% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | default: page.title }}" >{% if page.photo_note %}<p class="rev">{{ page.photo_note }}</p>{% endif %}{% endif %}
+<dl class="facts">{% if page.born %}<dt>Born</dt><dd>{{ page.born }}</dd>{% endif %}{% if page.died %}<dt>Passed away</dt><dd>{{ page.died }}</dd>{% endif %}{% if page.father %}<dt>Father</dt><dd>{{ page.father }}</dd>{% endif %}</dl>
+{% if page.document %}<p><a href="{{ page.document | relative_url }}">View the original record</a></p>{% endif %}
+<p><a href="{{ '/shijra-e-nasab/' | relative_url }}">See the full Shijra</a></p></aside></div>

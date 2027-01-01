@@ -1,0 +1,7 @@
+---
+layout: default
+---
+{% assign t = site.data.path[page.lang] %}{% include lp.html %}{% include pagehead.html %}
+<div class="wrap steps-w"><ol class="steps7">{% for s in t.steps %}<li id="step-{{ forloop.index }}"><div class="st-h"><h2>{{ s.t }}</h2><p>{{ s.n }}</p></div>
+<div class="st-b"><p class="big">{{ s.s }}</p><p>{{ s.b }}</p><div class="act"><h3>{{ t.steps_do }}</h3><p>{{ s.d }}</p></div>{% if s.u %}<p><a class="more-l" href="{{ s.u | relative_url }}">{{ s.ut }}</a>{% if s.u2 %} <a class="more-l" href="{{ s.u2 | relative_url }}">{{ s.ut2 }}</a>{% endif %}</p>{% endif %}</div></li>{% endfor %}</ol>{% include send.html %}</div>
+<section class="band call"><div class="wrap"><h2>{{ t.begin.end_h }}</h2><p class="big">{{ t.begin.end }}</p><p class="acts"><a class="btn gold" href="{% include wa.html %}{% if page.lang == 'en' %}?about=path{% endif %}">{{ t.write }}</a></p></div></section>

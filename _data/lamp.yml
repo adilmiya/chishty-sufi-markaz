@@ -1,0 +1,93 @@
+en:
+  how: How long will you sit?
+  min: ["1 minute", "3 minutes", "5 minutes", "10 minutes"]
+  light: Light the lamp
+  out: Finish now
+  left: left
+  lines:
+    - Sit down. Let your shoulders come down too.
+    - Put the day outside the door. It will wait.
+    - Call Him by the name you know. Say it softly, or only in your heart.
+    - If a thought comes, let it pass, and return to the name.
+  mid: If you have wandered, come back. Nobody is counting.
+  end: The sitting is complete. Do not hurry to get up.
+  done_h: The lamp stays lit
+  done: Take the quiet with you. Do one small kindness before you pick up your phone again.
+  again: Sit again
+  go: How to do zikr
+  nojs: "Set a clock for three minutes, put the phone down, and sit. That is all this page does."
+  for_h: For every faith, and for none
+  for: "If you are a Muslim, keep the name of Allah in your heart. If you follow another path, call the One you worship by the name you know. If you follow none, sit with what you are thankful for. The lamp does not ask."
+  why_h: Why a lamp?
+  why: "Many have read the niche as the human breast, the glass as the heart, and the flame as the light that Allah places there. Glass does not make light. It only has to be clean."
+  verse: "Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp."
+  verse_c: "Qur’an, An-Nur 24:35 (extract)"
+  aj_h: The lamps of Ajmer
+  aj: "Every evening, a little before the Maghrib prayer, the lamps at the resting place of Khwaja Gharib Nawaz are lit while verses in his praise are recited. It is called roshni. Wherever you sit at that hour, you are sitting with them."
+  now: The time at Ajmer
+  set: Sunset there today
+  about: about
+  before: "Roshni in about {h} h {m} min"
+  after: The lamps have been lit for this evening.
+ur:
+  how: کتنی دیر بیٹھیں گے؟
+  min: ["1 منٹ", "3 منٹ", "5 منٹ", "10 منٹ"]
+  light: چراغ روشن کیجیے
+  out: ابھی ختم کیجیے
+  left: باقی
+  lines:
+    - بیٹھ جائیے۔ کندھے ڈھیلے چھوڑ دیجیے۔
+    - دن بھر کی باتیں دروازے کے باہر رکھ دیجیے۔ وہ انتظار کر لیں گی۔
+    - جس نام سے آپ اسے جانتے ہیں، اسی نام سے پکاریے۔ آہستہ سے، یا صرف دل میں۔
+    - کوئی خیال آئے تو گزر جانے دیجیے، اور نام پر لوٹ آئیے۔
+  mid: دھیان بھٹک گیا ہو تو لوٹ آئیے۔ کوئی گن نہیں رہا۔
+  end: بیٹھک پوری ہوئی۔ اٹھنے میں جلدی نہ کیجیے۔
+  done_h: چراغ جلتا رہے گا
+  done: یہ سکون اپنے ساتھ لے جائیے۔ فون دوبارہ اٹھانے سے پہلے ایک چھوٹی سی نیکی کیجیے۔
+  again: پھر بیٹھیے
+  go: ذکر کیسے کریں
+  nojs: "گھڑی میں تین منٹ لگائیے، فون رکھ دیجیے اور بیٹھ جائیے۔ یہ صفحہ بس اتنا ہی کرتا ہے۔"
+  for_h: ہر مذہب کے لیے، اور اس کے لیے بھی جس کا کوئی مذہب نہیں
+  for: "آپ مسلمان ہیں تو دل میں اللہ کا نام رکھیے۔ کسی اور راہ پر ہیں تو جس کی عبادت کرتے ہیں اسے اسی نام سے پکاریے جو آپ جانتے ہیں۔ کسی راہ پر نہیں تو اس نعمت کے ساتھ بیٹھیے جس پر دل شکر کرتا ہے۔ چراغ کسی سے کچھ نہیں پوچھتا۔"
+  why_h: چراغ کیوں؟
+  why: "بہت سے بزرگوں نے طاق سے انسان کا سینہ، شیشے سے اس کا دل، اور شعلے سے وہ نور مراد لیا ہے جو اللہ اس میں رکھتا ہے۔ شیشہ روشنی پیدا نہیں کرتا۔ اسے بس صاف رہنا ہوتا ہے۔"
+  verse: "خدا آسمانوں اور زمین کا نور ہے۔ اس کے نور کی مثال ایسی ہے کہ گویا ایک طاق ہے جس میں چراغ ہے۔"
+  verse_c: "القرآن، النور 24:35 (اقتباس)"
+  aj_h: اجمیر کے چراغ
+  aj: "ہر شام مغرب کی نماز سے ذرا پہلے خواجہ غریب نواز کے مزار پر چراغ روشن کیے جاتے ہیں اور ان کی شان میں اشعار پڑھے جاتے ہیں۔ اسے روشنی کہتے ہیں۔ آپ اس وقت جہاں بھی بیٹھیں، ان کے ساتھ بیٹھے ہیں۔"
+  now: اجمیر میں اس وقت
+  set: آج وہاں غروبِ آفتاب
+  about: تقریباً
+  before: "روشنی میں تقریباً {h} گھنٹے {m} منٹ باقی"
+  after: آج شام کے چراغ روشن ہو چکے ہیں۔
+hi:
+  how: कितनी देर बैठेंगे?
+  min: ["1 मिनट", "3 मिनट", "5 मिनट", "10 मिनट"]
+  light: चिराग़ रौशन कीजिए
+  out: अभी ख़त्म कीजिए
+  left: बाक़ी
+  lines:
+    - बैठ जाइए। कंधे ढीले छोड़ दीजिए।
+    - दिन भर की बातें दरवाज़े के बाहर रख दीजिए। वे इंतज़ार कर लेंगी।
+    - जिस नाम से आप उसे जानते हैं, उसी नाम से पुकारिए। आहिस्ता से, या सिर्फ़ दिल में।
+    - कोई ख़याल आए तो गुज़र जाने दीजिए, और नाम पर लौट आइए।
+  mid: ध्यान भटक गया हो तो लौट आइए। कोई गिन नहीं रहा।
+  end: बैठक पूरी हुई। उठने में जल्दी न कीजिए।
+  done_h: चिराग़ जलता रहेगा
+  done: यह सुकून अपने साथ ले जाइए। फ़ोन दोबारा उठाने से पहले एक छोटी सी नेकी कीजिए।
+  again: फिर बैठिए
+  go: ज़िक्र कैसे करें
+  nojs: "घड़ी में तीन मिनट लगाइए, फ़ोन रख दीजिए और बैठ जाइए। यह सफ़हा बस इतना ही करता है।"
+  for_h: हर मज़हब के लिए, और उसके लिए भी जिसका कोई मज़हब नहीं
+  for: "आप मुसलमान हैं तो दिल में अल्लाह का नाम रखिए। किसी और राह पर हैं तो जिसकी इबादत करते हैं उसे उसी नाम से पुकारिए जो आप जानते हैं। किसी राह पर नहीं तो उस नेमत के साथ बैठिए जिस पर दिल शुक्र करता है। चिराग़ किसी से कुछ नहीं पूछता।"
+  why_h: चिराग़ क्यों?
+  why: "बहुत से बुज़ुर्गों ने ताक़ से इंसान का सीना, शीशे से उसका दिल, और शोले से वह नूर मुराद लिया है जो अल्लाह उसमें रखता है। शीशा रोशनी पैदा नहीं करता। उसे बस साफ़ रहना होता है।"
+  verse: "ख़ुदा तो सारे आसमान और ज़मीन का नूर है।"
+  verse_c: "क़ुरआन, अन-नूर 24:35 (हिस्सा)"
+  aj_h: अजमेर के चिराग़
+  aj: "हर शाम मग़रिब की नमाज़ से ज़रा पहले ख़्वाजा ग़रीब नवाज़ के मज़ार पर चिराग़ रौशन किए जाते हैं और उनकी शान में अशआर पढ़े जाते हैं। इसे रोशनी कहते हैं। आप उस वक़्त जहाँ भी बैठें, उनके साथ बैठे हैं।"
+  now: अजमेर में इस वक़्त
+  set: आज वहाँ सूरज डूबेगा
+  about: क़रीब
+  before: "रोशनी में क़रीब {h} घंटे {m} मिनट बाक़ी"
+  after: आज शाम के चिराग़ रौशन हो चुके हैं।

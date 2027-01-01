@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% assign t = site.data.tr[page.lang] %}{% capture pn %}printed_{{ page.lang }}{% endcapture %}{% include pagehead.html %}
+<div class="wrap s-wrap"><div class="prose"><div class="notice"><p>{{ t.notice }}</p></div><div class="answer"><h2>{{ t.tar_q }}</h2><p>{{ t.tar_a }}</p></div></div>
+<div class="shijra" data-n-show="{{ page.lang }}">{% assign ls = "root,ours" | split: "," %}{% for l in ls %}<h2 class="s-h">{% if l == 'root' %}{{ t.before }}{% else %}{{ t.after }}{% endif %}</h2>
+<ol class="chain">{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.line == l %}<li class="node plain" id="{{ m.slug_id }}"><a href="{{ m.url | relative_url }}" hreflang="en"><b>{{ m[page.lang] }}</b></a><span class="n-date">{{ m[pn] }}</span></li>{% endif %}{% endfor %}{% if l == 'ours' %}<li class="node plain key" id="syed-adil-ali-chishti"><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}" hreflang="en"><b>{{ t.me }}</b></a><span class="n-date">{{ t.me_n }}</span></li>{% endif %}</ol>{% endfor %}
+<p class="s-note">{{ t.ends }}</p></div>
+<section class="pages" id="pages"><h2>{{ t.print }}</h2><ul>{% assign ps = "5,6,7,8,9" | split: "," %}{% for n in ps %}<li><a href="{{ '/assets/img/shijra-tariqat-p' | append: n | append: '.webp' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/shijra-tariqat-p' | append: n | append: '.webp' | relative_url }}" width="1000" height="1640" alt="{{ t.print }}, {{ t.page }} {{ n }}"><span>{{ t.page }} {{ n }}</span></a></li>{% endfor %}</ul></section>{% include send.html %}</div>

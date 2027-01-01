@@ -1,0 +1,21 @@
+---
+title: The Year of the Silsila
+permalink: /calendar/
+seo_title: "Urs calendar of the Chishti masters, with dates"
+lead: The Urs of every master of the Shijra, month by month. On that day recite Fatiha, read his story, and feed someone in his name.
+description: "Urs dates of the Chishti masters in the Islamic calendar, with the next expected date of each: Khwaja Gharib Nawaz, Baba Farid, Sabir Kaliyari, Nizamuddin and more."
+section: calendar
+crumbs: [{ t: The Year of the Silsila, u: /calendar/ }]
+layout: default
+---
+{% include pagehead.html %}
+<div class="wrap cal"><p class="nx" data-next hidden><span>Next Urs of the silsila</span><a href="#"></a><em></em></p>
+<p class="s-note">The Islamic day begins at sunset. The common dates are worked out in advance for India, and the sighting of the moon can move them by a day.</p>
+{% assign mn = 'Muharram,Safar,Rabi al-awwal,Rabi al-thani,Jumada al-ula,Jumada al-thani,Rajab,Sha‘ban,Ramadan,Shawwal,Dhu al-qa‘da,Dhu al-hijja' | split: ',' %}
+<div class="months">{% for m in mn %}{% assign i = forloop.index %}<section><h2>{{ m }}</h2><ol>
+{% for u in site.data.urs %}{% if u.m == i %}{% assign p = site.masters | where: 'slug_id', u.s | first %}<li data-m="{{ u.m }}" data-d="{{ u.d }}"><b>{{ u.d }}</b><a href="{{ p.url | relative_url }}">{% if u.s == 'prophet-muhammad' %}Eid Milad-un-Nabi, Hazrat Muhammad Mustafa ﷺ{% else %}{{ p.title }}{% endif %}</a><time></time></li>{% endif %}{% endfor %}
+{% if i == 7 %}<li data-m="7" data-d="26"><b>26</b><a href="{{ '/shijra-e-nasab/khwaja-fakhruddin-gurdezi/' | relative_url }}">Hazrat Khwaja Syed Fakhruddin Gurdezi</a><time></time></li>{% endif %}</ol></section>{% endfor %}</div>
+<div class="prose cal-e"><h2 id="chhati">Chhati Sharif, every month</h2><p>Khwaja Gharib Nawaz passed away on the sixth of Rajab. His lovers remember him on the sixth of every Islamic month. You can do the same at home: recite Surah al-Fatiha, send its reward to him, and share some food.</p>
+<ol class="chh" data-chhati aria-label="Chhati Sharif in the coming months"></ol>
+<p>Days are given as our family’s printed Shijra has them, wherever it names a day.</p>{% include send.html %}</div>
+{% include urs-data.html %}</div>

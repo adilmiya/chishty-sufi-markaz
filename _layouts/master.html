@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% assign prev = site.masters | where: 'slug_id', page.parent_id | first %}
+{% assign next = site.masters | where: 'parent_id', page.slug_id %}
+<header class="phead"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ '/' | relative_url }}">Home</a></li><li><a href="{{ '/shijra-e-tariqat/' | relative_url }}">Shijra-e-Tariqat</a></li><li><span aria-current="page">{{ page.title }}</span></li></ol></nav>
+<div class="phead-in"><div><h1>{{ page.title }}</h1><p class="lead">{{ page.summary }}</p></div>
+<p class="term" lang="ur" dir="rtl">{{ page.ur }}</p></div></div></header>
+<div class="wrap article">
+<article class="prose">
+{{ content }}
+{% include refs.html %}
+<nav class="chain-nav" aria-label="In the chain">
+{% if prev %}<a href="{{ prev.url | relative_url }}"><small>Received from</small>{{ prev.title }}</a>{% endif %}
+{% for n in next %}<a href="{{ n.url | relative_url }}"><small>Passed to</small>{{ n.title }}</a>{% endfor %}
+</nav>
+{% include send.html %}
+</article>
+<aside class="side"><h2>At a glance</h2>{% if page.photo %}<img src="{{ page.photo | relative_url }}" width="800" height="1040" alt="{{ page.photo_alt }}">{% endif %}<dl class="facts">
+{% if page.died %}<dt>Passed away{% if page.order > 20 and page.order < 38 %} (printed Shijra){% endif %}</dt><dd>{{ page.died }}</dd>{% endif %}
+{% if page.printed and page.line == 'root' or page.printed and page.order < 21 %}<dt>In our printed Shijra</dt><dd>{{ page.printed }}</dd>{% endif %}
+{% if page.place != '' and page.place %}<dt>Associated with</dt><dd>{{ page.place }}</dd>{% endif %}
+{% if prev %}<dt>{{ page.rel_label | default: 'Disciple of' }}</dt><dd><a href="{{ prev.url | relative_url }}">{{ prev.title }}</a></dd>{% endif %}
+<dt>In Hindi</dt><dd lang="hi">{{ page.hi }}</dd>
+{% if page.order < 39 %}<dt>Place in the chain</dt><dd>{{ page.order }} of 39</dd>{% endif %}</dl>
+{% if page.manuscript %}<img src="{{ page.manuscript | relative_url }}" alt="{{ page.manuscript_alt }}" loading="lazy">{% endif %}
+<p><a href="{{ '/shijra-e-tariqat/' | relative_url }}#{{ page.slug_id }}">See the full Shijra</a></p></aside>
+</div>

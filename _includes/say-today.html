@@ -1,0 +1,3 @@
+{%- assign yu = site.data.sayings.ui[page.lang] -%}
+<section class="sy-today" aria-labelledby="sy-t" hidden><div class="wrap"><div><h2 id="sy-t">{{ yu.today }}</h2><figure class="sy-big"><blockquote><p></p></blockquote><figcaption></figcaption></figure>
+<p class="acts"><button type="button" class="btn{% if include.home %} gold{% endif %}" data-pic data-send="{{ yu.pic }}">{{ yu.save }}</button><a class="more-l" data-wa rel="noopener external" target="_blank">{{ yu.wa }}</a>{% if include.home %}<a class="more-l" href="{{ lp | append: '/sayings/' | relative_url }}">{{ yu.all }}</a>{% endif %}</p></div><canvas width="1080" height="1350" role="img"></canvas></div></section>

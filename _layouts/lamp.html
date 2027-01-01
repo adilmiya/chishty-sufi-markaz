@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign t = site.data.lamp[page.lang] %}{% assign v = site.data.quran['24:35'] %}{% include lp.html %}<section class="lamp" data-lamp><div class="wrap">
+{% include crumbs.html %}
+<div class="lamp-in"><div class="lamp-f">{% include lamp-art.html %}</div>
+<div class="lamp-t"><h1>{{ page.title }}</h1><p class="lead">{{ page.lead }}</p>
+<div class="lamp-c" hidden><fieldset><legend>{{ t.how }}</legend><div class="lamp-m">{% assign mm = '1,3,5,10' | split: ',' %}{% for m in mm %}<label><input type="radio" name="min" value="{{ m }}"{% if m == '3' %} checked{% endif %}><span>{{ t.min[forloop.index0] }}</span></label>{% endfor %}</div></fieldset>
+<p class="acts"><button type="button" class="btn gold" data-light>{{ t.light }}</button></p></div>
+<noscript><p class="big">{{ t.nojs }}</p></noscript></div>
+<div class="lamp-s" hidden><p class="lamp-line" aria-live="polite"></p><p class="lamp-left"><span dir="ltr"></span> {{ t.left }}</p><p><button type="button" class="btn line small" data-out>{{ t.out }}</button></p></div>
+<div class="lamp-d" hidden tabindex="-1"><h2>{{ t.done_h }}</h2><p class="big">{{ t.done }}</p><p class="acts"><button type="button" class="btn line" data-again>{{ t.again }}</button><a class="btn gold" href="{{ lp | append: '/zikr/' | relative_url }}">{{ t.go }}</a></p></div></div></div>
+<script type="application/json" data-lines>{"l":{{ t.lines | jsonify }},"m":{{ t.mid | jsonify }},"e":{{ t.end | jsonify }}}</script></section>
+<section class="band rest"><div class="wrap three"><div><h2>{{ t.for_h }}</h2><p>{{ t.for }}</p></div>
+<div><h2>{{ t.why_h }}</h2><blockquote class="vl"><p lang="ar" dir="rtl" class="qar">ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍ فِيهَا مِصْبَاحٌ</p><p>{{ t.verse }}</p><footer>{{ t.verse_c }}</footer></blockquote><p>{{ t.why }}</p></div>
+<div><h2>{{ t.aj_h }}</h2><p>{{ t.aj }}</p>{% include ajmer-time.html %}</div></div></section>
+<div class="wrap prose-wrap"><div class="prose">{{ content }}{% include more.html %}</div></div>
+{% include write.html %}

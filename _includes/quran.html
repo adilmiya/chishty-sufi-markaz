@@ -1,0 +1,7 @@
+{%- assign v = site.data.quran[include.ref] -%}
+<figure class="verse">
+<blockquote><p lang="ar" dir="rtl" class="qar">{{ include.ar | default: v.ar }}</p>
+<p>{% if include.en %}{{ include.en }}{% else %}{{ v.en }}{% endif %}</p></blockquote>
+<figcaption>Qur’an, {{ v.surah }} {{ include.ref }}{% if include.ar %} (extract){% endif %}</figcaption>
+<details><summary>Urdu and Hindi translation{% if include.ar %} of the full verse{% endif %}</summary><p lang="ur" dir="rtl">{{ v.ur }}</p><p lang="hi">{{ v.hi }}</p></details>
+</figure>

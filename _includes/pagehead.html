@@ -1,0 +1,5 @@
+<header class="phead"><div class="wrap">
+{% if page.crumbs %}{% include crumbs.html %}{% endif %}
+<div class="phead-in"><div><h1>{{ page.title }}</h1>{% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}</div>
+{% if page.term_ar %}<p class="term" lang="{{ page.term_lang | default: 'ar' }}" dir="rtl">{{ page.term_ar }}</p>{% endif %}</div>
+</div></header>

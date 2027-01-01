@@ -1,0 +1,47 @@
+---
+layout: null
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description }} Based at Ajmer, India. This is the family’s own independent website.
+
+## Syed Adil Ali Chishti
+- [Profile]({{ '/syed-adil-ali-chishti/' | absolute_url }}): Hereditary Khadim, Gaddi Nashin and key holder of Dargah Ajmer Sharif. Author of The Divine Light, published under the name Syed Adil Hussain Chishty.
+- By descent, according to the family Shijra: twenty-fourth generation from Khwaja Syed Fakhruddin Gurdezi, cousin and Khadim-e-Khas of Khwaja Gharib Nawaz.
+- By Tariqat: murid of Shah Zarif Ahmad Quddusi (d. 1 Shawwal 1447 AH / March 2026), in the Chishti Sabiri Quddusi line.
+
+## Khwaja Gharib Nawaz and Ajmer Sharif
+Also written Khwaja Garib Nawaz. His name is Khwaja Moinuddin (Muinuddin) Hasan Chishti, Sultan-ul-Hind.
+{% for p in site.html_pages %}{% if p.section == 'khwaja' and p.lang == 'en' %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% assign want = '/khadims-of-ajmer/,/welcome/,/calendar/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% endfor %}
+## Zikr
+{% assign want = '/zikr/,/khatm-e-khwajgan/,/daily/,/lamp/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% endfor %}
+## Silsila and murshid
+{% assign want = '/silsila/,/murshid/,/bayat/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% endfor %}
+## The Chishti path
+{% for p in site.html_pages %}{% if p.section == 'tariqat-intro' %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% assign kk = site.knowledge | sort: 'order' %}{% for k in kk %}- [{{ k.title }}: {{ k.subtitle }}]({{ k.url | absolute_url }}): {{ k.answer }}
+{% endfor %}
+## Lineage and heritage
+- [Shijra-e-Tariqat]({{ '/shijra-e-tariqat/' | absolute_url }}): The Chishti silsila, master to disciple, with a biography of each master.
+- [Shijra-e-Nasab]({{ '/shijra-e-nasab/' | absolute_url }}): The family genealogy, name by name.
+- [Our Nisbat]({{ '/our-nisbat/' | absolute_url }}): By blood, by Tariqat, by khidmat and by love.
+
+## For the seeker
+{% assign want = '/begin/,/heart/,/sayings/,/stories/,/words/,/sawal-jawab/' | split: ',' %}{% for w in want %}{% for p in site.html_pages %}{% if p.url == w %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}{% endfor %}
+## Library
+{% for a in site.library %}- [{{ a.title }}]({{ a.url | absolute_url }}): {{ a.answer }}
+{% endfor %}- [Bibliography]({{ '/library/bibliography/' | absolute_url }}): Annotated.
+- [Questions answered]({{ '/questions/' | absolute_url }}): Short answers to common questions.
+
+## In Hindi
+{% for p in site.html_pages %}{% if p.lang == 'hi' and p.description %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}
+## In Urdu
+{% for p in site.html_pages %}{% if p.lang == 'ur' and p.description %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif %}{% endfor %}

@@ -1,0 +1,1 @@
+{% if page.more %}<nav class="more" aria-label="{{ site.data.ui[page.lang].related }}"><h2>{{ site.data.ui[page.lang].related }}</h2><ul>{% for m in page.more %}<li><a href="{{ m.u | relative_url }}">{{ m.t }}</a></li>{% endfor %}</ul></nav>{% endif %}{% unless page.nosend %}{% include send.html %}{% endunless %}

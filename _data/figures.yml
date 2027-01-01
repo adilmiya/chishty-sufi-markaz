@@ -1,0 +1,81 @@
+# Small teaching figures used on several pages, in three languages.
+depths:
+  en:
+    alt: Four arches, one inside another. In the innermost a small lamp is burning.
+    items:
+      - { t: The tongue, p: "You say the words. The mind may wander, and it still counts. Everybody begins here." }
+      - { t: The mind, p: "You know what you are saying, and you notice when you have left it." }
+      - { t: The heart, p: "The words go quiet. Your hands are at work, and something in you is still with Him." }
+      - { t: The soul, p: "Now you do not hold the remembrance. It holds you. This is a gift, and those who have it seldom speak of it." }
+  ur:
+    alt: ایک محراب کے اندر دوسری، چار محرابیں۔ سب سے اندر ایک چھوٹا سا چراغ جل رہا ہے۔
+    items:
+      - { t: زبان, p: "آپ الفاظ ادا کرتے ہیں۔ دھیان بھٹک جائے تو بھی یہ ذکر ہے۔ سب یہیں سے شروع کرتے ہیں۔" }
+      - { t: ذہن, p: "آپ جانتے ہیں کہ کیا کہہ رہے ہیں، اور دھیان ہٹے تو آپ کو خبر ہو جاتی ہے۔" }
+      - { t: دل, p: "الفاظ خاموش ہو جاتے ہیں۔ ہاتھ کام میں ہیں اور دل اس کے ساتھ ہے۔" }
+      - { t: روح, p: "اب آپ ذکر کو نہیں تھامتے، ذکر آپ کو تھام لیتا ہے۔ یہ عطا ہے، اور جنہیں ملتی ہے وہ کم ہی بتاتے ہیں۔" }
+  hi:
+    alt: एक मेहराब के अंदर दूसरी, चार मेहराबें। सबसे अंदर एक छोटा सा चिराग़ जल रहा है।
+    items:
+      - { t: ज़बान, p: "आप अल्फ़ाज़ अदा करते हैं। ध्यान भटक जाए तो भी यह ज़िक्र है। सब यहीं से शुरू करते हैं।" }
+      - { t: ज़ेहन, p: "आप जानते हैं कि क्या कह रहे हैं, और ध्यान हटे तो आपको ख़बर हो जाती है।" }
+      - { t: दिल, p: "अल्फ़ाज़ ख़ामोश हो जाते हैं। हाथ काम में हैं और दिल उसके साथ है।" }
+      - { t: रूह, p: "अब आप ज़िक्र को नहीं थामते, ज़िक्र आपको थाम लेता है। यह अता है, और जिन्हें मिलती है वे कम ही बताते हैं।" }
+purities:
+  en:
+    - { t: Body, p: "Wash. Wear what is clean. Eat what was honestly earned." }
+    - { t: Speech, p: "Say less, and say it truly. Leave gossip and harsh words." }
+    - { t: Thought, p: "Do not plan harm. Do not go over old anger again and again." }
+    - { t: Heart, p: "Put down envy, pride and grudges, one at a time." }
+    - { t: Soul, p: "Keep a place in yourself that belongs to God alone." }
+  ur:
+    - { t: جسم, p: "پاک صاف رہیے۔ وہی کھائیے جو حلال کمائی کا ہو۔" }
+    - { t: زبان, p: "کم بولیے، سچ بولیے۔ غیبت اور سخت بات چھوڑ دیجیے۔" }
+    - { t: خیال, p: "کسی کا برا نہ سوچیے۔ پرانا غصہ بار بار نہ دہرائیے۔" }
+    - { t: دل, p: "حسد، غرور اور کینہ ایک ایک کر کے اتار رکھیے۔" }
+    - { t: روح, p: "اپنے اندر ایک جگہ صرف اللہ کے لیے رکھیے۔" }
+  hi:
+    - { t: जिस्म, p: "पाक-साफ़ रहिए। वही खाइए जो हलाल कमाई का हो।" }
+    - { t: ज़बान, p: "कम बोलिए, सच बोलिए। ग़ीबत और सख़्त बात छोड़ दीजिए।" }
+    - { t: ख़याल, p: "किसी का बुरा न सोचिए। पुराना ग़ुस्सा बार-बार न दोहराइए।" }
+    - { t: दिल, p: "हसद, ग़ुरूर और कीना एक-एक करके उतार रखिए।" }
+    - { t: रूह, p: "अपने अंदर एक जगह सिर्फ़ अल्लाह के लिए रखिए।" }
+first_words:
+  - ar: "أَسْتَغْفِرُ اللّٰهَ"
+    en: { t: Astaghfirullah, m: "I ask Allah to forgive me.", w: "When the past is heavy." }
+    ur: { t: استغفر اللہ, m: "میں اللہ سے معافی مانگتا ہوں۔", w: "جب پچھلی باتیں بوجھ بن جائیں۔" }
+    hi: { t: अस्तग़फ़िरुल्लाह, m: "मैं अल्लाह से माफ़ी माँगता हूँ।", w: "जब पिछली बातें बोझ बन जाएँ।" }
+  - ar: "سُبْحَانَ اللّٰهِ ۞ اَلْحَمْدُ لِلّٰهِ ۞ اَللّٰهُ أَكْبَرُ"
+    en: { t: "Subhanallah, Alhamdulillah, Allahu Akbar", m: "Glory be to Allah. All praise is for Allah. Allah is greater than everything.", w: "After every prayer." }
+    ur: { t: "سبحان اللہ، الحمد للہ، اللہ اکبر", m: "اللہ پاک ہے۔ سب تعریف اللہ کی ہے۔ اللہ سب سے بڑا ہے۔", w: "ہر نماز کے بعد۔" }
+    hi: { t: "सुब्हानल्लाह, अल्हम्दुलिल्लाह, अल्लाहु अकबर", m: "अल्लाह पाक है। सब तारीफ़ अल्लाह की है। अल्लाह सबसे बड़ा है।", w: "हर नमाज़ के बाद।" }
+  - ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ"
+    en: { t: "Durood: Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammad", m: "O Allah, bless Muhammad and the family of Muhammad.", w: "Before you ask for anything, and whenever you remember the Prophet ﷺ." }
+    ur: { t: درود شریف, m: "اے اللہ، محمد ﷺ اور ان کی آل پر رحمت نازل فرما۔", w: "کچھ مانگنے سے پہلے، اور جب بھی حضور ﷺ یاد آئیں۔" }
+    hi: { t: "दुरूद शरीफ़: अल्लाहुम्म सल्लि अला मुहम्मदिंव व अला आलि मुहम्मद", m: "ऐ अल्लाह, मुहम्मद ﷺ और उनकी आल पर रहमत नाज़िल फ़रमा।", w: "कुछ माँगने से पहले, और जब भी हुज़ूर ﷺ याद आएँ।" }
+  - ar: "لَا إِلٰهَ إِلَّا اللّٰهُ"
+    en: { t: La ilaha illallah, m: "There is no god but Allah.", w: "At night. This is the remembrance at the heart of the Chishti path. Many keep it a hundred times, and once more with Muhammadur Rasulullah ﷺ." }
+    ur: { t: لا الٰہ الا اللہ, m: "اللہ کے سوا کوئی معبود نہیں۔", w: "رات کو۔ یہ چشتی راستے کے دل کا ذکر ہے۔ بہت سے لوگ سو بار پڑھتے ہیں، اور ایک بار آخر میں محمد رسول اللہ ﷺ کے ساتھ۔" }
+    hi: { t: ला इलाह इल्लल्लाह, m: "अल्लाह के सिवा कोई माबूद नहीं।", w: "रात को। यह चिश्ती राह के दिल का ज़िक्र है। बहुत से लोग सौ बार पढ़ते हैं, और एक बार आख़िर में मुहम्मदुर रसूलुल्लाह ﷺ के साथ।" }
+  - ar: "اَللّٰه"
+    en: { t: Allah, m: "The Name itself.", w: "Standing, sitting, walking, in a queue, at the stove. Nobody needs to know." }
+    ur: { t: اللہ, m: "خود اسی کا نام۔", w: "کھڑے، بیٹھے، چلتے، قطار میں، چولہے کے پاس۔ کسی کو خبر ہونا ضروری نہیں۔" }
+    hi: { t: अल्लाह, m: "ख़ुद उसी का नाम।", w: "खड़े, बैठे, चलते, क़तार में, चूल्हे के पास। किसी को ख़बर होना ज़रूरी नहीं।" }
+  - ar: "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ"
+    en: { t: "La hawla wa la quwwata illa billah", m: "There is no power and no strength except through Allah.", w: "When you have no strength left." }
+    ur: { t: لا حول ولا قوۃ الا باللہ, m: "اللہ کے سوا نہ کوئی طاقت ہے نہ قوت۔", w: "جب ہمت جواب دے جائے۔" }
+    hi: { t: ला हौल वला क़ुव्वत इल्ला बिल्लाह, m: "अल्लाह के सिवा न कोई ताक़त है न क़ुव्वत।", w: "जब हिम्मत जवाब दे जाए।" }
+# Twelve names of our own silsila and the places where they lived. s = slug in _masters.
+lights:
+  - { s: prophet-muhammad, en: ["Hazrat Muhammad Mustafa ﷺ", Madinah], ur: ["حضرت محمد مصطفیٰ ﷺ", "مدینہ منورہ"], hi: ["हज़रत मुहम्मद मुस्तफ़ा ﷺ", "मदीना मुनव्वरा"] }
+  - { s: ali-ibn-abi-talib, en: ["Hazrat Ali (K.W.K.)", Kufa], ur: ["حضرت علی کرم اللہ وجہہ", "کوفہ"], hi: ["हज़रत अली (क.व.)", "कूफ़ा"] }
+  - { s: hasan-al-basri, en: ["Khwaja Hasan al-Basri", Basra], ur: ["خواجہ حسن بصریؒ", "بصرہ"], hi: ["ख़्वाजा हसन बसरी", "बसरा"] }
+  - { s: ibrahim-ibn-adham, en: ["Ibrahim ibn Adham", Balkh], ur: ["خواجہ ابراہیم بن ادہمؒ", "بلخ"], hi: ["ख़्वाजा इब्राहीम बिन अदहम", "बल्ख़"] }
+  - { s: abu-ishaq-shami, en: ["Khwaja Abu Ishaq Shami", Chisht], ur: ["خواجہ ابو اسحاق شامیؒ", "چشت"], hi: ["ख़्वाजा अबू इसहाक़ शामी", "चिश्त"] }
+  - { s: usman-harooni, en: ["Khwaja Usman Harooni", Nishapur], ur: ["خواجہ عثمان ہارونیؒ", "نیشاپور"], hi: ["ख़्वाजा उस्मान हारूनी", "नीशापुर"] }
+  - { s: khwaja-gharib-nawaz, key: true, en: ["Khwaja Gharib Nawaz", Ajmer], ur: ["خواجہ غریب نوازؒ", "اجمیر"], hi: ["ख़्वाजा ग़रीब नवाज़", "अजमेर"] }
+  - { s: qutbuddin-bakhtiyar-kaki, en: ["Khwaja Qutbuddin Bakhtiyar Kaki", Delhi], ur: ["خواجہ قطب الدین بختیار کاکیؒ", "دہلی"], hi: ["ख़्वाजा क़ुतुबुद्दीन बख़्तियार काकी", "दिल्ली"] }
+  - { s: fariduddin-ganjshakar, en: ["Baba Farid Ganjshakar", Ajodhan], ur: ["بابا فرید گنج شکرؒ", "اجودھن"], hi: ["बाबा फ़रीद गंजशकर", "अजोधन"] }
+  - { s: alauddin-sabir-kaliyari, en: ["Makhdoom Alauddin Sabir", Kaliyar], ur: ["مخدوم علاء الدین صابرؒ", "کلیر"], hi: ["मख़दूम अलाउद्दीन साबिर", "कलियर"] }
+  - { s: abdul-quddus-gangohi, en: ["Shaykh Abdul Quddus", Gangoh], ur: ["شیخ عبدالقدوسؒ", "گنگوہ"], hi: ["शेख़ अब्दुल क़ुद्दूस", "गंगोह"] }
+  - { s: shah-zarif-ahmad-quddusi, en: ["Shah Zarif Ahmad Quddusi (R.A.)", Gangoh], ur: ["شاہ ظریف احمد قدوسیؒ", "گنگوہ"], hi: ["शाह ज़रीफ़ अहमद क़ुद्दूसी (र.अ.)", "गंगोह"] }

@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{% assign t = site.data.tr[page.lang] %}{% include pagehead.html %}
+<div class="wrap s-wrap"><div class="prose"><div class="notice"><p>{{ t.notice }}</p></div></div>
+<div class="shijra"><h2 class="s-h">{{ t.nas_1 }}</h2>{% include nasab-line.html g="trunk" %}
+<div class="fork2"><section><h2 class="s-h">{{ t.nas_2 }}</h2>{% include nasab-line.html g="khwaja" %}</section><section><h2 class="s-h">{{ t.nas_3 }}</h2>{% include nasab-line.html g="gurdezi" %}</section></div>
+<h2 class="s-h">{{ t.nas_4 }}</h2>{% include nasab-line.html g="family" %}</div>{% include send.html %}</div>

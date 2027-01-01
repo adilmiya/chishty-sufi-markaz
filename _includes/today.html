@@ -1,0 +1,3 @@
+{%- assign vv = '2:152 94:6 13:28 2:186 3:134 65:3 41:34 39:53 29:69 50:16 33:41 76:9 49:13 9:119' | split: ' ' -%}
+<ol class="days" data-days>{% for r in vv %}<li{% unless forloop.first %} hidden{% endunless %}>{% include verse-l.html ref=r %}
+<div class="act"><h3>{{ t.act }}</h3><p>{{ t.acts[forloop.index0] }}</p></div></li>{% endfor %}</ol>

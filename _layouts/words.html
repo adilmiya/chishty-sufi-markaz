@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% include pagehead.html %}{% include lp.html %}{% assign L = page.lang %}{% assign x = page.ui %}
+<div class="wrap wds" data-wds>
+<div class="wds-top"><div class="big">{{ content }}</div>
+<form class="wds-f" role="search" hidden><label for="wq">{{ x.find }}</label><input id="wq" type="search" autocomplete="off" placeholder="{{ x.ph }}"><p class="count" aria-live="polite" data-one="{{ x.one }}" data-many="{{ x.many }}" data-none="{{ x.none }}"></p></form></div>
+<nav class="jump" aria-label="{{ x.jump }}"><ul>{% for g in site.data.words %}<li><a href="#{{ g.id }}">{{ g[L] }}</a></li>{% endfor %}</ul></nav>
+{% for g in site.data.words %}<section class="wg" aria-labelledby="{{ g.id }}"><h2 id="{{ g.id }}">{{ g[L] }}</h2><dl>
+{% for w in g.w %}<div id="w-{{ w.id }}" data-k="{{ w.m | join: ' ' }}"><dt>{% case L %}{% when 'ur' %}<b>{{ w.u }}</b><span lang="hi">{{ w.h }}</span><span lang="en" dir="ltr">{{ w.r }}</span>{% when 'hi' %}<b>{{ w.h }}</b><span lang="ur" dir="rtl">{{ w.u }}</span><span lang="en">{{ w.r }}</span>{% else %}<b>{{ w.r }}</b><span lang="ur" dir="rtl">{{ w.u }}</span><span lang="hi">{{ w.h }}</span>{% endcase %}</dt><dd>{{ w[L] }}{% if w.l %}{% if L == 'en' %} <a href="{{ w.l | relative_url }}">{{ x.more }}<span class="vh">: {{ w.r }}</span></a>{% elsif w.tr %} <a href="{{ lp | append: w.l | relative_url }}">{{ x.more }}<span class="vh">: {% if L == 'ur' %}{{ w.u }}{% else %}{{ w.h }}{% endif %}</span></a>{% endif %}{% endif %}</dd></div>
+{% endfor %}</dl></section>
+{% endfor %}
+{% include more.html %}
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTermSet","@id":"{{ page.url | absolute_url }}#set","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":"{{ L }}","url":"{{ page.url | absolute_url }}","hasDefinedTerm":[{% for g in site.data.words %}{% assign gl = forloop.last %}{% for w in g.w %}{"@type":"DefinedTerm","name":{% case L %}{% when 'ur' %}{{ w.u | jsonify }},"alternateName":[{{ w.r | jsonify }},{{ w.h | jsonify }}]{% when 'hi' %}{{ w.h | jsonify }},"alternateName":[{{ w.r | jsonify }},{{ w.u | jsonify }}]{% else %}{{ w.r | jsonify }},"alternateName":[{{ w.u | jsonify }},{{ w.h | jsonify }}]{% endcase %},"description":{{ w[L] | jsonify }},"url":"{{ page.url | absolute_url }}#w-{{ w.id }}"}{% unless gl and forloop.last %},{% endunless %}{% endfor %}{% endfor %}]}</script>

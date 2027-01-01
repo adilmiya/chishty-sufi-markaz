@@ -1,0 +1,6 @@
+{%- assign v = site.data.hadith[include.id] -%}
+<figure class="verse hadith">
+<blockquote><p lang="ar" dir="rtl" class="har">{{ include.ar | default: v.ar }}</p>
+<p>{{ include.en | default: v.en }}</p></blockquote>
+<figcaption>{{ v.ref }}{% if include.ar or include.en %} (extract){% endif %}. Grade: {{ v.grade }}</figcaption>
+</figure>

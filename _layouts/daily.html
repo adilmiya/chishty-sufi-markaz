@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% assign t = site.data.path[page.lang] %}{% assign y = t.daily %}{% include lp.html %}{% include pagehead.html %}
+<div class="wrap daily"><section class="cnt" data-count-app aria-labelledby="cnt-h"><h2 id="cnt-h">{{ y.count_h }}</h2>
+<div class="dk" role="group" aria-labelledby="cnt-h">{% for d in y.dhikr %}<button type="button" data-k="{{ d.k }}" data-n="{{ d.n }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ d.t }}</button>{% endfor %}</div>
+{% for d in y.dhikr %}<div class="dv" data-v="{{ d.k }}"{% unless forloop.first %} data-off{% endunless %}><p class="dv-a" lang="ar" dir="rtl">{{ d.ar }}</p>{% if d.tr != '' %}<p class="dv-t">{{ d.tr }}</p>{% endif %}<p>{{ d.m }}</p><p class="dv-w">{{ d.why }}</p></div>{% endfor %}
+<div class="tapper" hidden><button type="button" class="tap" aria-describedby="tap-l"><svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="102"/><circle class="ring" cx="110" cy="110" r="102" pathLength="100" transform="rotate(-90 110 110)"/></svg><span class="num">0</span><span class="of" dir="ltr">/ 100</span></button>
+<p id="tap-l" class="tap-l" data-tap="{{ y.tap }}" data-done="{{ y.done }}" aria-live="polite">{{ y.tap }}</p><p><button type="button" class="again">{{ y.again }}</button></p><p class="rev">{{ y.saved }}</p></div>
+</section>
+<section class="day-v"><div class="today-h"><h2>{{ t.today }}</h2><p data-hijri lang="{{ page.lang }}"></p></div>{% include today.html %}</section></div>
+<section class="band rest"><div class="wrap three"><div><h2>{{ y.after_h }}</h2><p>{{ y.after }}</p></div><div><h2>{{ y.night_h }}</h2><ol>{% for n in y.night %}<li>{{ n }}</li>{% endfor %}</ol><p>{{ y.night_p }}</p></div><div><h2>{{ y.note_h }}</h2><p>{{ y.note }}</p></div></div>
+<div class="wrap"><blockquote class="rule"><p>{{ y.rule }}</p><footer>{{ y.rule_c }}</footer></blockquote></div></section>
+<div class="wrap prose-wrap"><div class="prose">{% include more.html %}</div></div>
+{% include write.html %}

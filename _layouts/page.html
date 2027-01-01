@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% include pagehead.html %}
+<div class="wrap prose-wrap{% if page.wide %} wide{% endif %}">
+<div class="prose">
+{% if page.answer %}<div class="answer"><h2>{{ page.answer_h | default: 'In brief' }}</h2><p>{{ page.answer }}</p></div>{% endif %}
+{{ content }}
+{% include refs.html %}
+{% include more.html %}
+</div>
+</div>
+{% if page.write %}{% include write.html %}{% endif %}

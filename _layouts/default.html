@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}" dir="{{ site.data.ui[page.lang].dir }}">
+<head>
+{% include head.html %}
+</head>
+<body class="{{ page.body_class }}"{% if page.lang == 'en' %} data-words="{{ '/words.json' | relative_url }}"{% endif %}>
+{% include header.html %}
+<main id="main"{% if page.main_lang %} lang="{{ page.main_lang }}"{% endif %}>
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
+</html>

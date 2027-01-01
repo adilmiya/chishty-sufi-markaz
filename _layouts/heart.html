@@ -1,0 +1,7 @@
+---
+layout: default
+---
+{% assign t = site.data.path[page.lang] %}{% assign one = site.data.ui[page.lang].send1 %}{% include lp.html %}{% include pagehead.html %}
+<div class="wrap heart-w"><nav class="heart-n" aria-label="{{ t.heart_t }}"><ul>{% for h in t.hearts %}<li><a href="#{{ h.id }}">{{ h.t }}</a></li>{% endfor %}</ul></nav>
+<div>{% for h in t.hearts %}<section class="door" id="{{ h.id }}"><h2>{{ h.t }}</h2>{% include verse-l.html ref=h.q %}<p>{{ h.w }}</p><div class="act"><h3>{{ t.heart_do }}</h3><p>{{ h.d }}</p></div>{% if h.x %}<p class="care">{{ h.x }}</p>{% endif %}{% assign hid = h.id | prepend: "#" %}{% include send.html id=hid t=h.t label=one %}</section>{% endfor %}</div></div>
+{% include write.html %}

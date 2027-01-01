@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% include pagehead.html %}{% assign L = page.lang %}{% assign Y = site.data.sayings %}{% assign yu = Y.ui[L] %}
+{% include say-today.html %}
+<div class="wrap wds"><div class="sys-t big">{{ content }}</div>
+{% for g in Y.groups %}<section class="wg sg" aria-labelledby="{{ g.id }}"><h2 id="{{ g.id }}">{{ g[L] }}</h2><ul>
+{% for s in g.s %}{% include say.html %}
+{% endfor %}</ul></section>
+{% endfor %}
+{% include more.html %}
+</div>
+{% include say-dialog.html %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":{{ page.title | jsonify }},"inLanguage":"{{ L }}","numberOfItems":40,"itemListElement":[{% assign n = 0 %}{% for g in Y.groups %}{% assign gl = forloop.last %}{% for s in g.s %}{% assign n = n | plus: 1 %}{% assign b = Y.by[s.by] %}{"@type":"ListItem","position":{{ n }},"item":{"@type":"Quotation","text":{{ s[L] | jsonify }},"spokenByCharacter":{"@type":"Person","name":{{ b[L] | jsonify }}},"inLanguage":"{{ L }}","url":"{{ page.url | absolute_url }}#s-{{ s.id }}"}}{% unless gl and forloop.last %},{% endunless %}{% endfor %}{% endfor %}]}</script>

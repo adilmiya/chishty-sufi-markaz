@@ -1,0 +1,2 @@
+{%- if page.lang == 'en' -%}{%- assign h = '/' -%}{%- else -%}{%- capture h -%}/{{ page.lang }}/{%- endcapture -%}{%- endif -%}
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ h | relative_url }}">{{ site.data.ui[page.lang].home }}</a></li>{% for c in page.crumbs %}<li>{% if forloop.last and c.u == page.url %}<span aria-current="page">{{ c.t }}</span>{% else %}<a href="{{ c.u | relative_url }}">{{ c.t }}</a>{% endif %}</li>{% endfor %}</ol></nav>

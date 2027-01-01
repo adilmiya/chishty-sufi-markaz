@@ -1,0 +1,101 @@
+# Forty sayings of the masters, in our own plain words. by = who said it.
+ui:
+  en: { today: "Today’s saying", share: Share, h: Share this saying, pic: Share the picture, save: Save the picture, wa: Send the words on WhatsApp, all: All forty sayings, close: Close }
+  ur: { today: "آج کا قول", share: "بھیجیے", h: "یہ قول بھیجیے", pic: "تصویر بھیجیے", save: "تصویر محفوظ کیجیے", wa: "الفاظ واٹس ایپ پر بھیجیے", all: "تمام چالیس اقوال", close: "بند کیجیے" }
+  hi: { today: "आज की बात", share: "भेजिए", h: "यह बात भेजिए", pic: "तस्वीर भेजिए", save: "तस्वीर सेव कीजिए", wa: "बात व्हाट्सऐप पर भेजिए", all: "सभी चालीस बातें", close: "बंद कीजिए" }
+by:
+  kgn: { en: Khwaja Gharib Nawaz, ur: "خواجہ غریب نوازؒ", hi: "ख़्वाजा ग़रीब नवाज़", l: /khwaja-gharib-nawaz/, tr: true }
+  qutb: { en: Khwaja Qutbuddin Bakhtiyar Kaki, ur: "خواجہ قطب الدین بختیار کاکیؒ", hi: "ख़्वाजा क़ुतुबुद्दीन बख़्तियार काकी", l: /masters/qutbuddin-bakhtiyar-kaki/ }
+  farid: { en: Baba Farid, ur: "بابا فریدؒ", hi: "बाबा फ़रीद", l: /masters/fariduddin-ganjshakar/ }
+  granth: { en: "Shaikh Farid, in the Guru Granth Sahib", ur: "شیخ فریدؒ، گرو گرنتھ صاحب میں", hi: "शेख़ फ़रीद, गुरु ग्रंथ साहिब में", l: /masters/fariduddin-ganjshakar/ }
+  niz: { en: Hazrat Nizamuddin Awliya, ur: "حضرت نظام الدین اولیاؒ", hi: "हज़रत निज़ामुद्दीन औलिया", l: /masters/nizamuddin-awliya/ }
+  khusrau: { en: Sung in the name of Amir Khusrau, ur: "امیر خسروؒ کے نام سے مشہور دوہا", hi: "अमीर ख़ुसरो के नाम से मशहूर दोहा" }
+  ali: { en: Hazrat Ali, ur: "حضرت علیؑ", hi: "हज़रत अली", l: /masters/ali-ibn-abi-talib/ }
+  jafar: { en: Imam Ja‘far al-Sadiq, ur: "امام جعفر صادقؑ", hi: "इमाम जाफ़र सादिक़" }
+  uways: { en: Hazrat Uways al-Qarani, ur: "حضرت اویس قرنیؒ", hi: "हज़रत उवैस क़रनी" }
+  hasan: { en: Khwaja Hasan al-Basri, ur: "خواجہ حسن بصریؒ", hi: "ख़्वाजा हसन बसरी", l: /masters/hasan-al-basri/ }
+  rabia: { en: Bibi Rabia of Basra, ur: "بی بی رابعہ بصریؒ", hi: "बीबी राबिया बसरी" }
+  adham: { en: Sultan Ibrahim ibn Adham, ur: "سلطان ابراہیم بن ادہمؒ", hi: "सुल्तान इब्राहीम बिन अदहम", l: /masters/ibrahim-ibn-adham/ }
+  bayazid: { en: Hazrat Bayazid Bastami, ur: "حضرت بایزید بسطامیؒ", hi: "हज़रत बायज़ीद बस्तामी" }
+  junayd: { en: Hazrat Junayd of Baghdad, ur: "حضرت جنید بغدادیؒ", hi: "हज़रत जुनैद बग़दादी" }
+  abusaid: { en: Shaykh Abu Sa‘id Abu’l-Khayr, ur: "شیخ ابو سعید ابو الخیرؒ", hi: "शैख़ अबू सईद अबुल ख़ैर" }
+  kharaqani: { en: Shaykh Abu’l-Hasan Kharaqani, ur: "شیخ ابو الحسن خرقانیؒ", hi: "शैख़ अबुल हसन ख़रक़ानी" }
+  ghaus: { en: Ghaus-ul-Azam Shaykh Abdul Qadir Jilani, ur: "غوث الاعظم شیخ عبدالقادر جیلانیؒ", hi: "ग़ौस-उल-आज़म शैख़ अब्दुल क़ादिर जीलानी" }
+  hafs: { en: Shaykh Abu Hafs Haddad, ur: "شیخ ابو حفص حدادؒ", hi: "शैख़ अबू हफ़्स हद्दाद" }
+  bushanji: { en: Shaykh Abu’l-Hasan Bushanji, ur: "شیخ ابو الحسن بوشنجیؒ", hi: "शैख़ अबुल हसन बूशंजी" }
+groups:
+  - id: people
+    en: Kindness to people
+    ur: لوگوں سے بھلائی
+    hi: लोगों से भलाई
+    s:
+      - { id: river-sun-earth, by: kgn, en: "Be generous like the river, warm like the sun and welcoming like the earth.", ur: "دریا جیسی سخاوت، سورج جیسی شفقت اور زمین جیسی مہمان نوازی پیدا کرو۔", hi: "दरिया जैसी सख़ावत, सूरज जैसी शफ़क़त और ज़मीन जैसी मेहमाननवाज़ी पैदा करो।" }
+      - { id: best-worship, by: kgn, en: "The best worship is to help someone in distress, to meet the need of someone helpless, and to feed someone who is hungry.", ur: "سب سے بڑی عبادت یہ ہے کہ مصیبت زدہ کی مدد کی جائے، بے بس کی ضرورت پوری کی جائے اور بھوکے کو کھانا کھلایا جائے۔", hi: "सबसे बड़ी इबादत यह है कि मुसीबत में पड़े हुए की मदद की जाए, बेबस की ज़रूरत पूरी की जाए और भूखे को खाना खिलाया जाए।" }
+      - { id: two-devotions, by: niz, en: "One kind of devotion helps only you. Another kind helps other people, and its reward has no limit.", ur: "ایک عبادت وہ ہے جس کا فائدہ صرف کرنے والے کو ہوتا ہے۔ دوسری وہ ہے جس کا فائدہ دوسروں کو پہنچتا ہے، اور اس کے ثواب کی کوئی حد نہیں۔", hi: "एक इबादत वह है जिसका फ़ायदा सिर्फ़ करने वाले को होता है। दूसरी वह है जिसका फ़ायदा दूसरों को पहुँचता है, और उसके सवाब की कोई हद नहीं।" }
+      - { id: market-of-hearts, by: niz, en: "In the market of the Last Day, nothing will be in such demand as the care you took of people’s hearts.", ur: "قیامت کے بازار میں کسی چیز کی اتنی مانگ نہ ہوگی جتنی دلوں کا خیال رکھنے کی۔", hi: "क़यामत के बाज़ार में किसी चीज़ की इतनी माँग न होगी जितनी दिलों का ख़याल रखने की।" }
+      - { id: nearest-road, by: abusaid, en: "There are more than a thousand roads to Allah. None is nearer than bringing comfort to a heart.", ur: "اللہ تک ہزار سے زیادہ راستے جاتے ہیں۔ کسی دل کو راحت پہنچانے سے زیادہ قریب کوئی راستہ نہیں۔", hi: "अल्लाह तक हज़ार से ज़्यादा रास्ते जाते हैं। किसी दिल को राहत पहुँचाने से ज़्यादा क़रीब कोई रास्ता नहीं।" }
+      - { id: feed-the-hungry, by: ghaus, en: "I searched through all the good deeds and found none better than feeding people. If the world were in my hand, I would feed it to the hungry.", ur: "میں نے سب نیک کاموں کو دیکھا، کھانا کھلانے سے بہتر کوئی نہ پایا۔ ساری دنیا میرے ہاتھ میں ہوتی تو بھوکوں کو کھلا دیتا۔", hi: "मैंने सब नेक कामों को देखा, खाना खिलाने से बेहतर कोई न पाया। सारी दुनिया मेरे हाथ में होती तो भूखों को खिला देता।" }
+      - { id: messenger, by: ali, en: "The person who comes to you in need has been sent by Allah. Whoever gives to him has given to Allah.", ur: "جو ضرورت مند تمہارے پاس آئے وہ اللہ کا بھیجا ہوا ہے۔ جس نے اسے دیا، اس نے اللہ کو دیا۔", hi: "जो ज़रूरतमंद तुम्हारे पास आए वह अल्लाह का भेजा हुआ है। जिसने उसे दिया, उसने अल्लाह को दिया।" }
+  - id: every-faith
+    en: People of every faith
+    ur: ہر مذہب کے لوگ
+    hi: हर मज़हब के लोग
+    s:
+      - { id: bread, by: kharaqani, en: "Whoever comes to this house, give him bread and do not ask about his faith. If Allah found him worthy of a soul, he is worthy of bread at my table.", ur: "جو اس گھر میں آئے اسے روٹی دو اور اس کا ایمان نہ پوچھو۔ جو اللہ کے ہاں جان کے لائق ٹھہرا، وہ میرے دسترخوان پر روٹی کے لائق ضرور ہے۔", hi: "जो इस घर में आए उसे रोटी दो और उसका ईमान न पूछो। जो अल्लाह के यहाँ जान के लायक़ ठहरा, वह मेरे दस्तरख़्वान पर रोटी के लायक़ ज़रूर है।" }
+      - { id: every-people, by: niz, en: "Every people has its own road, its own faith and its own direction in which it prays.", ur: "ہر قوم کی اپنی راہ ہے، اپنا دین اور اپنا قبلہ۔", hi: "हर क़ौम की अपनी राह है, अपना दीन और अपना क़िबला।" }
+      - { id: brother-or-equal, by: ali, en: "Everyone you meet is either your brother in faith or your equal in creation.", ur: "لوگ دو طرح کے ہیں: یا دین میں تمہارے بھائی ہیں، یا پیدائش میں تمہارے جیسے انسان۔", hi: "लोग दो तरह के हैं: या दीन में तुम्हारे भाई हैं, या पैदाइश में तुम्हारे जैसे इंसान।" }
+  - id: love
+    en: The love of Allah
+    ur: اللہ کی محبت
+    hi: अल्लाह की मोहब्बत
+    s:
+      - { id: fireplace, by: kgn, en: "The heart of a lover is a fireplace. Whatever comes into it burns away, for no fire is hotter than love.", ur: "عاشق کا دل محبت کی بھٹی ہے۔ جو اس میں آئے جل جاتا ہے، کیونکہ محبت سے تیز کوئی آگ نہیں۔", hi: "आशिक़ का दिल मोहब्बत की भट्ठी है। जो इसमें आए जल जाता है, क्योंकि मोहब्बत से तेज़ कोई आग नहीं।" }
+      - { id: river-and-sea, by: kgn, en: "Listen to the river. It roars while it is on its way, and when it reaches the sea it is silent.", ur: "بہتے دریا کا شور سنو۔ جب وہ سمندر سے جا ملتا ہے تو خاموش ہو جاتا ہے۔", hi: "बहते दरिया का शोर सुनो। जब वह समंदर से जा मिलता है तो ख़ामोश हो जाता है।" }
+      - { id: for-yourself, by: rabia, en: "My Lord, if I worship You from fear of Hell, burn me in Hell. If I worship You in hope of Paradise, keep Paradise from me. But if I worship You for Yourself, do not keep from me the sight of You.", ur: "اے میرے رب! اگر میں دوزخ کے ڈر سے تیری عبادت کروں تو مجھے اسی میں جلا۔ اگر جنت کی لالچ میں کروں تو مجھے اس سے محروم رکھ۔ اور اگر صرف تیرے لیے کروں تو مجھے اپنے دیدار سے محروم نہ رکھ۔", hi: "ऐ मेरे रब! अगर मैं दोज़ख़ के डर से तेरी इबादत करूँ तो मुझे उसी में जला। अगर जन्नत के लालच में करूँ तो मुझे उससे महरूम रख। और अगर सिर्फ़ तेरे लिए करूँ तो मुझे अपने दीदार से महरूम न रख।" }
+      - { id: he-was-looking, by: bayazid, en: "For thirty years I looked for Allah. Then I saw that He had been looking for me.", ur: "تیس برس میں اللہ کو ڈھونڈتا رہا۔ پھر غور سے دیکھا تو وہ مجھے ڈھونڈ رہا تھا۔", hi: "तीस बरस मैं अल्लाह को ढूँढता रहा। फिर ग़ौर से देखा तो वह मुझे ढूँढ रहा था।" }
+      - { id: motive, by: junayd, en: "Love that has a motive ends when the motive ends.", ur: "جو محبت کسی غرض سے ہو، وہ غرض کے ساتھ ختم ہو جاتی ہے۔", hi: "जो मोहब्बत किसी ग़रज़ से हो, वह ग़रज़ के साथ ख़त्म हो जाती है।" }
+      - { id: river-of-love, by: khusrau, en: "Khusrau, the river of love runs backwards. Whoever wades in is drowned, and whoever drowns is across.", ur: "خسرو دریا پریم کا، الٹی وا کی دھار۔ جو اترا سو ڈوب گیا، جو ڈوبا سو پار۔", hi: "ख़ुसरो दरिया प्रेम का, उल्टी वा की धार। जो उतरा सो डूब गया, जो डूबा सो पार॥" }
+      - { id: the-free, by: ali, en: "Some worship Allah to gain something, and that is how traders worship. Some worship Him from fear, and that is how slaves worship. Some worship Him from gratitude, and that is the worship of the free.", ur: "کچھ لوگ ثواب کی چاہ میں اللہ کی عبادت کرتے ہیں، یہ تاجروں کی عبادت ہے۔ کچھ ڈر سے کرتے ہیں، یہ غلاموں کی عبادت ہے۔ کچھ شکر میں کرتے ہیں، یہ آزاد لوگوں کی عبادت ہے۔", hi: "कुछ लोग सवाब की चाह में अल्लाह की इबादत करते हैं, यह ताजिरों की इबादत है। कुछ डर से करते हैं, यह ग़ुलामों की इबादत है। कुछ शुक्र में करते हैं, यह आज़ाद लोगों की इबादत है।" }
+  - id: heart
+    en: The heart
+    ur: دل
+    hi: दिल
+    s:
+      - { id: keep-watch, by: uways, en: "Keep watch over your heart.", ur: "اپنے دل کی نگہبانی کرو۔", hi: "अपने दिल की निगहबानी करो।" }
+      - { id: in-the-heart, by: granth, en: "Farid, why do you wander from forest to forest, breaking thorns under your feet? The Lord lives in the heart. Why look for Him in the forest?", ur: "فرید! جنگل جنگل کیوں پھرتے ہو، کانٹے توڑتے؟ رب تو دل میں بستا ہے، اسے جنگل میں کیوں ڈھونڈتے ہو؟", hi: "फ़रीद! जंगल-जंगल क्यों फिरते हो, काँटे तोड़ते? रब तो दिल में बसता है, उसे जंगल में क्यों ढूँढते हो?" }
+      - { id: four-less, by: qutb, en: "Eat less, sleep less, talk less, and spend less time in crowds.", ur: "کم کھاؤ، کم سوؤ، کم بولو، اور بھیڑ میں کم بیٹھو۔", hi: "कम खाओ, कम सोओ, कम बोलो, और भीड़ में कम बैठो।" }
+      - { id: struggle, by: jafar, en: "Whoever struggles with himself for the sake of Allah reaches Allah.", ur: "جو اپنے نفس سے اللہ کے لیے لڑتا ہے، وہ اللہ تک پہنچ جاتا ہے۔", hi: "जो अपने नफ़्स से अल्लाह के लिए लड़ता है, वह अल्लाह तक पहुँच जाता है।" }
+      - { id: contentment, by: ali, en: "Contentment is wealth that never runs out.", ur: "قناعت وہ دولت ہے جو کبھی ختم نہیں ہوتی۔", hi: "क़नाअत वह दौलत है जो कभी ख़त्म नहीं होती।" }
+      - { id: tired-hearts, by: ali, en: "Hearts grow tired as bodies do. Find something wise and beautiful to rest them.", ur: "دل بھی جسموں کی طرح تھک جاتے ہیں۔ انہیں حکمت کی خوبصورت باتوں سے آرام دو۔", hi: "दिल भी जिस्मों की तरह थक जाते हैं। उन्हें हिकमत की ख़ूबसूरत बातों से आराम दो।" }
+  - id: hurt
+    en: When someone hurts you
+    ur: جب کوئی دل دکھائے
+    hi: जब कोई दिल दुखाए
+    s:
+      - { id: thorns, by: niz, en: "If someone puts a thorn in your way and you put one in his, there will be thorns everywhere.", ur: "کوئی تمہاری راہ میں کانٹا رکھے اور تم بھی کانٹا رکھ دو، تو ہر طرف کانٹے ہی کانٹے ہو جائیں گے۔", hi: "कोई तुम्हारी राह में काँटा रखे और तुम भी काँटा रख दो, तो हर तरफ़ काँटे ही काँटे हो जाएँगे।" }
+      - { id: needle, by: farid, en: "Do not give me scissors. Give me a needle. I do not cut, I join.", ur: "مجھے قینچی نہ دو، سوئی دو۔ میں کاٹتا نہیں، جوڑتا ہوں۔", hi: "मुझे क़ैंची न दो, सूई दो। मैं काटता नहीं, जोड़ता हूँ।" }
+      - { id: bad-with-good, by: granth, en: "Farid, answer bad with good, and do not let anger into your heart.", ur: "فرید! برے کا بھی بھلا کرو، دل میں غصہ نہ آنے دو۔", hi: "फ़रीद! बुरे का भी भला करो, दिल में ग़ुस्सा न आने दो।" }
+      - { id: jewel, by: granth, en: "Do not say even one harsh word, for the true Lord lives in everyone. Do not break any heart, for every heart is a jewel beyond price.", ur: "ایک بھی کڑوی بات نہ کہو، سچا مالک سب میں بستا ہے۔ کسی کا دل نہ توڑو، ہر دل انمول رتن ہے۔", hi: "एक भी कड़वी बात न कहो, सच्चा मालिक सब में बसता है। किसी का दिल न तोड़ो, हर दिल अनमोल रतन है।" }
+      - { id: looking-down, by: kgn, en: "No sin will harm you as much as looking down on your brother.", ur: "کوئی گناہ تمہیں اتنا نقصان نہیں پہنچائے گا جتنا اپنے بھائی کو ذلیل سمجھنا۔", hi: "कोई गुनाह तुम्हें इतना नुक़सान नहीं पहुँचाएगा जितना अपने भाई को ज़लील समझना।" }
+      - { id: among-people, by: niz, en: "Live among people. Bear what they do to you, and answer it by giving.", ur: "لوگوں کے بیچ رہو، ان کی سختیاں سہو، اور بدلے میں انہیں دیتے رہو۔", hi: "लोगों के बीच रहो, उनकी सख़्तियाँ सहो, और बदले में उन्हें देते रहो।" }
+  - id: pain
+    en: Pain, joy and time
+    ur: دکھ، خوشی اور وقت
+    hi: दुख, ख़ुशी और वक़्त
+    s:
+      - { id: every-house, by: granth, en: "Farid, I thought that I alone was in pain. Then I climbed up high and looked, and in every house I saw the same fire.", ur: "فرید! میں سمجھا دکھ صرف مجھے ہے، دکھ تو سارے جگ کو ہے۔ اونچے چڑھ کر دیکھا تو گھر گھر یہی آگ تھی۔", hi: "फ़रीद! मैं समझा दुख सिर्फ़ मुझे है, दुख तो सारे जग को है। ऊँचे चढ़कर देखा तो घर-घर यही आग थी।" }
+      - { id: content, by: rabia, en: "You are content with Allah when a trouble from Him makes you as glad as a gift from Him.", ur: "بندہ اللہ سے راضی تب ہے جب اس کی بھیجی ہوئی مصیبت پر بھی اتنا ہی خوش ہو جتنا اس کی نعمت پر۔", hi: "बंदा अल्लाह से राज़ी तब है जब उसकी भेजी हुई मुसीबत पर भी उतना ही ख़ुश हो जितना उसकी नेमत पर।" }
+      - { id: days, by: hasan, en: "Child of Adam, you are only a few days. Each day that goes takes a part of you with it.", ur: "اے آدم کی اولاد! تم بس چند دن ہو۔ ایک دن گیا تو تمہارا ایک حصہ گیا۔", hi: "ऐ आदम की औलाद! तुम बस चंद दिन हो। एक दिन गया तो तुम्हारा एक हिस्सा गया।" }
+      - { id: if-kings-knew, by: adham, en: "If kings knew the happiness we have, they would come with swords to take it.", ur: "ہمارے پاس جو خوشی ہے، بادشاہوں کو اس کی خبر ہو جائے تو تلواریں لے کر چھیننے آ جائیں۔", hi: "हमारे पास जो ख़ुशी है, बादशाहों को उसकी ख़बर हो जाए तो तलवारें लेकर छीनने आ जाएँ।" }
+  - id: path
+    en: Walking the path
+    ur: راہ پر چلنا
+    hi: राह पर चलना
+    s:
+      - { id: company, by: kgn, en: "The company of good people is better than doing good. The company of bad people is worse than doing bad.", ur: "نیکوں کی صحبت نیکی کرنے سے بہتر ہے، اور بروں کی صحبت برائی کرنے سے بدتر۔", hi: "नेकों की सोहबत नेकी करने से बेहतर है, और बुरों की सोहबत बुराई करने से बदतर।" }
+      - { id: like-the-earth, by: junayd, en: "A Sufi is like the earth. Everything bad is thrown on it, and only good things grow from it.", ur: "صوفی زمین کی طرح ہے۔ ہر بری چیز اس پر پھینکی جاتی ہے، اور اس سے اچھی چیز ہی اگتی ہے۔", hi: "सूफ़ी ज़मीन की तरह है। हर बुरी चीज़ उस पर फेंकी जाती है, और उससे अच्छी चीज़ ही उगती है।" }
+      - { id: in-the-market, by: abusaid, en: "The true friend of Allah lives among people. He eats and sleeps, buys and sells in the market, marries, and does not forget Allah for one moment.", ur: "اللہ کا سچا دوست لوگوں کے بیچ رہتا ہے۔ کھاتا سوتا ہے، بازار میں لین دین کرتا ہے، گھر بساتا ہے، اور ایک پل بھی اللہ کو نہیں بھولتا۔", hi: "अल्लाह का सच्चा दोस्त लोगों के बीच रहता है। खाता-सोता है, बाज़ार में लेन-देन करता है, घर बसाता है, और एक पल भी अल्लाह को नहीं भूलता।" }
+      - { id: put-down, by: abusaid, en: "Put down what you have in your head. Give away what you have in your hand. Do not run from what comes to you.", ur: "جو سر میں ہے اسے رکھ دو، جو ہاتھ میں ہے اسے دے دو، اور جو تم پر آئے اس سے بھاگو نہیں۔", hi: "जो सर में है उसे रख दो, जो हाथ में है उसे दे दो, और जो तुम पर आए उससे भागो नहीं।" }
+      - { id: no-self, by: ghaus, en: "Be with Allah as if there were no people. Be with people as if you had no self.", ur: "اللہ کے ساتھ یوں رہو جیسے مخلوق ہے ہی نہیں، اور مخلوق کے ساتھ یوں رہو جیسے تمہارا نفس ہے ہی نہیں۔", hi: "अल्लाह के साथ यूँ रहो जैसे मख़लूक़ है ही नहीं, और मख़लूक़ के साथ यूँ रहो जैसे तुम्हारा नफ़्स है ही नहीं।" }
+      - { id: manners, by: hafs, en: "Tasawwuf is good manners from beginning to end.", ur: "تصوف شروع سے آخر تک ادب ہے۔", hi: "तसव्वुफ़ शुरू से आख़िर तक अदब है।" }
+      - { id: name-and-truth, by: bushanji, en: "Tasawwuf was once a truth without a name. Now it is a name without a truth.", ur: "تصوف کبھی حقیقت تھا، نام نہ تھا۔ آج نام ہے، حقیقت نہیں۔", hi: "तसव्वुफ़ कभी हक़ीक़त था, नाम न था। आज नाम है, हक़ीक़त नहीं।" }

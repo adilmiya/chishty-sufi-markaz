@@ -1,0 +1,283 @@
+{
+ "trunk": [
+  {
+   "en": "Hazrat Muhammad Mustafa ﷺ",
+   "ur": "حضرت محمد مصطفیٰ ﷺ",
+   "hi": "हज़रत मुहम्मद मुस्तफ़ा ﷺ",
+   "n_en": "The Messenger of Allah",
+   "n_ur": "رسول اللہ",
+   "n_hi": "अल्लाह के रसूल"
+  },
+  {
+   "en": "Bibi Syeda Fatima al-Zahra (S.A.)",
+   "ur": "بی بی سیدہ فاطمۃ الزہرا سلام اللہ علیہا",
+   "hi": "बीबी सैयदा फ़ातिमा ज़हरा (स.अ.)",
+   "n_en": "Daughter of the Prophet ﷺ, with her husband Hazrat Ali (K.W.K.)",
+   "n_ur": "زوجۂ سیدنا علی کرم اللہ وجہہ",
+   "n_hi": "ज़ौजा सैयदना अली (क.व.)"
+  },
+  {
+   "en": "Syedna Imam Hussain (A.S.)",
+   "ur": "سیدنا امام حسینؑ",
+   "hi": "सैयदना इमाम हुसैन (अ.स.)",
+   "n_en": "Grandson of the Prophet ﷺ",
+   "n_ur": "نواسۂ رسول ﷺ",
+   "n_hi": "नवासा-ए-रसूल ﷺ"
+  },
+  {
+   "en": "Syedna Imam Zainul Abedin (A.S.)",
+   "ur": "سیدنا امام زین العابدینؑ",
+   "hi": "सैयदना इमाम ज़ैनुल आबिदीन (अ.स.)"
+  },
+  {
+   "en": "Syedna Imam Muhammad Baqir (A.S.)",
+   "ur": "سیدنا امام محمد باقرؑ",
+   "hi": "सैयदना इमाम मुहम्मद बाक़िर (अ.स.)"
+  },
+  {
+   "en": "Syedna Imam Jafar Sadiq (A.S.)",
+   "ur": "سیدنا امام جعفر صادقؑ",
+   "hi": "सैयदना इमाम जाफ़र सादिक़ (अ.स.)"
+  },
+  {
+   "en": "Syedna Imam Musa Kazim (A.S.)",
+   "ur": "سیدنا امام موسیٰ کاظمؑ",
+   "hi": "सैयदना इमाम मूसा काज़िम (अ.स.)",
+   "n_en": "Our Shijra names three of his sons: Imam Ali Raza (A.S.), Khwaja Syed Ibrahim (R.A.) and Syed Hussain (A.S.). Here the line divides.",
+   "n_ur": "ہمارے شجرے میں آپ کے تین صاحبزادوں کے نام ہیں: امام علی رضاؑ، خواجہ سید ابراہیمؒ اور سید حسینؑ۔ یہاں سے شجرہ دو شاخوں میں بٹتا ہے۔",
+   "n_hi": "हमारे शजरे में आपके तीन साहबज़ादों के नाम हैं: इमाम अली रज़ा (अ.स.), ख़्वाजा सैयद इब्राहीम (र.अ.) और सैयद हुसैन (अ.स.)। यहाँ से शजरा दो शाख़ों में बँटता है।"
+  }
+ ],
+ "khwaja": [
+  {
+   "en": "Khwaja Syed Ibrahim (R.A.)",
+   "ur": "خواجہ سید ابراہیمؒ",
+   "hi": "ख़्वाजा सैयद इब्राहीम (र.अ.)"
+  },
+  {
+   "en": "Hazrat Syed Idris (R.A.)",
+   "ur": "حضرت سید ادریسؒ",
+   "hi": "हज़रत सैयद इदरीस (र.अ.)"
+  },
+  {
+   "en": "Khwaja Syed Mohammed Aziz (R.A.)",
+   "ur": "خواجہ سید محمد عزیزؒ",
+   "hi": "ख़्वाजा सैयद मुहम्मद अज़ीज़ (र.अ.)"
+  },
+  {
+   "en": "Khwaja Syed Tahir (R.A.)",
+   "ur": "خواجہ سید طاہرؒ",
+   "hi": "ख़्वाजा सैयद ताहिर (र.अ.)"
+  },
+  {
+   "en": "Khwaja Syed Ahmed Hussain (R.A.)",
+   "ur": "خواجہ سید احمد حسینؒ",
+   "hi": "ख़्वाजा सैयद अहमद हुसैन (र.अ.)"
+  },
+  {
+   "en": "Khwaja Syed Kamaluddin (R.A.)",
+   "ur": "خواجہ سید کمال الدینؒ",
+   "hi": "ख़्वाजा सैयद कमालुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Khwaja Syed Gayasuddin (R.A.)",
+   "ur": "خواجہ سید غیاث الدینؒ",
+   "hi": "ख़्वाजा सैयद ग़ियासुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Hazrat Khwaja Moinuddin Hasan Chishti",
+   "ur": "حضرت خواجہ معین الدین حسن چشتی",
+   "hi": "हज़रत ख़्वाजा मोइनुद्दीन हसन चिश्ती",
+   "n_en": "Khwaja Gharib Nawaz",
+   "n_ur": "خواجہ غریب نواز",
+   "n_hi": "ख़्वाजा ग़रीब नवाज़",
+   "url": "/khwaja-gharib-nawaz/"
+  }
+ ],
+ "gurdezi": [
+  {
+   "en": "Syed Hussain (A.S.)",
+   "ur": "سید حسینؑ",
+   "hi": "सैयद हुसैन (अ.स.)"
+  },
+  {
+   "en": "Syed Jamaluddin (R.A.)",
+   "ur": "سید جمال الدینؒ",
+   "hi": "सैयद जमालुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Abul Qasim (R.A.)",
+   "ur": "سید ابوالقاسمؒ",
+   "hi": "सैयद अबुल क़ासिम (र.अ.)"
+  },
+  {
+   "en": "Syed Abdul Fattah (R.A.)",
+   "ur": "سید عبدالفتاحؒ",
+   "hi": "सैयद अब्दुल फ़त्ताह (र.अ.)"
+  },
+  {
+   "en": "Syed Shah Nizamuddin (R.A.)",
+   "ur": "سید شاہ نظام الدینؒ",
+   "hi": "सैयद शाह निज़ामुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Sadruddin (R.A.)",
+   "ur": "سید صدر الدینؒ",
+   "hi": "सैयद सदरुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Ahmed (R.A.)",
+   "ur": "سید احمدؒ",
+   "hi": "सैयद अहमद (र.अ.)"
+  },
+  {
+   "en": "Hazrat Khwaja Syed Fakhruddin Gurdezi (R.A.)",
+   "ur": "حضرت خواجہ سید فخرالدین گردیزیؒ",
+   "hi": "हज़रत ख़्वाजा सैयद फ़ख़रुद्दीन गर्देज़ी (र.अ.)",
+   "n_en": "Cousin and khadim-e-khas of Khwaja Gharib Nawaz",
+   "n_ur": "خواجہ غریب نواز کے رشتے کے بھائی اور خادمِ خاص",
+   "n_hi": "ख़्वाजा ग़रीब नवाज़ के रिश्ते के भाई और ख़ादिम-ए-ख़ास",
+   "url": "/shijra-e-nasab/khwaja-fakhruddin-gurdezi/"
+  }
+ ],
+ "family": [
+  {
+   "en": "Syed Raziuddin Masood (R.A.)",
+   "ur": "سید رضی الدین مسعودؒ",
+   "hi": "सैयद रज़ीउद्दीन मसऊद (र.अ.)",
+   "n_en": "Eldest son of Hazrat Fakhruddin Gurdezi (R.A.). His brothers were Syed Mehboob Ahmed Behlol and Syed Ibrahim.",
+   "n_ur": "حضرت فخرالدین گردیزیؒ کے سب سے بڑے صاحبزادے؛ ان کے بھائی سید محبوب احمد بہلول اور سید ابراہیم",
+   "n_hi": "हज़रत फ़ख़रुद्दीन गर्देज़ी (र.अ.) के सबसे बड़े साहबज़ादे; इनके भाई सैयद महबूब अहमद बहलोल और सैयद इब्राहीम"
+  },
+  {
+   "en": "Syed Wahiduddin (R.A.)",
+   "ur": "سید وحید الدینؒ",
+   "hi": "सैयद वहीदुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Wajihuddin Mehmood (R.A.)",
+   "ur": "سید وجیہ الدین محمودؒ",
+   "hi": "सैयद वजीहुद्दीन महमूद (र.अ.)"
+  },
+  {
+   "en": "Syed Nasiruddin (R.A.)",
+   "ur": "سید نصیر الدینؒ",
+   "hi": "सैयद नसीरुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Sadruddin (R.A.)",
+   "ur": "سید صدر الدینؒ",
+   "hi": "सैयद सदरुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Najmuddin (R.A.)",
+   "ur": "سید نجم الدینؒ",
+   "hi": "सैयद नजमुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Qayamuddin Farrukh (R.A.)",
+   "ur": "سید قیام الدین فرخؒ",
+   "hi": "सैयद क़यामुद्दीन फ़र्रुख़ (र.अ.)"
+  },
+  {
+   "en": "Syed Abdul Rahman (R.A.)",
+   "ur": "سید عبدالرحمٰنؒ",
+   "hi": "सैयद अब्दुल रहमान (र.अ.)"
+  },
+  {
+   "en": "Syed Abdullah (R.A.)",
+   "ur": "سید عبداللہؒ",
+   "hi": "सैयद अब्दुल्लाह (र.अ.)"
+  },
+  {
+   "en": "Syed Al Nasiruddin (R.A.)",
+   "ur": "سید ال نصیر الدینؒ",
+   "hi": "सैयद अल नसीरुद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Dariya (R.A.)",
+   "ur": "سید دریاؒ",
+   "hi": "सैयद दरिया (र.अ.)"
+  },
+  {
+   "en": "Syed Mansur (R.A.)",
+   "ur": "سید منصورؒ",
+   "hi": "सैयद मंसूर (र.अ.)"
+  },
+  {
+   "en": "Syed Jamal (R.A.)",
+   "ur": "سید جمالؒ",
+   "hi": "सैयद जमाल (र.अ.)"
+  },
+  {
+   "en": "Syed Inayat (R.A.)",
+   "ur": "سید عنایتؒ",
+   "hi": "सैयद इनायत (र.अ.)"
+  },
+  {
+   "en": "Syed Hayatullah (R.A.)",
+   "ur": "سید حیات اللہؒ",
+   "hi": "सैयद हयातुल्लाह (र.अ.)"
+  },
+  {
+   "en": "Syed Ghulam Mohiuddin (R.A.)",
+   "ur": "سید غلام محی الدینؒ",
+   "hi": "सैयद ग़ुलाम मोहिउद्दीन (र.अ.)"
+  },
+  {
+   "en": "Syed Wasil (R.A.)",
+   "ur": "سید واصلؒ",
+   "hi": "सैयद वासिल (र.अ.)"
+  },
+  {
+   "en": "Syed Ramzan Ali (R.A.)",
+   "ur": "سید رمضان علیؒ",
+   "hi": "सैयद रमज़ान अली (र.अ.)"
+  },
+  {
+   "en": "Hazrat Pir Khwaja Syed Rahmat Ali Moini (R.A.)",
+   "ur": "حضرت پیر خواجہ سید رحمت علی معینیؒ",
+   "hi": "हज़रत पीर ख़्वाजा सैयद रहमत अली मुईनी (र.अ.)"
+  },
+  {
+   "en": "Syed Wajid Ali (R.A.)",
+   "ur": "سید واجد علیؒ",
+   "hi": "सैयद वाजिद अली (र.अ.)"
+  },
+  {
+   "en": "Syed Sarwat Ali (R.A.)",
+   "ur": "سید ثروت علیؒ",
+   "hi": "सैयद सरवत अली (र.अ.)",
+   "n_en": "Father of Syed Asghar Ali (R.A.), Syed Ahmed Hussain Chishti (R.A.) and Syed Shaukat Ali (R.A.)",
+   "n_ur": "سید اصغر علیؒ، سید احمد حسین چشتیؒ اور سید شوکت علیؒ کے والد",
+   "n_hi": "सैयद असग़र अली (र.अ.), सैयद अहमद हुसैन चिश्ती (र.अ.) और सैयद शौकत अली (र.अ.) के वालिद"
+  },
+  {
+   "en": "Sahib-e-Faqr Pir Syed Shaukat Ali Chishti (R.A.)",
+   "ur": "صاحبِ فقر پیر سید شوکت علی چشتیؒ",
+   "hi": "साहिब-ए-फ़क़्र पीर सैयद शौकत अली चिश्ती (र.अ.)",
+   "n_en": "Father of Pir Faqir Syed Iqbal Ali Chishti",
+   "n_ur": "پیر فقیر سید اقبال علی چشتی کے والد",
+   "n_hi": "पीर फ़क़ीर सैयद इक़बाल अली चिश्ती के वालिद",
+   "url": "/shijra-e-nasab/syed-shaukat-ali-chishty/"
+  },
+  {
+   "en": "Pir Faqir Syed Iqbal Ali Chishti",
+   "ur": "پیر فقیر سید اقبال علی چشتی",
+   "hi": "पीर फ़क़ीर सैयद इक़बाल अली चिश्ती",
+   "n_en": "Father of Syed Adil Ali Chishti",
+   "n_ur": "سید عادل علی چشتی کے والد",
+   "n_hi": "सैयद आदिल अली चिश्ती के वालिद",
+   "url": "/shijra-e-nasab/haji-syed-iqbal-ali-chishty/"
+  },
+  {
+   "en": "Pir Faqir Syed Adil Ali Chishti",
+   "ur": "پیر فقیر سید عادل علی چشتی",
+   "hi": "पीर फ़क़ीर सैयद आदिल अली चिश्ती",
+   "n_en": "Hereditary Khadim, Gaddi Nashin and key holder, and founder of this Markaz",
+   "n_ur": "موروثی خادم، گدی نشین اور کلید بردار",
+   "n_hi": "ख़ानदानी ख़ादिम, गद्दी नशीन और कलीद बरदार",
+   "url": "/syed-adil-ali-chishti/"
+  }
+ ]
+}

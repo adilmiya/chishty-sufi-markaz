@@ -1,0 +1,2 @@
+{%- assign v = site.data.quran[include.ref] -%}
+<blockquote class="vl"><p lang="ar" dir="rtl" class="qar">{{ v.ar }}</p><p class="vl-t">{{ v[page.lang] }}</p><footer>{% case page.lang %}{% when 'ur' %}القرآن{% when 'hi' %}क़ुरआन{% else %}Qur’an, {{ v.surah }}{% endcase %} {{ include.ref }}</footer></blockquote>

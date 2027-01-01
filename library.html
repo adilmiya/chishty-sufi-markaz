@@ -1,0 +1,30 @@
+---
+title: The Sufi Library
+permalink: /library/
+seo_title: "Sufi Library: articles, biographies and sources on the Chishti tradition"
+lead: Articles, teachings and the lives of the masters.
+description: "Search and filter the Chishti Sufi library: teachings, articles, biographies of the masters and an annotated bibliography."
+term_ar: کتب خانہ
+term_lang: ur
+section: library
+crumbs: [{ t: Library, u: /library/ }]
+layout: default
+---
+{% include pagehead.html %}
+<div class="wrap lib">
+<form class="filters" data-lib role="search" hidden>
+<p><label for="lq">Search the library</label><input id="lq" type="search" autocomplete="off" placeholder="For example: sama, Baba Farid, tawakkul"></p>
+<p><label for="lk">Type</label><select id="lk" data-f="kind"><option value="">All types</option></select></p>
+<p><label for="ls">Subject</label><select id="ls" data-f="subject"><option value="">All subjects</option></select></p>
+<p><label for="lp">Period</label><select id="lp" data-f="period"><option value="">All periods</option></select></p>
+<p><label for="lm">Master</label><select id="lm" data-f="person"><option value="">All masters</option></select></p>
+</form>
+<p class="count" data-count aria-live="polite"></p>
+<ul class="items" data-items>
+{% for a in site.library %}<li data-kind="{{ a.kind }}" data-subject="{{ a.subject }}" data-period="{{ a.period }}" data-person="{{ a.person }}"><a href="{{ a.url | relative_url }}"><small>{{ a.kind }}</small><b>{{ a.title }}</b><span>{{ a.lead }}</span></a></li>
+{% endfor %}{% assign kk = site.knowledge | sort: 'order' %}{% for k in kk %}<li data-kind="Teaching" data-subject="{{ k.title }}" data-period="All periods" data-person=""><a href="{{ k.url | relative_url }}"><small>Teaching</small><b>{{ k.title }}</b><span>{{ k.lead }}</span></a></li>
+{% endfor %}{% assign mm = site.masters | sort: 'order' %}{% for m in mm %}{% if m.order > 3 %}{% if m.line == 'other' %}{% assign p = '13th–15th century' %}{% elsif m.order > 30 %}{% assign p = '18th–20th century' %}{% elsif m.order > 25 %}{% assign p = '16th–17th century' %}{% elsif m.order > 17 %}{% assign p = '13th–15th century' %}{% elsif m.order > 15 %}{% assign p = '12th–13th century' %}{% else %}{% assign p = '8th–12th century' %}{% endif %}<li data-kind="Biography" data-subject="Biography" data-period="{{ p }}" data-person="{{ m.title }}"><a href="{{ m.url | relative_url }}"><small>Biography</small><b>{{ m.title }}</b><span>{{ m.summary }}</span></a></li>
+{% endif %}{% endfor %}<li data-kind="Bibliography" data-subject="Literature" data-period="All periods" data-person=""><a href="{{ '/library/bibliography/' | relative_url }}"><small>Bibliography</small><b>Annotated bibliography</b><span>The books behind this website, for readers who wish to go further.</span></a></li>
+</ul>
+<p class="none" data-none hidden>Nothing matches these choices. Try fewer filters or another word.</p>
+</div>

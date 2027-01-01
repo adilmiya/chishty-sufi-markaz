@@ -1,0 +1,50 @@
+# Questions in Roman Hindi, the way people type them. u = page that says more, tr = the page also exists in Hindi (/hi/...).
+- h: Khwaja Gharib Nawaz
+  id: khwaja
+  items:
+    - { q: "Khwaja Gharib Nawaz kaun the?", a: "Khwaja Gharib Nawaz Hazrat Khwaja Moinuddin Hasan Chishti ka laqab hai. Aap Sistan mein paida hue, Khwaja Usman Harooni ke mureed the, aur Ajmer ko apna ghar banaya. Hindustan mein Chishti silsila aap hi ne qaayam kiya. 6 Rajab 633 Hijri (March 1236) ko aap ka visaal hua.", u: /khwaja-gharib-nawaz/, tr: true }
+    - { q: "Gharib Nawaz ka matlab kya hai?", a: "Gharibon par meherbaan. Yeh naam aap ko un logon ne diya jinhein aap khilate the.", u: /khwaja-gharib-nawaz/, tr: true }
+    - { q: "Khwaja sahab ko Sultan-ul-Hind aur Ata-e-Rasool kyon kehte hain?", a: "Sultan-ul-Hind yaani Hind ke Sultan. Yeh saltanat zameen ki nahin, dilon ki hai. Ata-e-Rasool is liye ke Chishti buzurg sunate hain ke Hindustan jaane ka hukm aap ko Madina Sharif mein Huzoor ﷺ ki taraf se mila.", u: /khwaja-gharib-nawaz/sultan-ul-hind/ }
+    - { q: "Khwaja Gharib Nawaz ke peer kaun the?", a: "Hazrat Khwaja Usman Harooni. Aap ne bees saal un ki khidmat ki. Safar mein un ka bistar khud uthate the. Khilafat is ke baad mili.", u: /khwaja-gharib-nawaz/his-murshid/ }
+    - { q: "Khwaja Gharib Nawaz ka Urs kab hai?", a: "Har saal Rajab ki pehli se chhati tareekh tak. Agla Urs 816va hoga. Andaza hai ke 30 November 2027 se shuru hoga aur Chhati Sharif 5 December 2027 ko hogi. Aakhri faisla chaand ka hai.", u: /khwaja-gharib-nawaz/dargah-and-urs/ }
+    - { q: "Chhati Sharif kya hai?", a: "Khwaja sahab ka visaal 6 Rajab ko hua tha. Is liye chahne wale har Islami mahine ki chhati tareekh ko aap ko yaad karte hain, Fatiha padhte hain aur kisi ko khana khilate hain.", u: /calendar/ }
+- h: Ajmer Sharif
+  id: ajmer
+  items:
+    - { q: "Ajmer Sharif kaun ja sakta hai? Kya Hindu ja sakte hain?", a: "Ji haan, har koi. Hindu, Sikh, Isaai, Musalman, sab roz aate hain, aur aath sau saal se aate rahe hain. Darwaze par koi aap ka mazhab nahin poochhta, aur andar jaane ke liye kuch dena nahin padta.", u: /khwaja-gharib-nawaz/ajmer-sharif/, tr: true }
+    - { q: "Kya auratein dargah mein ja sakti hain?", a: "Ji haan. Ajmer mein mard aur auratein dono Mazar Sharif ke andar jaate hain. Sar dhak lijiye aur saade, dheele kapde pehniye.", u: /khwaja-gharib-nawaz/ajmer-sharif/, tr: true }
+    - { q: "Dargah mein jaane ke aadaab kya hain?", a: "Sar dhaka ho, joote bahar hon, awaaz dheemi ho. Salaam keh kar andar jaaiye. Boodhon, beemaron aur bachchon walon ko pehle jaane dijiye. Mazar ki tasveer mat lijiye. Dua sirf Allah se maangiye.", u: /khwaja-gharib-nawaz/ajmer-sharif/, tr: true }
+    - { q: "Kya chadar aur phool chadhana zaroori hai?", a: "Nahin. Phool aur chadar mohabbat ka dastoor hain, shart nahin. Ek dua kaafi hai, aur khamoshi bhi kaafi hai.", u: /khwaja-gharib-nawaz/ajmer-sharif/, tr: true }
+    - { q: "Ajmer Sharif jaane ka sabse achcha waqt kaun sa hai?", a: "Sooraj doobne se kuch pehle, jab chiragh roshan hote hain, ya Fajr se pehle, jab khamoshi hoti hai. Sabse zyada bheed Jumerat ki shaam, Jume ko aur Urs ke dinon mein hoti hai.", u: /khwaja-gharib-nawaz/ajmer-sharif/, tr: true }
+    - { q: "Ghar baithe Khwaja sahab ko Fatiha kaise pahunchayein?", a: "Surah Fatiha padhiye aur Allah se arz kijiye ke is ka sawaab Khwaja sahab ko pahunche. Phir un ke naam se kisi ko khana khila dijiye. Is ke liye kisi ko paise bhejne ki zaroorat nahin.", u: /khwaja-gharib-nawaz/, tr: true }
+    - { q: "Ajmer Sharif ke Khadim kaun hote hain?", a: "Dargah ke khaandani khidmatguzaar. Syedzadgan Hazrat Khwaja Syed Fakhruddin Gurdezi ki aulaad hain, jo Khwaja sahab ke rishte ke bhai, peer-bhai aur Khadim-e-Khas the. Hamara khaandan unhin mein se hai.", u: /khadims-of-ajmer/, tr: true }
+- h: Zikr aur ibadat
+  id: zikr
+  items:
+    - { q: "Zikr kya hota hai?", a: "Zikr ka matlab hai yaad. Allah ka naam aur us ke kalimaat dohra kar use yaad karna, pehle zubaan se aur phir dil se.", u: /zikr/, tr: true }
+    - { q: "Zikr kaise karein?", a: "Wuzu kar lijiye, khamoshi se baithiye aur teen gehri saansein lijiye. Phir dheere dheere padhiye: La ilaha illallah. Jo zubaan keh rahi hai, use dil se suniye. Roz das minute, ek hi waqt par. Thoda jo roz ho, us zyada se behtar hai jo kabhi kabhi ho.", u: /zikr/, tr: true }
+    - { q: "Kya peer ke bina zikr kar sakte hain?", a: "Ji haan. Kalima, Istighfar, Durood aur Subhanallah sab ke liye hain. Silsile ke khaas wazife, saans ka zikr aur chilla murshid khud saamne bitha kar sikhata hai.", u: /zikr/, tr: true }
+    - { q: "Khatm-e-Khwajgan kya hai aur kaise padhein?", a: "Yeh Chishti buzurgon ka mil kar padha jaane wala zikr hai. Ghar mein do log bhi padh sakte hain. Poori tarteeb, Arabi alfaaz aur ginti ke saath, hamare page par hai. Ek ek kar ke padhte jaaiye, ginti page khud karega.", u: /khatm-e-khwajgan/, tr: true }
+    - { q: "Muraqaba kaise karein?", a: "Sar zara jhuka kar khamosh baithiye. Tawajjoh dil par rakhiye aur yaqeen rakhiye ke Allah dekh raha hai. Khayaal bhatke to narmi se laut aaiye. Paanch minute se shuru kijiye.", u: /lamp/, tr: true }
+    - { q: "Main Musalman nahin hoon. Mere liye kya hai?", a: "Chiragh ke paas chand minute khamosh baithiye. Buzurgon ki baatein padhiye. Dargah aaiye. Koi aap se mazhab badalne ko nahin kahega.", u: /welcome/, tr: true }
+- h: Silsila, peer aur murshid
+  id: silsila
+  items:
+    - { q: "Silsila kya hota hai?", a: "Silsila yaani zanjeer. Har murshid ne apne murshid se seekha, aur haath dar haath yeh zanjeer Huzoor ﷺ tak pahunchti hai. Hindustan ke bade silsile Chishti, Qadiri, Suhrawardi aur Naqshbandi hain.", u: /silsila/, tr: true }
+    - { q: "Chishti silsila kya hai?", a: "Yeh silsila Chisht naam ke qasbe se chala, jo aaj Afghanistan mein Herat ke paas hai. Hindustan mein ise Khwaja Gharib Nawaz laaye. Is ki pehchaan hai Allah ki mohabbat, logon ki khidmat, saadgi, zikr aur sama.", u: /silsila/, tr: true }
+    - { q: "Shijra (shajra) kise kehte hain?", a: "Shajra yaani darakht. Shijra-e-Tariqat mein murshidon ke naam hote hain, aur Shijra-e-Nasab mein baap dada ke. Hamare yahan dono likhe hue hain.", u: /shijra-e-tariqat/, tr: true }
+    - { q: "Sachche peer ki pehchaan kya hai?", a: "Shariat par chalta ho. Apna silsila naam le kar bata sake. Use apne murshid se ijazat mili ho. Us ki nazar aap ki jeb par na ho. Aur us ke paas baith kar Allah yaad aaye. Jo ilaaj, muraad ya jaadu utaarne ke paise maange, us ke paas se uth aaiye.", u: /murshid/, tr: true }
+    - { q: "Bay‘at kya hai? Mureed kaise bante hain?", a: "Bay‘at ek waada hai. Aap murshid ke haath mein haath de kar Allah se waada karte hain ke Quran aur Huzoor ﷺ ke raaste par chalenge. Pehle murshid ko achchi tarah jaan lijiye. Is mein kuch kharch nahin hota.", u: /murshid/, tr: true }
+    - { q: "Kya peer ka hona zaroori hai?", a: "Nahin. Namaz, roza, zikr aur Allah ki mohabbat sab ke liye khule hain. Murshid andar ke safar mein madadgaar hai, jaise har mushkil kaam mein ustaad hota hai.", u: /murshid/, tr: true }
+- h: Dil aur nafs
+  id: dil
+  items:
+    - { q: "Tasawwuf (Sufism) kya hai?", a: "Islam ke andar dil ki raah. Is ka kaam hai dil ko saaf karna, Allah ko yaad rakhna aur logon se bhalai karna.", u: /knowledge/tasawwuf/ }
+    - { q: "Nafs kise kehte hain?", a: "Insaan ke andar ki woh awaaz jo kehti rehti hai: mujhe chahiye. Shuru mein woh hukm chalata hai, tarbiyat se thehar jata hai. Sufi use maarte nahin, adab sikhate hain.", u: /words/#w-nafs, tr: true }
+    - { q: "Dil pareshan ho to kya karein?", a: "Do rak‘at namaz padhiye, ya bas khamoshi se baithiye. Phir apna haal chuniye: dar, gham, gussa, tanhai. Har haal ke liye ek aayat aur ek chhota sa kaam likha hai. Udaasi peechha na chhode to doctor se bhi miliye.", u: /heart/, tr: true }
+    - { q: "Sama aur qawwali kya hai?", a: "Sama ka matlab hai sunna: Allah ki yaad mein kalaam sunna. Qawwali woh kalaam hai jo gaaya jata hai. Chishti buzurgon ke yahan yeh dil behlaane ke liye nahin, dil jagaane ke liye hai.", u: /library/sama-in-the-chishti-tradition/ }
+- h: Syed Adil Ali Chishti
+  id: syed-adil
+  items:
+    - { q: "Syed Adil Ali Chishti kaun hain?", a: "Dargah Ajmer Sharif ke khaandani Khadim aur Gaddi Nashin. Hazrat Khwaja Syed Fakhruddin Gurdezi ki chaubeesvi peedhi se hain, aur Shah Zarif Ahmad Quddusi (R.A.) ke mureed. Chishty Sufi Markaz aap hi ne qaayam kiya.", u: /our-nisbat/ }
+    - { q: "Un se baat kaise karein?", a: "WhatsApp par likhiye, Hindi, Urdu ya English mein. Sawaal chhota ho ya bada, sharmaiye nahin.", u: /contact/ }

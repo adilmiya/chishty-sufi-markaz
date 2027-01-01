@@ -1,0 +1,27 @@
+title: Chishty Sufi Markaz
+tagline: The Spiritual Heritage of the Chishti Silsila
+description: The Markaz of Syed Adil Ali Chishti, Gaddi Nashin of Dargah Ajmer Sharif, devoted to Khwaja Gharib Nawaz, the Chishti Tariqat and Tasawwuf.
+url: https://chishtysufimarkaz.com
+baseurl: ""
+timezone: Asia/Kolkata
+permalink: pretty
+markdown: kramdown
+kramdown: { smart_quotes: "lsquo,rsquo,ldquo,rdquo", auto_ids: true }
+plugins: [jekyll-sitemap, jekyll-redirect-from]
+
+collections:
+  masters:   { output: true, permalink: "/masters/:name/" }
+  ancestors: { output: true, permalink: "/shijra-e-nasab/:name/" }
+  knowledge: { output: true, permalink: "/knowledge/:name/" }
+  library:   { output: true, permalink: "/library/:name/" }
+
+defaults:
+  - { scope: { path: "" },                          values: { lang: en, layout: page, image: /assets/img/dargah-1600.webp } }
+  - { scope: { path: "", type: masters },           values: { layout: master, section: tariqat } }
+  - { scope: { path: "", type: ancestors },         values: { layout: ancestor, section: nasab } }
+  - { scope: { path: "", type: knowledge },         values: { layout: article, section: knowledge, kind: Teaching } }
+  - { scope: { path: "", type: library },           values: { layout: article, section: library, kind: Article } }
+  - { scope: { path: ur },                          values: { lang: ur } }
+  - { scope: { path: hi },                          values: { lang: hi } }
+
+exclude: [docs, tools, README.md, Gemfile, Gemfile.lock, vendor]

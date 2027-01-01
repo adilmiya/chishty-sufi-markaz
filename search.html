@@ -1,0 +1,10 @@
+---
+title: Search
+permalink: /search/
+description: Search Chishty Sufi Markaz.
+noindex: true
+sitemap: false
+---
+<form class="sform" data-search action="{{ '/search/' | relative_url }}" role="search"><label for="q">Search the whole website</label><div class="sline"><input id="q" name="q" type="search" autocomplete="off"><button class="btn" type="submit">Search</button></div></form>
+<p class="count" data-count aria-live="polite"></p><ul class="items one" data-results data-index="{{ '/search.json' | relative_url }}"></ul>
+<noscript><p>Search needs JavaScript. You can browse the <a href="{{ '/library/' | relative_url }}">Library</a> instead.</p></noscript>

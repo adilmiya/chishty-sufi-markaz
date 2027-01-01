@@ -1,0 +1,228 @@
+# Khatm-e-Khwajgan, as given at the Markaz. n: how many times. q: verses printed from _data/quran.json.
+# r: how to read it in Roman (en) and Devanagari (hi). m: meaning.
+items:
+  - n: 7
+    q: "1:1 1:2 1:3 1:4 1:5 1:6 1:7"
+    en: { t: Surah al-Fatiha, r: "Bismillahir rahmanir rahim. Al-hamdu lillahi rabbil ‘alamin. Ar-rahmanir rahim. Maliki yawmid-din. Iyyaka na‘budu wa iyyaka nasta‘in. Ihdinas-siratal mustaqim. Siratal-lazina an‘amta ‘alayhim, ghayril maghdubi ‘alayhim wa lad-dallin.", m: "The opening of the Qur’an. All praise is for Allah, and from Him alone we ask help and the straight path." }
+    ur: { t: سورۂ فاتحہ, m: "قرآن کا آغاز۔ سب تعریف اللہ کی ہے۔ اسی سے مدد اور سیدھا راستہ مانگتے ہیں۔" }
+    hi: { t: सूरह फ़ातिहा, r: "बिस्मिल्लाहिर्रहमानिर्रहीम। अल्हम्दु लिल्लाहि रब्बिल आलमीन। अर्रहमानिर्रहीम। मालिकि यौमिद्दीन। इय्याक नअ्बुदु व इय्याक नस्तईन। इहदिनस्सिरातल मुस्तक़ीम। सिरातल्लज़ीन अनअम्त अलैहिम, ग़ैरिल मग़ज़ूबि अलैहिम वलज़्ज़ाल्लीन।", m: "क़ुरआन का आग़ाज़। सब तारीफ़ अल्लाह की है। उसी से मदद और सीधा रास्ता माँगते हैं।" }
+  - n: 100
+    ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اَللّٰهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
+    en: { t: Durood-e-Ibrahimi, r: "Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammad, kama sallayta ‘ala Ibrahima wa ‘ala ali Ibrahim, innaka hamidum majid. Allahumma barik ‘ala Muhammadin wa ‘ala ali Muhammad, kama barakta ‘ala Ibrahima wa ‘ala ali Ibrahim, innaka hamidum majid.", m: "O Allah, bless Muhammad and his family as You blessed Ibrahim and his family. You are the Praiseworthy, the Glorious." }
+    ur: { t: درودِ ابراہیمی, m: "اے اللہ، محمد ﷺ اور ان کی آل پر رحمت اور برکت نازل فرما، جیسے تو نے ابراہیمؑ اور ان کی آل پر نازل فرمائی۔" }
+    hi: { t: दुरूद-ए-इब्राहीमी, r: "अल्लाहुम्म सल्लि अला मुहम्मदिंव व अला आलि मुहम्मद, कमा सल्लैत अला इब्राहीम व अला आलि इब्राहीम, इन्नक हमीदुम मजीद। अल्लाहुम्म बारिक अला मुहम्मदिंव व अला आलि मुहम्मद, कमा बारक्त अला इब्राहीम व अला आलि इब्राहीम, इन्नक हमीदुम मजीद।", m: "ऐ अल्लाह, मुहम्मद ﷺ और उनकी आल पर रहमत और बरकत नाज़िल फ़रमा, जैसे तूने इब्राहीम (अ.स.) और उनकी आल पर नाज़िल फ़रमाई।" }
+  - n: 70
+    q: "94:1 94:2 94:3 94:4 94:5 94:6 94:7 94:8"
+    en: { t: Surah Alam Nashrah, r: "Alam nashrah laka sadrak. Wa wada‘na ‘anka wizrak. Allazi anqada zahrak. Wa rafa‘na laka zikrak. Fa inna ma‘al ‘usri yusra. Inna ma‘al ‘usri yusra. Fa iza faraghta fansab. Wa ila rabbika farghab.", m: "The surah of the opened heart. With hardship comes ease; with hardship comes ease." }
+    ur: { t: سورۂ الم نشرح, m: "کھلے ہوئے سینے کی سورت۔ مشکل کے ساتھ آسانی ہے، بے شک مشکل کے ساتھ آسانی ہے۔" }
+    hi: { t: सूरह अलम नशरह, r: "अलम नशरह लक सदरक। व वज़अ्ना अन्क विज़रक। अल्लज़ी अन्क़ज़ ज़हरक। व रफ़अ्ना लक ज़िक्रक। फ़इन्न मअल उस्रि युस्रा। इन्न मअल उस्रि युस्रा। फ़इज़ा फ़रग़्त फ़न्सब। व इला रब्बिक फ़रग़ब।", m: "खुले हुए सीने की सूरत। मुश्किल के साथ आसानी है, बेशक मुश्किल के साथ आसानी है।" }
+  - n: 1000
+    q: "112:1 112:2 112:3 112:4"
+    en: { t: Surah al-Ikhlas, r: "Qul huwallahu ahad. Allahus-samad. Lam yalid wa lam yulad. Wa lam yakul-lahu kufuwan ahad.", m: "Allah is One. He needs nothing, and everything needs Him. Nothing is like Him." }
+    ur: { t: سورۂ اخلاص, m: "اللہ ایک ہے۔ وہ بے نیاز ہے اور سب اس کے محتاج ہیں۔ اس جیسا کوئی نہیں۔" }
+    hi: { t: सूरह इख़्लास, r: "क़ुल हुवल्लाहु अहद। अल्लाहुस्समद। लम यलिद व लम यूलद। व लम यकुल्लहू कुफ़ुवन अहद।", m: "अल्लाह एक है। वह बेनियाज़ है और सब उसके मोहताज हैं। उस जैसा कोई नहीं।" }
+  - n: 7
+    q: "1:1 1:2 1:3 1:4 1:5 1:6 1:7"
+    rep: true
+    en: { t: "Surah al-Fatiha, again", m: "The same surah a second time. The Qur’an part of the Khatm is sealed with it." }
+    ur: { t: "سورۂ فاتحہ، دوبارہ", m: "وہی سورت دوسری بار۔ ختم کا قرآنی حصہ اسی پر مکمل ہوتا ہے۔" }
+    hi: { t: "सूरह फ़ातिहा, दोबारा", m: "वही सूरत दूसरी बार। ख़त्म का क़ुरआनी हिस्सा इसी पर मुकम्मल होता है।" }
+  - n: 100
+    en: { t: Durood of the Khatm, m: "The durood of the Khatm-e-Khwajgan, as your elders taught it to you. If nobody has taught it to you, recite any durood you know." }
+    ur: { t: درودِ ختمِ خواجگان, m: "ختمِ خواجگان کا درود، جیسے آپ کے بزرگوں نے سکھایا ہو۔ اگر نہیں سیکھا تو جو درود یاد ہو وہ پڑھیے۔" }
+    hi: { t: दुरूद-ए-ख़त्म-ए-ख़्वाजगान, m: "ख़त्म-ए-ख़्वाजगान का दुरूद, जैसे आपके बुज़ुर्गों ने सिखाया हो। अगर नहीं सीखा तो जो दुरूद याद हो वह पढ़िए।" }
+  - n: 100
+    ar: "يَا قَاضِيَ الْحَاجَاتِ"
+    en: { t: Ya Qadiyal Hajat, m: "O You who fulfil every need." }
+    ur: { t: یا قاضی الحاجات, m: "اے حاجتیں پوری کرنے والے۔" }
+    hi: { t: या क़ाज़ियल हाजात, m: "ऐ हाजतें पूरी करने वाले।" }
+  - n: 100
+    ar: "يَا رَافِعَ الدَّرَجَاتِ"
+    en: { t: Ya Rafi‘ad Darajat, m: "O You who raise people in rank." }
+    ur: { t: یا رافع الدرجات, m: "اے درجے بلند کرنے والے۔" }
+    hi: { t: या राफ़िअद दरजात, m: "ऐ दर्जे बुलंद करने वाले।" }
+  - n: 100
+    ar: "يَا دَافِعَ الْبَلِيَّاتِ"
+    en: { t: Ya Dafi‘al Baliyyat, m: "O You who turn away afflictions." }
+    ur: { t: یا دافع البلیات, m: "اے بلائیں ٹالنے والے۔" }
+    hi: { t: या दाफ़िअल बलिय्यात, m: "ऐ बलाएँ टालने वाले।" }
+  - n: 100
+    ar: "يَا كَافِيَ الْمُهِمَّاتِ"
+    en: { t: Ya Kafiyal Muhimmat, m: "O You who are enough in every heavy matter." }
+    ur: { t: یا کافی المہمات, m: "اے ہر بڑے کام میں کافی ہو جانے والے۔" }
+    hi: { t: या काफ़ियल मुहिम्मात, m: "ऐ हर बड़े काम में काफ़ी हो जाने वाले।" }
+  - n: 100
+    ar: "يَا حَلَّالَ الْمُشْكِلَاتِ"
+    en: { t: Ya Hallalal Mushkilat, m: "O You who untie every difficulty." }
+    ur: { t: یا حلّال المشکلات, m: "اے مشکلیں آسان کرنے والے۔" }
+    hi: { t: या हल्लालल मुश्किलात, m: "ऐ मुश्किलें आसान करने वाले।" }
+  - n: 100
+    ar: "يَا مُجِيبَ الدَّعَوَاتِ"
+    en: { t: Ya Mujibad Da‘wat, m: "O You who answer prayers." }
+    ur: { t: یا مجیب الدعوات, m: "اے دعائیں قبول کرنے والے۔" }
+    hi: { t: या मुजीबद दअवात, m: "ऐ दुआएँ क़ुबूल करने वाले।" }
+  - n: 100
+    ar: "يَا شَافِيَ الْأَمْرَاضِ"
+    en: { t: Ya Shafiyal Amraz, m: "O You who heal sicknesses." }
+    ur: { t: یا شافی الامراض, m: "اے بیماریوں سے شفا دینے والے۔" }
+    hi: { t: या शाफ़ियल अमराज़, m: "ऐ बीमारियों से शिफ़ा देने वाले।" }
+  - n: 100
+    ar: "يَا مُفَتِّحَ الْأَبْوَابِ"
+    en: { t: Ya Mufattihal Abwab, m: "O You who open closed doors." }
+    ur: { t: یا مفتح الابواب, m: "اے بند دروازے کھولنے والے۔" }
+    hi: { t: या मुफ़त्तिहल अबवाब, m: "ऐ बंद दरवाज़े खोलने वाले।" }
+  - n: 100
+    ar: "يَا مُسَبِّبَ الْأَسْبَابِ"
+    en: { t: Ya Musabbibal Asbab, m: "O You who make a way where there was none." }
+    ur: { t: یا مسبب الاسباب, m: "اے سبب پیدا کرنے والے۔" }
+    hi: { t: या मुसब्बिबल असबाब, m: "ऐ सबब पैदा करने वाले।" }
+  - n: 100
+    ar: "يَا خَيْرَ النَّاصِرِينَ"
+    en: { t: Ya Khayran Nasirin, m: "O best of all who help." }
+    ur: { t: یا خیر الناصرین, m: "اے سب سے بہتر مدد کرنے والے۔" }
+    hi: { t: या ख़ैरन नासिरीन, m: "ऐ सबसे बेहतर मदद करने वाले।" }
+  - n: 100
+    ar: "يَا دَلِيلَ الْمُتَحَيِّرِينَ"
+    en: { t: Ya Dalilal Mutahayyirin, m: "O guide of those who have lost their way." }
+    ur: { t: یا دلیل المتحیرین, m: "اے حیران و پریشان لوگوں کو راہ دکھانے والے۔" }
+    hi: { t: या दलीलल मुतहय्यिरीन, m: "ऐ हैरान-परेशान लोगों को राह दिखाने वाले।" }
+  - n: 100
+    ar: "يَا غِيَاثَ الْمُسْتَغِيثِينَ"
+    en: { t: Ya Ghiyasal Mustaghisin, m: "O help of all who cry for help." }
+    ur: { t: یا غیاث المستغیثین, m: "اے فریاد کرنے والوں کی فریاد سننے والے۔" }
+    hi: { t: या ग़ियासल मुस्तग़ीसीन, m: "ऐ फ़रियाद करने वालों की फ़रियाद सुनने वाले।" }
+  - n: 100
+    ar: "يَا مُقَلِّبَ الْقُلُوبِ وَالْأَبْصَارِ"
+    en: { t: Ya Muqallibal Qulubi wal Absar, m: "O You who turn hearts and eyes." }
+    ur: { t: یا مقلب القلوب والابصار, m: "اے دلوں اور نگاہوں کو پھیرنے والے۔" }
+    hi: { t: या मुक़ल्लिबल क़ुलूबि वल अबसार, m: "ऐ दिलों और निगाहों को फेरने वाले।" }
+  - n: 100
+    ar: "يَا مُعِينَ الدِّينِ مُعِينَ الْحَقِّ أَعِنَّا بِإِذْنِ اللّٰهِ"
+    en: { t: "Ya Moinuddin Moinul Haqq, a‘inna bi-iznillah", m: "O Moinuddin, helper of the truth, help us by Allah’s leave. Here the silsila remembers its own Khwaja, whose name means “helper of the faith”. All help belongs to Allah, and His friends help only by His leave." }
+    ur: { t: "یا معین الدین معین الحق، اعنّا باذن اللہ", m: "اے معین الدین، حق کے مددگار، اللہ کے حکم سے ہماری مدد فرمائیے۔ یہاں سلسلہ اپنے خواجہ کو یاد کرتا ہے جن کے نام کے معنی ہیں دین کا مددگار۔ مدد اللہ ہی کی ہے، اور اس کے دوست اسی کے حکم سے مدد کرتے ہیں۔" }
+    hi: { t: "या मुईनुद्दीन मुईनुल हक़, अइन्ना बिइज़्निल्लाह", m: "ऐ मुईनुद्दीन, हक़ के मददगार, अल्लाह के हुक्म से हमारी मदद फ़रमाइए। यहाँ सिलसिला अपने ख़्वाजा को याद करता है, जिनके नाम के मानी हैं दीन का मददगार। मदद अल्लाह ही की है, और उसके दोस्त उसी के हुक्म से मदद करते हैं।" }
+  - n: 100
+    ar: "لَا مَلْجَأَ وَلَا مَنْجَا إِلَّا إِلَيْهِ"
+    en: { t: "La malja’a wa la manja illa ilayh", m: "There is no refuge and no escape except with Him." }
+    ur: { t: لا ملجا ولا منجا الا الیہ, m: "اس کے سوا نہ کوئی پناہ ہے نہ کوئی جائے نجات۔" }
+    hi: { t: ला मलजअ वला मनजा इल्ला इलैह, m: "उसके सिवा न कोई पनाह है न नजात की कोई जगह।" }
+  - n: 100
+    ar: "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ"
+    en: { t: "La hawla wa la quwwata illa billahil ‘aliyyil ‘azim", m: "There is no power and no strength except through Allah, the Most High, the Magnificent." }
+    ur: { t: لا حول ولا قوۃ الا باللہ العلی العظیم, m: "اللہ بلند و برتر کے سوا نہ کوئی طاقت ہے نہ قوت۔" }
+    hi: { t: ला हौल वला क़ुव्वत इल्ला बिल्लाहिल अलिय्यिल अज़ीम, m: "अल्लाह बुलंद व बरतर के सिवा न कोई ताक़त है न क़ुव्वत।" }
+  - n: 100
+    ar: "بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ"
+    en: { t: Bi rahmatika ya Arhamar Rahimin, m: "By Your mercy, O most merciful of all who show mercy." }
+    ur: { t: برحمتک یا ارحم الراحمین, m: "اپنی رحمت سے، اے سب سے بڑھ کر رحم کرنے والے۔" }
+    hi: { t: बिरहमतिक या अरहमर राहिमीन, m: "अपनी रहमत से, ऐ सबसे बढ़कर रहम करने वाले।" }
+  - n: 100
+    ar: "آمِين"
+    en: { t: Amin, m: "O Allah, accept it." }
+    ur: { t: آمین, m: "اے اللہ، قبول فرما۔" }
+    hi: { t: आमीन, m: "ऐ अल्लाह, क़ुबूल फ़रमा।" }
+en:
+  sheet_h: The whole Khatm, line by line
+  sheet_p: "Twenty-four steps, in the order they are read. NN recitations in all."
+  times: times
+  begin_h: Read it now
+  dua_h: A dua to close the circle
+  dua: "O Allah, accept what we have read, and forgive what we read without attention. Send its reward to Your Beloved Muhammad ﷺ, to his family and companions, to Khwaja Gharib Nawaz and all the masters of the silsila, and to our own parents and teachers. Heal those who are ill. Ease those who are in debt. Bring back safely those who are far from home. Give every person in this circle what is good for them, and let us rise with softer hearts than we came with. Amin."
+  again: Start again
+  people: How many are sitting together?
+  fewer: Fewer people
+  more: More people
+  each: "{n} each"
+  print: Print this sheet
+  back: Back
+  next: Next
+  step: "{a} of {b}"
+  tap: Tap to count
+  done: Complete. Go to the next one.
+  end: The Khatm is complete. May Allah accept it. Now make dua, and ask for someone else first.
+  saved: Your place is kept on this device only.
+  how_h: How the circle is kept
+  how:
+    - Come with wudu, in clean clothes. A little fragrance in the room is good.
+    - Sit close together in a circle. Nobody sits above anybody.
+    - Put something to count with in the middle, such as beads, date stones or tamarind seeds.
+    - One person names each step. Everyone reads in a low voice until the count is complete.
+    - At the end offer the reward to the Prophet ﷺ, to the masters of the silsila and to all who have passed away. Then make dua.
+    - Share something to eat before you rise.
+  when_h: When to read it
+  when: Many circles keep it on Thursday evening. Families also read it when they face illness, debt, a journey or a decision, and to give thanks when the difficulty has passed.
+  alone_h: If you are alone
+  alone: The whole Khatm is about three thousand recitations, and one person needs some hours for it. This page remembers your place, so you can stop and come back.
+  guest_h: If you are a guest
+  guest: People of every faith may sit with the circle and listen. Silence is also a way of joining.
+  note: The counts differ a little from one khanqah to another. This is the form given at this Markaz. It is an extra devotion, and it does not take the place of the five prayers.
+ur:
+  sheet_h: پورا ختم، سطر بہ سطر
+  sheet_p: "چوبیس ورد، اسی ترتیب سے جس سے پڑھے جاتے ہیں۔ کل NN بار۔"
+  times: بار
+  begin_h: ابھی پڑھیے
+  dua_h: آخر کی دعا
+  dua: "اے اللہ، جو ہم نے پڑھا اسے قبول فرما، اور جو غفلت سے پڑھا اسے معاف فرما۔ اس کا ثواب اپنے حبیب حضرت محمد ﷺ، ان کی آل اور اصحاب، خواجہ غریب نوازؒ اور سلسلے کے تمام بزرگوں، اور ہمارے والدین اور اساتذہ کو پہنچا۔ بیماروں کو شفا دے۔ قرض داروں کا بوجھ ہلکا کر۔ جو گھر سے دور ہیں انہیں خیر سے لوٹا۔ اس حلقے کے ہر شخص کو وہ عطا فرما جو اس کے لیے بہتر ہے، اور ہمیں پہلے سے زیادہ نرم دل دے کر اٹھا۔ آمین۔"
+  again: پھر سے شروع
+  people: کتنے لوگ ساتھ بیٹھے ہیں؟
+  fewer: کم کیجیے
+  more: زیادہ کیجیے
+  each: "فی کس {n}"
+  print: یہ صفحہ چھاپیے
+  back: پیچھے
+  next: آگے
+  step: "{b} میں سے {a}"
+  tap: گننے کے لیے چھوئیے
+  done: مکمل ہوا۔ آگے بڑھیے۔
+  end: ختم مکمل ہوا۔ اللہ قبول فرمائے۔ اب دعا کیجیے، اور پہلے کسی اور کے لیے مانگیے۔
+  saved: آپ کی جگہ صرف آپ کے فون میں محفوظ رہتی ہے۔
+  how_h: محفل کیسے ہوتی ہے
+  how:
+    - باوضو اور صاف کپڑوں میں آئیے۔ کمرے میں ہلکی سی خوشبو اچھی ہے۔
+    - حلقہ بنا کر قریب قریب بیٹھیے۔ کوئی کسی سے اونچا نہ بیٹھے۔
+    - بیچ میں گننے کی کوئی چیز رکھیے، جیسے تسبیح، کھجور کی گٹھلیاں یا املی کے بیج۔
+    - ایک شخص ہر ورد کا نام لے۔ سب آہستہ آواز میں پڑھیں، یہاں تک کہ گنتی پوری ہو جائے۔
+    - آخر میں اس کا ثواب حضور ﷺ، سلسلے کے بزرگوں اور تمام مرحومین کو پہنچائیے۔ پھر دعا کیجیے۔
+    - اٹھنے سے پہلے مل کر کچھ کھائیے۔
+  when_h: کب پڑھیں
+  when: بہت سی جگہوں پر یہ جمعرات کی شام کو پڑھا جاتا ہے۔ گھر والے بیماری، قرض، سفر یا کسی بڑے فیصلے کے وقت بھی پڑھتے ہیں، اور مشکل ٹل جانے پر شکر کے لیے بھی۔
+  alone_h: اگر آپ اکیلے ہیں
+  alone: پورا ختم تقریباً تین ہزار بار پڑھنا ہے، اور اکیلے آدمی کو اس میں چند گھنٹے لگتے ہیں۔ یہ صفحہ آپ کی جگہ یاد رکھتا ہے، اس لیے رک کر دوبارہ شروع کر سکتے ہیں۔
+  guest_h: اگر آپ مہمان ہیں
+  guest: ہر مذہب کے لوگ حلقے میں بیٹھ کر سن سکتے ہیں۔ خاموشی بھی شریک ہونے کا ایک طریقہ ہے۔
+  note: گنتی ایک خانقاہ سے دوسری خانقاہ میں تھوڑی مختلف ہوتی ہے۔ یہ وہ ترتیب ہے جو اس مرکز سے دی گئی ہے۔ یہ نفل عبادت ہے اور پانچ وقت کی نماز کی جگہ نہیں لیتی۔
+hi:
+  sheet_h: पूरा ख़त्म, सतर ब सतर
+  sheet_p: "चौबीस विर्द, उसी तरतीब से जिससे पढ़े जाते हैं। कुल NN बार।"
+  times: बार
+  begin_h: अभी पढ़िए
+  dua_h: आख़िर की दुआ
+  dua: "ऐ अल्लाह, जो हमने पढ़ा उसे क़ुबूल फ़रमा, और जो ग़फ़लत से पढ़ा उसे माफ़ फ़रमा। इसका सवाब अपने हबीब हज़रत मुहम्मद ﷺ, उनकी आल और असहाब, ख़्वाजा ग़रीब नवाज़ (र.अ.) और सिलसिले के तमाम बुज़ुर्गों, और हमारे वालिदैन और उस्तादों को पहुँचा। बीमारों को शिफ़ा दे। क़र्ज़दारों का बोझ हल्का कर। जो घर से दूर हैं उन्हें ख़ैर से लौटा। इस घेरे के हर शख़्स को वह अता फ़रमा जो उसके लिए बेहतर है, और हमें पहले से ज़्यादा नर्म दिल देकर उठा। आमीन।"
+  again: फिर से शुरू
+  people: कितने लोग साथ बैठे हैं?
+  fewer: कम कीजिए
+  more: ज़्यादा कीजिए
+  each: "हर एक {n}"
+  print: यह सफ़हा छापिए
+  back: पीछे
+  next: आगे
+  step: "{b} में से {a}"
+  tap: गिनने के लिए छुइए
+  done: मुकम्मल हुआ। आगे बढ़िए।
+  end: ख़त्म मुकम्मल हुआ। अल्लाह क़ुबूल फ़रमाए। अब दुआ कीजिए, और पहले किसी और के लिए माँगिए।
+  saved: आपकी जगह सिर्फ़ आपके फ़ोन में महफ़ूज़ रहती है।
+  how_h: महफ़िल कैसे होती है
+  how:
+    - बावुज़ू और साफ़ कपड़ों में आइए। कमरे में हल्की सी ख़ुशबू अच्छी है।
+    - घेरा बनाकर क़रीब-क़रीब बैठिए। कोई किसी से ऊँचा न बैठे।
+    - बीच में गिनने की कोई चीज़ रखिए, जैसे तस्बीह, खजूर की गुठलियाँ या इमली के बीज।
+    - एक शख़्स हर विर्द का नाम ले। सब धीमी आवाज़ में पढ़ें, यहाँ तक कि गिनती पूरी हो जाए।
+    - आख़िर में इसका सवाब हुज़ूर ﷺ, सिलसिले के बुज़ुर्गों और तमाम मरहूमीन को पहुँचाइए। फिर दुआ कीजिए।
+    - उठने से पहले मिलकर कुछ खाइए।
+  when_h: कब पढ़ें
+  when: बहुत सी जगहों पर यह जुमेरात की शाम को पढ़ा जाता है। घर वाले बीमारी, क़र्ज़, सफ़र या किसी बड़े फ़ैसले के वक़्त भी पढ़ते हैं, और मुश्किल टल जाने पर शुक्र के लिए भी।
+  alone_h: अगर आप अकेले हैं
+  alone: पूरा ख़त्म तक़रीबन तीन हज़ार बार पढ़ना है, और अकेले आदमी को इसमें कुछ घंटे लगते हैं। यह सफ़हा आपकी जगह याद रखता है, इसलिए रुककर दोबारा शुरू कर सकते हैं।
+  guest_h: अगर आप मेहमान हैं
+  guest: हर मज़हब के लोग घेरे में बैठकर सुन सकते हैं। ख़ामोशी भी शरीक होने का एक तरीक़ा है।
+  note: गिनती एक ख़ानक़ाह से दूसरी ख़ानक़ाह में थोड़ी अलग होती है। यह वह तरतीब है जो इस मरकज़ से दी गई है। यह नफ़्ल इबादत है और पाँच वक़्त की नमाज़ की जगह नहीं लेती।

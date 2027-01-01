@@ -1,0 +1,5 @@
+{%- assign want = include.ids | split: ' ' -%}
+<ul class="says">{% for g in site.data.sayings.groups %}{% for s in g.s %}{% if want contains s.id %}
+{% include say.html %}{% endif %}{% endfor %}{% endfor %}
+</ul>
+{% include say-dialog.html %}

@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign t = site.data.path[page.lang] %}{% include lp.html %}
+<section class="hero"><div class="wrap hero-in">
+<div class="hero-t"><p class="site-l">{{ t.kick }}</p><h1>{{ t.h }}</h1><p class="lead">{{ t.p }}</p>
+<p class="acts"><a class="btn gold" href="{{ lp | append: '/begin/' | relative_url }}">{{ t.a }}</a><a class="btn line" href="{{ lp | append: '/daily/' | relative_url }}">{{ t.b }}</a></p></div>
+<figure class="arch hero-a"><img src="{{ '/assets/img/dargah-arch.webp' | relative_url }}" width="900" height="1151" alt="{{ t.cap }}"></figure>
+</div></section>
+
+<section class="today"><div class="wrap"><div class="today-h"><h2>{{ t.today }}</h2><p data-hijri lang="{{ page.lang }}"></p></div>
+{% include today.html %}
+<div class="today-f"><p class="nx" data-next hidden><span>{{ t.next }}</span><a href="{{ '/calendar/' | relative_url }}"></a><em></em></p><p class="acts"><a class="btn" href="{{ lp | append: '/daily/' | relative_url }}">{{ t.open_daily }}</a></p></div>
+{% include urs-data.html %}</div></section>
+
+<section class="band every"><div class="wrap every-in"><a class="every-l" href="{{ lp | append: '/lamp/' | relative_url }}" tabindex="-1" aria-hidden="true">{% include lamp-art.html %}</a>
+<div><h2>{{ t.every_h }}</h2><p class="big">{{ t.every }}</p>
+<p class="acts"><a class="btn gold" href="{{ lp | append: '/lamp/' | relative_url }}">{{ t.every_a }}</a><a class="btn line" href="{{ lp | append: '/welcome/' | relative_url }}">{{ t.every_b }}</a></p></div></div></section>
+
+<section class="band heart-b"><div class="wrap split"><div><h2>{{ t.heart_h }}</h2><p class="heart-p">{{ t.heart_p }}</p></div>{% include hearts-list.html %}</div></section>
+
+<section class="band path-b"><div class="wrap"><header><h2>{{ t.steps_h }}</h2><p class="big">{{ t.steps_p }}</p></header>
+<ol class="path7">{% for s in t.steps %}<li><a href="{{ lp | append: '/begin/' | relative_url }}#step-{{ forloop.index }}"><b>{{ s.t }}</b><i>{{ s.n }}</i><span>{{ s.s }}</span></a></li>{% endfor %}</ol>
+<p class="acts"><a class="btn gold" href="{{ lp | append: '/begin/' | relative_url }}">{{ t.steps_l }}</a></p></div></section>
+
+<section class="band zikr-b"><div class="wrap split"><div><h2>{{ t.zikr_h }}</h2><p class="heart-p">{{ t.zikr }}</p></div>
+<ul class="chapters">{% for z in t.zikr_l %}<li><a href="{{ z.u | relative_url }}"><b>{{ z.t }}</b><span>{{ z.s }}</span></a></li>{% endfor %}</ul></div></section>
+
+{{ content }}
+
+{% include say-today.html home=true %}
+<ul hidden>{% for g in site.data.sayings.groups %}{% for s in g.s %}{% include say.html %}{% endfor %}{% endfor %}</ul>
+{% include say-dialog.html %}
+
+<section class="band who"><div class="wrap"><div class="split"><h2>{{ t.who_h }}</h2><div><p class="big">{{ t.who }}</p><p><a class="more-l" href="{{ '/syed-adil-ali-chishti/' | relative_url }}"{% unless page.lang == 'en' %} hreflang="en"{% endunless %}>{{ t.who_l }}</a></p></div></div>
+{% include people.html %}</div></section>
+
+{% if page.lang == 'en' %}{% include two-chains.html %}{% endif %}
+{% include write.html %}

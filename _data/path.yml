@@ -1,0 +1,312 @@
+en:
+  kick: Chishty Sufi Markaz, Ajmer Sharif
+  h: The door of Khwaja Gharib Nawaz is open
+  p: Come as you are, from any faith. Find a little remembrance for each day, the company of the masters, and someone at Ajmer to write to when your heart has a question.
+  a: Begin the path
+  b: Today’s practice
+  cap: The Dargah of Khwaja Gharib Nawaz, Ajmer Sharif
+  today: Today
+  act: One thing to do today
+  next: Next Urs of the silsila
+  all_urs: See the whole year
+  open_daily: Sit for today’s remembrance
+  every_h: Every faith is welcome
+  every: "Hindu, Sikh, Christian, Muslim, or of no religion at all: people have sat side by side at Ajmer for eight hundred years. Here you are asked whether you have eaten. You are not asked what you believe."
+  every_a: Sit by the lamp for three minutes
+  every_b: What you will find here
+  zikr_h: Remember Him a little, every day
+  zikr: Every path in Tasawwuf is built on zikr, the remembrance of Allah. Begin alone with ten minutes, or read the Khatm with your family.
+  zikr_l:
+    - { t: How to do zikr, s: "A first sitting, step by step, and what to do when the mind runs away.", u: /zikr/ }
+    - { t: Khatm-e-Khwajgan, s: "The remembrance that the Chishti masters read together. You read, and the page counts.", u: /khatm-e-khwajgan/ }
+    - { t: Daily practice, s: "Five short remembrances for morning and night, with a counter.", u: /daily/ }
+  heart_h: What has brought you here today?
+  heart_p: Choose what is nearest to your heart. You will find a verse, a word from the path, and one thing you can do before the day ends.
+  heart_do: Do this today
+  steps_h: Seven steps, one path
+  steps_p: This is how the Chishtis have walked for eight centuries. Nobody walks it in a day. Take the first step and stay with it.
+  steps_l: Read all seven steps
+  steps_do: Begin here
+  who_h: Who will answer you
+  who: Syed Adil Ali Chishti is Gaddi Nashin at Dargah Ajmer Sharif. By blood he is the twenty-fourth generation from Hazrat Khwaja Syed Fakhruddin Gurdezi, Khadim-e-Khas of Khwaja Gharib Nawaz. By Tariqat he is in the Khwaja’s own silsila, through his murshid Shah Zarif Ahmad Quddusi (R.A.).
+  who_l: Know him
+  dada: Grandfather
+  abbu: Father
+  mur: Murshid
+  self: Gaddi Nashin, Dargah Ajmer Sharif
+  write_h: You do not have to walk alone
+  write_p: Write from any country and any faith, in English, Urdu or Hindi. Ask for dua, ask a question, or say that you wish to walk this path.
+  write: Write to Syed Adil Ali Chishti
+  wa: "Assalamu alaikum. I am writing from the website. "
+  steps:
+    - { t: Turn, n: Tawba, s: Come back to Allah as you are., b: "Every path in Tasawwuf begins here. Tawba means to turn around. You do not need to become better before you come. You come, and He makes you better.", d: "Make wudu tonight, pray two rak‘ats, and speak to Allah in your own language. Hide nothing." }
+    - { t: Keep the prayer, n: Salah, s: The five prayers are the ground you walk on., b: "No Chishti practice stands without the five daily prayers. Steadiness in prayer matters more than dreams and wonders.", d: "If you have drifted, come back with the very next prayer. Do not wait for Ramadan." }
+    - { t: Remember, n: Dhikr, s: "A few minutes, at the same time, every day.", b: "Dhikr is the daily bread of the path. It starts on the tongue, and with time the heart joins in. A little that you never miss is better than a night you never repeat.", d: "Choose ten minutes, after Fajr or before sleep, and keep them.", u: /daily/, ut: Open the daily practice, u2: /zikr/, ut2: How to do zikr }
+    - { t: Watch yourself, n: Muhasaba, s: Three honest questions before you sleep., b: "The Sufis close each day like an honest shopkeeper closes his book. The purpose is to see clearly. It is not to hate yourself.", d: "Ask: Whom did I hurt today? Whom did I help? Where did I forget Allah? Put one thing right tomorrow." }
+    - { t: Serve, n: Khidmat, s: Be useful to one person each day., b: "Khwaja Gharib Nawaz taught that the best devotion is to answer the distressed, to help the helpless and to feed the hungry. Love of Allah that does not reach people has not arrived yet.", d: "Feed someone, visit someone, or lift one worry from someone. Tell nobody.", u: /khwaja-gharib-nawaz/teachings/, ut: Read his teachings }
+    - { t: Keep good company, n: Sohbat, s: A heart takes the colour of those it sits with., b: "The Chishtis taught by sitting together. Sit with sincere people, and sit with the masters through their stories. Remember them on their Urs with Fatiha.", d: "Read one story of the masters today, and tell it to someone at home.", u: /stories/, ut: Read the stories }
+    - { t: Give your hand, n: Bay‘at, s: "When the heart is settled, take a guide.", b: "Bay‘at is a promise made to Allah in the hand of a murshid. Your hand joins a line of hands that reaches the Prophet ﷺ. Do not hurry. Know the person first.", d: "Read what bay‘at asks of you. If your heart still inclines, write to us.", u: /murshid/, ut: How to find a true murshid, u2: /bayat/, ut2: Understand bay‘at }
+  hearts:
+    - { id: heavy, t: My heart is heavy, q: "94:6", w: "Allah says it twice in the same surah, one verse after the other. He does not say that ease will come after the hardship. He says with it. Look for the small ease that is already beside you: a person, a breath, a door that did not close.", d: "Make wudu slowly. Sit down, and say <i>Hasbunallahu wa ni‘mal wakeel</i> until your breathing is calm. Then tell one person you trust how you really are.", x: "If you are afraid of what you might do to yourself, please do not sit alone with it. Tell someone near you now. In India you can call Tele-MANAS on 14416, free, day or night." }
+    - { id: far, t: I feel far from Allah, q: "2:186", w: "In the Qur’an, when people ask the Prophet ﷺ a question, Allah usually says “Say to them.” Here He does not. He answers for Himself: I am near. The distance you feel is a longing, and the longing is already a call from Him.", d: "Turn off your phone for ten minutes. Sit facing the qibla and say <i>Ya Allah</i> softly, as you would call someone in the next room." }
+    - { id: sin, t: I have done wrong, q: "39:53", w: "Khwaja Fudayl ibn Iyad, a master of our silsila, had robbed travellers on the road. One verse of the Qur’an reached him in the night and he turned back. His name is recited in the Shijra today. Nobody remembers him for the robberies.", d: "Name the wrong to Allah, and to nobody who does not need to know. Say <i>Astaghfirullah</i> a hundred times. If you took something from a person, return it or ask to be forgiven." }
+    - { id: rizq, t: I am worried about money, q: "65:3", w: "The Prophet ﷺ gave the example of birds, who go out hungry in the morning and come back full. Notice that the birds do go out. Tawakkul is to work with your hands and leave the result with Allah.", d: "Write down the one thing that is in your power today, and do it. Then give something in charity, even if it is very small." }
+    - { id: grief, t: I have lost someone I love, q: "2:156", w: "When his little son Ibrahim was dying, the Prophet ﷺ wept. Tears are a mercy, and they are not a weakness of faith. The Chishtis call the day a friend of Allah dies an <i>Urs</i>, a wedding, because the one who left has reached the Beloved.", d: "Recite Surah al-Fatiha for the one you miss. Then do one good deed in their name today." }
+    - { id: anger, t: I am angry, q: "3:134", w: "The Prophet ﷺ said that the strong man is not the one who throws others down. He is the one who holds himself when he is angry.", d: "Do not answer today. Drink water, make wudu, sit down. Write what you wanted to say, and read it again after Fajr." }
+    - { id: hurt, t: Someone has hurt me, q: "41:34", w: "Hazrat Nizamuddin Awliya taught that if someone lays a thorn in your way and you lay a thorn in return, the whole world fills with thorns. To forgive is to stop the thorns at your own door. It does not mean that you must stay where you are being harmed.", d: "Make one dua for the person who hurt you, even if your heart refuses. If you are in danger, get away first and ask for help." }
+    - { id: alone, t: I feel alone, q: "50:16", w: "You have never had a moment without Him. The people of the path also gave each other company: they ate together, sang together and carried each other’s sorrow. Loneliness is sometimes Allah’s way of sending you to someone who is lonelier than you.", d: "Call one person you have not spoken to for a long time. Ask how they are, and listen." }
+    - { id: dry, t: My prayer feels empty, q: "2:152", w: "Seekers in every age have known this dryness. The ones who arrived kept standing on the mat anyway. When you pray with feeling, you are being given something. When you pray without it, you are giving something. Both are love.", d: "Pray one prayer today more slowly than usual. Before you begin, wait for three breaths and remember that He sees you." }
+    - { id: lost, t: I do not know where my life is going, q: "29:69", w: "The verse promises <i>ways</i>, more than one, and it promises them to those who are already trying. The road appears under the feet of the one who walks.", d: "Pray two rak‘ats and ask Allah for the next step only. Then do the duty that is in front of you, and do it well." }
+  acts:
+    - Say Astaghfirullah a hundred times, and mean it once.
+    - Look for one ease that Allah has placed beside your difficulty, and thank Him for it.
+    - Sit in silence for five minutes after a prayer.
+    - Ask Allah for something small, the way a child asks.
+    - Let one hurtful word pass without an answer.
+    - Give something in charity today, however small.
+    - Send salam to someone you have been avoiding.
+    - Forgive one old thing before you sleep.
+    - Learn one line of the Qur’an with its meaning.
+    - Go without your phone from Maghrib to Isha.
+    - Recite durood on the Prophet ﷺ each time you begin to walk today.
+    - Feed someone, a person or an animal, and tell nobody.
+    - Speak to a stranger with respect, as a guest of Allah.
+    - Sit for a while with someone older than you, and listen.
+  daily:
+    title: Daily Practice
+    lead: Ten quiet minutes with Allah. Sit down, choose a remembrance, and let your thumb count so that your heart is free.
+    count_h: The remembrance
+    tap: Tap to count
+    again: Start again
+    done: Complete. May Allah accept it.
+    saved: The count stays on your own device. We never see it.
+    dhikr:
+      - { k: istighfar, t: Istighfar, n: 100, ar: "أَسْتَغْفِرُ اللّٰهَ", tr: Astaghfirullah, m: I ask Allah to forgive me., why: "The Prophet ﷺ sought forgiveness a hundred times a day (Sahih Muslim 2702)." }
+      - { k: tasbih, t: Tasbih, n: 100, ar: "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ", tr: Subhanallahi wa bihamdihi, m: "Glory be to Allah, and praise be to Him.", why: "Whoever says it a hundred times a day is forgiven, even if his sins are like the foam of the sea (Sahih al-Bukhari 6405)." }
+      - { k: durood, t: Durood, n: 100, ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ", tr: Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammad, m: "O Allah, send blessings upon Muhammad and upon the family of Muhammad.", why: "For one blessing sent upon the Prophet ﷺ, Allah sends ten (Sahih Muslim 408)." }
+      - { k: kalima, t: Kalima, n: 101, ar: "لَا إِلٰهَ إِلَّا اللّٰهُ", tr: La ilaha illallah, m: There is no god but Allah., why: "The remembrance at the heart of the Chishti path. Keep it for the night: a hundred times, and once more with Muhammadur Rasulullah ﷺ." }
+      - { k: ism, t: The Name, n: 100, ar: "اَللّٰه", tr: Allah, m: The Name itself., why: "“And remember the name of your Lord” (Qur’an 73:8). Say it slowly, as you would call someone you love. It can go with you to work and back." }
+    after_h: After each prayer
+    after: "Subhanallah 33 times, Alhamdulillah 33 times and Allahu Akbar 33 times. Complete the hundred with La ilaha illallah (Sahih Muslim 597)."
+    night_h: Before you sleep
+    night: ["Whom did I hurt today?", "Whom did I help today?", "Where did I forget Allah today?"]
+    night_p: Then recite Surah al-Fatiha once, and send its reward to the Prophet ﷺ, to the masters of the silsila and to your own departed.
+    note_h: What is not on this page
+    note: The silsila has its own wazifas, and exercises of the breath and of retreat. A murshid gives these in person, to someone he knows. Please do not take them from a website.
+    rule: "“The most beloved deed to Allah is the most regular and constant even if it were little.”"
+    rule_c: The Prophet Muhammad ﷺ, Sahih al-Bukhari 6464
+  begin:
+    title: Begin the Path
+    lead: Seven steps of the Chishti way, in the order they are walked. Start with the first one tonight.
+    end_h: When you are ready to talk
+    end: You can write at any step, even before the first. Nobody will ask you for money or for a promise.
+  heart_t: For Your Heart
+  heart_l: Ten doors for ten states of the heart. Behind each one is a verse, a word from the path, and something to do today.
+ur:
+  kick: چشتی صوفی مرکز، اجمیر شریف
+  h: خواجہ غریب نواز کا در کھلا ہے
+  p: جیسے ہیں ویسے آئیے، کسی بھی مذہب سے۔ روز کا تھوڑا سا ذکر، بزرگوں کی صحبت، اور اجمیر میں کوئی جسے دل کا سوال لکھا جا سکے۔
+  a: راستہ شروع کیجیے
+  b: آج کا معمول
+  cap: درگاہ خواجہ غریب نواز، اجمیر شریف
+  today: آج
+  act: آج کا ایک عمل
+  next: سلسلے کا اگلا عرس
+  all_urs: پورے سال کے عرس دیکھیے
+  open_daily: آج کے ذکر کے لیے بیٹھیے
+  every_h: ہر مذہب کا استقبال ہے
+  every: "ہندو، سکھ، عیسائی، مسلمان، یا کسی مذہب کے نہ ہوں: آٹھ سو سال سے لوگ اجمیر میں ساتھ ساتھ بیٹھتے آئے ہیں۔ یہاں پوچھا جاتا ہے کہ کھانا کھایا یا نہیں۔ یہ نہیں پوچھا جاتا کہ آپ کس کو مانتے ہیں۔"
+  every_a: تین منٹ چراغ کے پاس بیٹھیے
+  every_b: یہاں آپ کو کیا ملے گا
+  zikr_h: روز تھوڑا سا، اس کی یاد
+  zikr: تصوف کا ہر راستہ ذکر پر قائم ہے، یعنی اللہ کی یاد پر۔ اکیلے دس منٹ سے شروع کیجیے، یا گھر والوں کے ساتھ ختم پڑھیے۔
+  zikr_l:
+    - { t: ذکر کیسے کریں, s: "پہلی بیٹھک قدم بہ قدم، اور دھیان بھٹکے تو کیا کریں۔", u: /ur/zikr/ }
+    - { t: ختمِ خواجگان, s: "وہ ذکر جو چشتی بزرگ مل کر پڑھتے آئے ہیں۔ آپ پڑھیے، گنتی یہ صفحہ کرے گا۔", u: /ur/khatm-e-khwajgan/ }
+    - { t: روز کا معمول, s: "صبح اور رات کے پانچ چھوٹے ذکر، گنتی کے ساتھ۔", u: /ur/daily/ }
+  heart_h: آج آپ کو یہاں کیا لے آیا؟
+  heart_p: جو بات دل کے سب سے قریب ہو، اسے چنیے۔ وہاں ایک آیت، راستے کی ایک بات، اور آج ہی کرنے کا ایک کام ملے گا۔
+  heart_do: آج یہ کیجیے
+  steps_h: سات قدم، ایک راستہ
+  steps_p: چشتی بزرگ آٹھ صدیوں سے اسی طرح چلتے آئے ہیں۔ کوئی اسے ایک دن میں طے نہیں کرتا۔ پہلا قدم اٹھائیے اور اس پر قائم رہیے۔
+  steps_l: ساتوں قدم پڑھیے
+  steps_do: یہاں سے شروع کیجیے
+  who_h: آپ کو جواب کون دے گا
+  who: سید عادل علی چشتی درگاہ اجمیر شریف کے گدی نشین ہیں۔ نسب سے وہ حضرت خواجہ سید فخرالدین گردیزیؒ کی چوبیسویں پشت ہیں، جو خواجہ غریب نوازؒ کے خادمِ خاص تھے۔ طریقت سے وہ اپنے مرشد شاہ ظریف احمد قدوسیؒ کے ذریعے خواجہ صاحب ہی کے سلسلے میں ہیں۔
+  who_l: ان کے بارے میں پڑھیے
+  dada: دادا
+  abbu: والد
+  mur: مرشد
+  self: گدی نشین، درگاہ اجمیر شریف
+  write_h: آپ کو اکیلے نہیں چلنا
+  write_p: کسی بھی ملک اور کسی بھی مذہب سے لکھیے، اردو، ہندی یا انگریزی میں۔ دعا کے لیے کہیے، سوال پوچھیے، یا بتائیے کہ آپ اس راستے پر چلنا چاہتے ہیں۔
+  write: سید عادل علی چشتی کو لکھیے
+  wa: "السلام علیکم۔ میں ویب سائٹ سے لکھ رہا/رہی ہوں۔ "
+  steps:
+    - { t: لوٹ آئیے, n: توبہ, s: جیسے ہیں، ویسے ہی اللہ کی طرف لوٹ آئیے۔, b: "تصوف کا ہر راستہ یہیں سے شروع ہوتا ہے۔ توبہ کے معنی ہیں پلٹ آنا۔ آنے سے پہلے اچھا بننا ضروری نہیں۔ آپ آ جائیے، اچھا وہ بنا دیتا ہے۔", d: "آج رات وضو کیجیے، دو رکعت پڑھیے اور اپنی زبان میں اللہ سے بات کیجیے۔ کچھ نہ چھپائیے۔" }
+    - { t: نماز قائم کیجیے, n: صلوٰۃ, s: پانچ نمازیں وہ زمین ہیں جس پر آپ چلتے ہیں۔, b: "پانچ وقت کی نماز کے بغیر کوئی چشتی معمول قائم نہیں رہتا۔ نماز کی پابندی خوابوں اور کرامتوں سے بڑی چیز ہے۔", d: "اگر نماز چھوٹ گئی ہے تو اگلی ہی نماز سے لوٹ آئیے۔ رمضان کا انتظار نہ کیجیے۔" }
+    - { t: یاد کیجیے, n: ذکر, s: چند منٹ، روز، ایک ہی وقت پر۔, b: "ذکر اس راستے کی روز کی روٹی ہے۔ یہ زبان سے شروع ہوتا ہے اور وقت کے ساتھ دل بھی شامل ہو جاتا ہے۔ جو تھوڑا روز ہو، وہ اس بہت سے بہتر ہے جو ایک ہی رات ہو۔", d: "دس منٹ مقرر کیجیے، فجر کے بعد یا سونے سے پہلے، اور ان کی حفاظت کیجیے۔", u: /ur/daily/, ut: روز کا معمول کھولیے, u2: /ur/zikr/, ut2: ذکر کیسے کریں }
+    - { t: اپنا حساب لیجیے, n: محاسبہ, s: سونے سے پہلے تین سچے سوال۔, b: "صوفیہ دن کو یوں بند کرتے ہیں جیسے ایماندار دکاندار اپنا کھاتا بند کرتا ہے۔ مقصد صاف دیکھنا ہے، خود سے نفرت کرنا نہیں۔", d: "پوچھیے: آج کس کا دل دکھایا؟ کس کے کام آیا؟ اللہ کو کہاں بھولا؟ کل ایک بات درست کر لیجیے۔" }
+    - { t: خدمت کیجیے, n: خدمت, s: روز کسی ایک کے کام آئیے۔, b: "خواجہ غریب نواز نے سکھایا کہ سب سے اچھی عبادت مصیبت زدہ کی فریاد سننا، بے بس کی مدد کرنا اور بھوکے کو کھلانا ہے۔ اللہ کی جو محبت لوگوں تک نہ پہنچے، وہ ابھی منزل پر نہیں پہنچی۔", d: "کسی کو کھلائیے، کسی کی عیادت کیجیے، یا کسی کی ایک فکر ہلکی کیجیے۔ کسی کو نہ بتائیے۔", u: /ur/khwaja-gharib-nawaz/, ut: خواجہ صاحب کی زندگی پڑھیے }
+    - { t: اچھی صحبت اپنائیے, n: صحبت, s: دل انہی کا رنگ لیتا ہے جن کے پاس بیٹھتا ہے۔, b: "چشتی بزرگ ساتھ بٹھا کر سکھاتے تھے۔ سچے لوگوں کے پاس بیٹھیے، اور بزرگوں کے پاس ان کے واقعات کے ذریعے بیٹھیے۔ ان کے عرس پر فاتحہ پڑھ کر انہیں یاد کیجیے۔", d: "آج بزرگوں کا ایک واقعہ پڑھیے اور گھر میں کسی کو سنائیے۔", u: /ur/stories/, ut: بزرگوں کے واقعات, u2: /ur/sayings/, ut2: بزرگوں کے چالیس اقوال }
+    - { t: ہاتھ دیجیے, n: بیعت, s: جب دل ٹھہر جائے تو رہبر اختیار کیجیے۔, b: "بیعت اللہ سے کیا ہوا وعدہ ہے جو مرشد کے ہاتھ پر کیا جاتا ہے۔ آپ کا ہاتھ ہاتھوں کی اس زنجیر سے جڑ جاتا ہے جو حضور ﷺ تک پہنچتی ہے۔ جلدی نہ کیجیے۔ پہلے انسان کو جانیے۔", d: "پہلے سمجھیے کہ بیعت آپ سے کیا مانگتی ہے۔ پھر بھی دل مائل ہو تو ہمیں لکھیے۔", u: /ur/murshid/, ut: سچے مرشد کی پہچان, u2: /ur/silsila/, ut2: سلسلہ کیا ہے؟ }
+  hearts:
+    - { id: heavy, t: دل بوجھل ہے, q: "94:6", w: "اللہ نے ایک ہی سورت میں یہ بات دو بار، ایک کے بعد ایک فرمائی۔ یہ نہیں فرمایا کہ آسانی مشکل کے بعد آئے گی، فرمایا کہ ساتھ ہے۔ اس چھوٹی سی آسانی کو تلاش کیجیے جو ابھی آپ کے پاس ہے: کوئی انسان، ایک سانس، ایک دروازہ جو بند نہیں ہوا۔", d: "آہستہ آہستہ وضو کیجیے۔ بیٹھ کر <i>حسبنا اللہ ونعم الوکیل</i> پڑھیے یہاں تک کہ سانس ٹھہر جائے۔ پھر کسی ایک بھروسے والے کو اپنا سچا حال بتائیے۔", x: "اگر آپ کو ڈر ہے کہ خود کو نقصان پہنچا لیں گے تو اس کے ساتھ اکیلے نہ بیٹھیے۔ ابھی کسی پاس والے کو بتائیے۔ ہندوستان میں ٹیلی مانس 14416 پر دن رات مفت بات ہو سکتی ہے۔" }
+    - { id: far, t: اللہ سے دوری محسوس ہوتی ہے, q: "2:186", w: "قرآن میں جب لوگ حضور ﷺ سے سوال کرتے ہیں تو اکثر ارشاد ہوتا ہے: کہہ دیجیے۔ یہاں اللہ نے خود جواب دیا: میں قریب ہوں۔ جسے آپ دوری سمجھتے ہیں وہ تڑپ ہے، اور تڑپ خود اسی کی پکار ہے۔", d: "دس منٹ کے لیے فون بند کیجیے۔ قبلہ رخ بیٹھیے اور آہستہ سے <i>یا اللہ</i> کہیے، جیسے ساتھ والے کمرے میں کسی کو پکارتے ہیں۔" }
+    - { id: sin, t: مجھ سے غلطی ہوئی ہے, q: "39:53", w: "ہمارے سلسلے کے بزرگ خواجہ فضیل بن عیاض کبھی راستے میں مسافروں کو لوٹتے تھے۔ ایک رات قرآن کی ایک آیت کان میں پڑی اور وہ پلٹ آئے۔ آج ان کا نام شجرے میں پڑھا جاتا ہے۔ ڈاکے کسی کو یاد نہیں۔", d: "اپنی غلطی اللہ کے سامنے کہیے، ہر کسی کے سامنے نہیں۔ سو بار <i>استغفر اللہ</i> کہیے۔ کسی کا حق لیا ہے تو لوٹائیے یا معافی مانگیے۔" }
+    - { id: rizq, t: روزی کی فکر ہے, q: "65:3", w: "حضور ﷺ نے پرندوں کی مثال دی جو صبح بھوکے نکلتے ہیں اور شام کو سیر ہو کر لوٹتے ہیں۔ غور کیجیے کہ پرندے نکلتے تو ہیں۔ توکل یہ ہے کہ ہاتھ کام کرے اور نتیجہ اللہ پر چھوڑ دیا جائے۔", d: "وہ ایک کام لکھیے جو آج آپ کے بس میں ہے، اور کر لیجیے۔ پھر کچھ صدقہ دیجیے، چاہے بہت تھوڑا ہو۔" }
+    - { id: grief, t: کوئی اپنا بچھڑ گیا ہے, q: "2:156", w: "جب حضور ﷺ کے ننھے بیٹے ابراہیم رخصت ہو رہے تھے تو آپ ﷺ کی آنکھوں سے آنسو بہے۔ آنسو رحمت ہیں، ایمان کی کمزوری نہیں۔ چشتی اللہ کے دوست کے وصال کو <i>عرس</i> کہتے ہیں، یعنی شادی، کیونکہ جانے والا محبوب سے جا ملا۔", d: "جسے یاد کر رہے ہیں اس کے لیے سورۂ فاتحہ پڑھیے۔ پھر آج اس کے نام سے ایک نیکی کیجیے۔" }
+    - { id: anger, t: غصہ آ رہا ہے, q: "3:134", w: "حضور ﷺ نے فرمایا کہ پہلوان وہ نہیں جو دوسروں کو پچھاڑ دے۔ پہلوان وہ ہے جو غصے میں خود کو تھام لے۔", d: "آج جواب نہ دیجیے۔ پانی پیجیے، وضو کیجیے، بیٹھ جائیے۔ جو کہنا تھا اسے لکھیے، اور فجر کے بعد دوبارہ پڑھیے۔" }
+    - { id: hurt, t: کسی نے دل دکھایا ہے, q: "41:34", w: "حضرت نظام الدین اولیاء نے سکھایا کہ کوئی آپ کی راہ میں کانٹا رکھے اور آپ بھی کانٹا رکھ دیں تو دنیا کانٹوں سے بھر جائے گی۔ معاف کرنا یہ ہے کہ کانٹے آپ کے دروازے پر رک جائیں۔ اس کا مطلب یہ نہیں کہ جہاں آپ پر ظلم ہو رہا ہو وہیں رہیں۔", d: "جس نے دل دکھایا اس کے لیے ایک دعا کیجیے، چاہے دل نہ مانے۔ اگر خطرہ ہے تو پہلے وہاں سے ہٹیے اور مدد مانگیے۔" }
+    - { id: alone, t: اکیلا پن ہے, q: "50:16", w: "آپ پر ایک لمحہ بھی ایسا نہیں گزرا جب وہ ساتھ نہ تھا۔ اہلِ طریقت ایک دوسرے کا ساتھ بھی دیتے تھے: مل کر کھاتے، مل کر سنتے اور ایک دوسرے کا غم بانٹتے۔ کبھی کبھی تنہائی اللہ کا اشارہ ہوتی ہے کہ کسی اور تنہا کے پاس جاؤ۔", d: "کسی ایسے کو فون کیجیے جس سے مدت سے بات نہیں ہوئی۔ حال پوچھیے، اور سنیے۔" }
+    - { id: dry, t: نماز میں دل نہیں لگتا, q: "2:152", w: "ہر زمانے کے سالکوں پر یہ خشکی گزری ہے۔ جو پہنچے وہ پھر بھی مصلے پر کھڑے رہے۔ جب نماز میں کیفیت ہو تو آپ کو کچھ دیا جا رہا ہے۔ جب نہ ہو تو آپ کچھ پیش کر رہے ہیں۔ دونوں محبت ہیں۔", d: "آج ایک نماز معمول سے آہستہ پڑھیے۔ شروع کرنے سے پہلے تین سانس ٹھہریے اور یاد کیجیے کہ وہ دیکھ رہا ہے۔" }
+    - { id: lost, t: زندگی کی راہ نظر نہیں آتی, q: "29:69", w: "آیت میں ایک راستے کا نہیں، <i>راستوں</i> کا وعدہ ہے، اور وعدہ ان سے ہے جو کوشش کر رہے ہیں۔ راستہ چلنے والے کے قدموں کے نیچے ظاہر ہوتا ہے۔", d: "دو رکعت پڑھیے اور اللہ سے صرف اگلا قدم مانگیے۔ پھر جو ذمہ داری سامنے ہے اسے اچھی طرح ادا کیجیے۔" }
+  acts:
+    - سو بار استغفر اللہ کہیے، اور ایک بار پورے دل سے کہیے۔
+    - اپنی مشکل کے ساتھ رکھی ہوئی ایک آسانی تلاش کیجیے اور شکر ادا کیجیے۔
+    - کسی ایک نماز کے بعد پانچ منٹ خاموش بیٹھیے۔
+    - اللہ سے کوئی چھوٹی سی چیز مانگیے، جیسے بچہ مانگتا ہے۔
+    - ایک کڑوی بات کا جواب نہ دیجیے۔
+    - آج کچھ صدقہ دیجیے، چاہے کتنا ہی کم ہو۔
+    - جس سے کتراتے ہیں، آج اسے سلام کیجیے۔
+    - سونے سے پہلے ایک پرانی بات معاف کر دیجیے۔
+    - قرآن کی ایک سطر معنی کے ساتھ سیکھیے۔
+    - مغرب سے عشا تک فون سے دور رہیے۔
+    - آج جب بھی چلنا شروع کریں، حضور ﷺ پر درود پڑھیے۔
+    - کسی انسان یا جانور کو کھلائیے، اور کسی کو نہ بتائیے۔
+    - کسی اجنبی سے عزت سے بات کیجیے، گویا وہ اللہ کا مہمان ہے۔
+    - کسی بزرگ کے پاس کچھ دیر بیٹھیے اور ان کی سنیے۔
+  daily:
+    title: روز کا معمول
+    lead: اللہ کے ساتھ دس خاموش منٹ۔ بیٹھیے، ایک ذکر چنیے، گنتی انگوٹھے پر چھوڑ دیجیے تاکہ دل آزاد رہے۔
+    count_h: ذکر
+    tap: گننے کے لیے چھوئیے
+    again: پھر سے شروع
+    done: مکمل ہوا۔ اللہ قبول فرمائے۔
+    saved: گنتی صرف آپ کے فون میں رہتی ہے۔ کوئی اور اسے نہیں دیکھ سکتا۔
+    dhikr:
+      - { k: istighfar, t: استغفار, n: 100, ar: "أَسْتَغْفِرُ اللّٰهَ", tr: "", m: میں اللہ سے بخشش مانگتا ہوں۔, why: "حضور ﷺ دن میں سو بار استغفار فرماتے تھے (صحیح مسلم 2702)۔" }
+      - { k: tasbih, t: تسبیح, n: 100, ar: "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ", tr: "", m: اللہ پاک ہے اور سب تعریف اسی کی ہے۔, why: "جو دن میں سو بار کہے، اس کی خطائیں معاف ہو جاتی ہیں، چاہے سمندر کی جھاگ کے برابر ہوں (صحیح بخاری 6405)۔" }
+      - { k: durood, t: درود شریف, n: 100, ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ", tr: "", m: اے اللہ، محمد ﷺ اور ان کی آل پر رحمت نازل فرما۔, why: "حضور ﷺ پر ایک درود کے بدلے اللہ دس رحمتیں بھیجتا ہے (صحیح مسلم 408)۔" }
+      - { k: kalima, t: کلمہ, n: 101, ar: "لَا إِلٰهَ إِلَّا اللّٰهُ", tr: "", m: اللہ کے سوا کوئی معبود نہیں۔, why: "چشتی راستے کے دل کا ذکر۔ اسے رات کے لیے رکھیے: سو بار، اور ایک بار آخر میں محمد رسول اللہ ﷺ کے ساتھ۔" }
+      - { k: ism, t: اسمِ پاک, n: 100, ar: "اَللّٰه", tr: "", m: خود اسی کا نام۔, why: "”اور اپنے رب کا نام یاد کیجیے“ (قرآن 73:8)۔ آہستہ کہیے، جیسے کسی اپنے کو پکارتے ہیں۔ یہ ذکر آتے جاتے بھی ساتھ رہ سکتا ہے۔" }
+    after_h: ہر نماز کے بعد
+    after: "سبحان اللہ ۳۳ بار، الحمد للہ ۳۳ بار، اللہ اکبر ۳۳ بار، اور لا الٰہ الا اللہ سے سو پورے کیجیے (صحیح مسلم 597)۔"
+    night_h: سونے سے پہلے
+    night: ["آج میں نے کس کا دل دکھایا؟", "آج میں کس کے کام آیا؟", "آج میں اللہ کو کہاں بھولا؟"]
+    night_p: پھر ایک بار سورۂ فاتحہ پڑھ کر اس کا ثواب حضور ﷺ، سلسلے کے بزرگوں اور اپنے مرحومین کو پہنچائیے۔
+    note_h: جو اس صفحے پر نہیں ہے
+    note: سلسلے کے اپنے وظائف ہیں، اور سانس اور خلوت کے اشغال ہیں۔ مرشد یہ خود دیتا ہے، اور اسے دیتا ہے جسے وہ جانتا ہے۔ براہِ کرم انہیں کسی ویب سائٹ سے نہ لیجیے۔
+    rule: "اللہ کو سب سے پیارا وہ عمل ہے جو ہمیشہ کیا جائے، چاہے تھوڑا ہو۔"
+    rule_c: حضرت محمد ﷺ، صحیح بخاری 6464
+  begin:
+    title: راستہ شروع کیجیے
+    lead: چشتی راستے کے سات قدم، اسی ترتیب سے جس سے چلے جاتے ہیں۔ پہلا قدم آج رات اٹھائیے۔
+    end_h: جب بات کرنے کو جی چاہے
+    end: آپ کسی بھی قدم پر لکھ سکتے ہیں، پہلے قدم سے پہلے بھی۔ کوئی آپ سے نہ پیسہ مانگے گا نہ وعدہ۔
+  heart_t: آپ کے دل کے لیے
+  heart_l: دل کی دس حالتیں، دس دروازے۔ ہر دروازے کے پیچھے ایک آیت، راستے کی ایک بات، اور آج کرنے کا ایک کام۔
+hi:
+  kick: चिश्ती सूफ़ी मरकज़, अजमेर शरीफ़
+  h: ख़्वाजा ग़रीब नवाज़ का दर खुला है
+  p: जैसे हैं वैसे आइए, किसी भी मज़हब से। रोज़ का थोड़ा सा ज़िक्र, बुज़ुर्गों की सोहबत, और अजमेर में कोई, जिसे दिल का सवाल लिखा जा सके।
+  a: राह शुरू कीजिए
+  b: आज का मामूल
+  cap: दरगाह ख़्वाजा ग़रीब नवाज़, अजमेर शरीफ़
+  today: आज
+  act: आज का एक अमल
+  next: सिलसिले का अगला उर्स
+  all_urs: पूरे साल के उर्स देखिए
+  open_daily: आज के ज़िक्र के लिए बैठिए
+  every_h: हर मज़हब का स्वागत है
+  every: "हिन्दू, सिख, ईसाई, मुसलमान, या किसी मज़हब के न हों: आठ सौ साल से लोग अजमेर में साथ-साथ बैठते आए हैं। यहाँ पूछा जाता है कि खाना खाया या नहीं। यह नहीं पूछा जाता कि आप किसको मानते हैं।"
+  every_a: तीन मिनट चिराग़ के पास बैठिए
+  every_b: यहाँ आपको क्या मिलेगा
+  zikr_h: रोज़ थोड़ी सी, उसकी याद
+  zikr: तसव्वुफ़ की हर राह ज़िक्र पर क़ायम है, यानी अल्लाह की याद पर। अकेले दस मिनट से शुरू कीजिए, या घर वालों के साथ ख़त्म पढ़िए।
+  zikr_l:
+    - { t: ज़िक्र कैसे करें, s: "पहली बैठक क़दम ब क़दम, और ध्यान भटके तो क्या करें।", u: /hi/zikr/ }
+    - { t: ख़त्म-ए-ख़्वाजगान, s: "वह ज़िक्र जो चिश्ती बुज़ुर्ग मिलकर पढ़ते आए हैं। आप पढ़िए, गिनती यह सफ़हा करेगा।", u: /hi/khatm-e-khwajgan/ }
+    - { t: रोज़ का मामूल, s: "सुबह और रात के पाँच छोटे ज़िक्र, गिनती के साथ।", u: /hi/daily/ }
+  heart_h: आज आपको यहाँ क्या ले आया?
+  heart_p: जो बात दिल के सबसे क़रीब हो, उसे चुनिए। वहाँ एक आयत, राह की एक बात और आज ही करने का एक काम मिलेगा।
+  heart_do: आज यह कीजिए
+  steps_h: सात क़दम, एक राह
+  steps_p: चिश्ती बुज़ुर्ग आठ सदियों से इसी तरह चलते आए हैं। कोई इसे एक दिन में तय नहीं करता। पहला क़दम उठाइए और उस पर क़ायम रहिए।
+  steps_l: सातों क़दम पढ़िए
+  steps_do: यहाँ से शुरू कीजिए
+  who_h: आपको जवाब कौन देगा
+  who: सैयद आदिल अली चिश्ती दरगाह अजमेर शरीफ़ के गद्दी नशीन हैं। नसब से वे हज़रत ख़्वाजा सैयद फ़ख़रुद्दीन गर्देज़ी (र.अ.) की चौबीसवीं पुश्त हैं, जो ख़्वाजा ग़रीब नवाज़ के ख़ादिम-ए-ख़ास थे। तरीक़त से वे अपने मुर्शिद शाह ज़रीफ़ अहमद क़ुद्दूसी (र.अ.) के ज़रिए ख़्वाजा साहब ही के सिलसिले में हैं।
+  who_l: उनके बारे में पढ़िए
+  dada: दादा
+  abbu: वालिद
+  mur: मुर्शिद
+  self: गद्दी नशीन, दरगाह अजमेर शरीफ़
+  write_h: आपको अकेले नहीं चलना है
+  write_p: किसी भी मुल्क और किसी भी मज़हब से लिखिए, हिन्दी, उर्दू या अंग्रेज़ी में। दुआ के लिए कहिए, सवाल पूछिए, या बताइए कि आप इस राह पर चलना चाहते हैं।
+  write: सैयद आदिल अली चिश्ती को लिखिए
+  wa: "अस्सलामु अलैकुम। मैं वेबसाइट से लिख रहा/रही हूँ। "
+  steps:
+    - { t: लौट आइए, n: तौबा, s: "जैसे हैं, वैसे ही अल्लाह की तरफ़ लौट आइए।", b: "तसव्वुफ़ की हर राह यहीं से शुरू होती है। तौबा का मतलब है पलट आना। आने से पहले अच्छा बनना ज़रूरी नहीं। आप आ जाइए, अच्छा वह बना देता है।", d: "आज रात वुज़ू कीजिए, दो रकअत पढ़िए और अपनी ज़बान में अल्लाह से बात कीजिए। कुछ मत छुपाइए।" }
+    - { t: नमाज़ क़ायम कीजिए, n: सलात, s: पाँच नमाज़ें वह ज़मीन हैं जिस पर आप चलते हैं।, b: "पाँच वक़्त की नमाज़ के बिना कोई चिश्ती मामूल क़ायम नहीं रहता। नमाज़ की पाबंदी ख़्वाबों और करामातों से बड़ी चीज़ है।", d: "अगर नमाज़ छूट गई है तो अगली ही नमाज़ से लौट आइए। रमज़ान का इंतज़ार मत कीजिए।" }
+    - { t: याद कीजिए, n: ज़िक्र, s: "चंद मिनट, रोज़, एक ही वक़्त पर।", b: "ज़िक्र इस राह की रोज़ की रोटी है। यह ज़बान से शुरू होता है और वक़्त के साथ दिल भी शामिल हो जाता है। जो थोड़ा रोज़ हो, वह उस बहुत से बेहतर है जो एक ही रात हो।", d: "दस मिनट तय कीजिए, फ़ज्र के बाद या सोने से पहले, और उनकी हिफ़ाज़त कीजिए।", u: /hi/daily/, ut: रोज़ का मामूल खोलिए, u2: /hi/zikr/, ut2: ज़िक्र कैसे करें }
+    - { t: अपना हिसाब लीजिए, n: मुहासबा, s: सोने से पहले तीन सच्चे सवाल।, b: "सूफ़िया दिन को यूँ बंद करते हैं जैसे ईमानदार दुकानदार अपना खाता बंद करता है। मक़सद साफ़ देखना है, ख़ुद से नफ़रत करना नहीं।", d: "पूछिए: आज किसका दिल दुखाया? किसके काम आया? अल्लाह को कहाँ भूला? कल एक बात ठीक कर लीजिए।" }
+    - { t: ख़िदमत कीजिए, n: ख़िदमत, s: रोज़ किसी एक के काम आइए।, b: "ख़्वाजा ग़रीब नवाज़ ने सिखाया कि सबसे अच्छी इबादत मुसीबतज़दा की फ़रियाद सुनना, बेबस की मदद करना और भूखे को खिलाना है। अल्लाह की जो मोहब्बत लोगों तक न पहुँचे, वह अभी मंज़िल पर नहीं पहुँची।", d: "किसी को खिलाइए, किसी बीमार का हाल पूछिए, या किसी की एक फ़िक्र हल्की कीजिए। किसी को मत बताइए।", u: /hi/khwaja-gharib-nawaz/, ut: ख़्वाजा साहब की ज़िंदगी पढ़िए }
+    - { t: अच्छी सोहबत अपनाइए, n: सोहबत, s: दिल उन्हीं का रंग लेता है जिनके पास बैठता है।, b: "चिश्ती बुज़ुर्ग साथ बिठाकर सिखाते थे। सच्चे लोगों के पास बैठिए, और बुज़ुर्गों के पास उनके वाक़ियात के ज़रिए बैठिए। उनके उर्स पर फ़ातिहा पढ़कर उन्हें याद कीजिए।", d: "आज बुज़ुर्गों का एक वाक़िया पढ़िए और घर में किसी को सुनाइए।", u: /hi/stories/, ut: बुज़ुर्गों के वाक़ियात, u2: /hi/sayings/, ut2: बुज़ुर्गों की चालीस बातें }
+    - { t: हाथ दीजिए, n: बैअत, s: जब दिल ठहर जाए तो रहबर इख़्तियार कीजिए।, b: "बैअत अल्लाह से किया हुआ वादा है जो मुर्शिद के हाथ पर किया जाता है। आपका हाथ हाथों की उस ज़ंजीर से जुड़ जाता है जो हुज़ूर ﷺ तक पहुँचती है। जल्दी मत कीजिए। पहले इंसान को जानिए।", d: "पहले समझिए कि बैअत आपसे क्या माँगती है। फिर भी दिल माइल हो तो हमें लिखिए।", u: /hi/murshid/, ut: सच्चे मुर्शिद की पहचान, u2: /hi/silsila/, ut2: सिलसिला क्या है? }
+  hearts:
+    - { id: heavy, t: दिल भारी है, q: "94:6", w: "अल्लाह ने एक ही सूरत में यह बात दो बार, एक के बाद एक फ़रमाई। यह नहीं फ़रमाया कि आसानी मुश्किल के बाद आएगी, फ़रमाया कि साथ है। उस छोटी सी आसानी को ढूँढिए जो अभी आपके पास है: कोई इंसान, एक साँस, एक दरवाज़ा जो बंद नहीं हुआ।", d: "धीरे-धीरे वुज़ू कीजिए। बैठकर <i>हस्बुनल्लाहु व निअ्मल वकील</i> पढ़िए, यहाँ तक कि साँस ठहर जाए। फिर किसी एक भरोसे वाले को अपना सच्चा हाल बताइए।", x: "अगर आपको डर है कि ख़ुद को नुक़सान पहुँचा लेंगे, तो इसके साथ अकेले मत बैठिए। अभी किसी पास वाले को बताइए। भारत में टेली-मानस 14416 पर दिन-रात मुफ़्त बात हो सकती है।" }
+    - { id: far, t: अल्लाह से दूरी महसूस होती है, q: "2:186", w: "क़ुरआन में जब लोग हुज़ूर ﷺ से सवाल करते हैं तो अक्सर इरशाद होता है: कह दीजिए। यहाँ अल्लाह ने ख़ुद जवाब दिया: मैं क़रीब हूँ। जिसे आप दूरी समझते हैं वह तड़प है, और तड़प ख़ुद उसी की पुकार है।", d: "दस मिनट के लिए फ़ोन बंद कीजिए। क़िबला रुख़ बैठिए और धीरे से <i>या अल्लाह</i> कहिए, जैसे साथ वाले कमरे में किसी को पुकारते हैं।" }
+    - { id: sin, t: मुझसे ग़लती हुई है, q: "39:53", w: "हमारे सिलसिले के बुज़ुर्ग ख़्वाजा फ़ुज़ैल बिन अयाज़ कभी रास्ते में मुसाफ़िरों को लूटते थे। एक रात क़ुरआन की एक आयत कान में पड़ी और वे पलट आए। आज उनका नाम शजरे में पढ़ा जाता है। डाके किसी को याद नहीं।", d: "अपनी ग़लती अल्लाह के सामने कहिए, हर किसी के सामने नहीं। सौ बार <i>अस्तग़फ़िरुल्लाह</i> कहिए। किसी का हक़ लिया है तो लौटाइए या माफ़ी माँगिए।" }
+    - { id: rizq, t: रोज़ी की फ़िक्र है, q: "65:3", w: "हुज़ूर ﷺ ने परिंदों की मिसाल दी जो सुबह भूखे निकलते हैं और शाम को पेट भरकर लौटते हैं। ग़ौर कीजिए कि परिंदे निकलते तो हैं। तवक्कुल यह है कि हाथ काम करे और नतीजा अल्लाह पर छोड़ दिया जाए।", d: "वह एक काम लिखिए जो आज आपके बस में है, और कर लीजिए। फिर कुछ सदक़ा दीजिए, चाहे बहुत थोड़ा हो।" }
+    - { id: grief, t: कोई अपना बिछड़ गया है, q: "2:156", w: "जब हुज़ूर ﷺ के नन्हे बेटे इब्राहीम रुख़्सत हो रहे थे तो आप ﷺ की आँखों से आँसू बहे। आँसू रहमत हैं, ईमान की कमज़ोरी नहीं। चिश्ती अल्लाह के दोस्त के विसाल को <i>उर्स</i> कहते हैं, यानी शादी, क्योंकि जाने वाला महबूब से जा मिला।", d: "जिसे याद कर रहे हैं उसके लिए सूरह फ़ातिहा पढ़िए। फिर आज उसके नाम से एक नेकी कीजिए।" }
+    - { id: anger, t: ग़ुस्सा आ रहा है, q: "3:134", w: "हुज़ूर ﷺ ने फ़रमाया कि पहलवान वह नहीं जो दूसरों को पछाड़ दे। पहलवान वह है जो ग़ुस्से में ख़ुद को थाम ले।", d: "आज जवाब मत दीजिए। पानी पीजिए, वुज़ू कीजिए, बैठ जाइए। जो कहना था उसे लिखिए, और फ़ज्र के बाद दोबारा पढ़िए।" }
+    - { id: hurt, t: किसी ने दिल दुखाया है, q: "41:34", w: "हज़रत निज़ामुद्दीन औलिया ने सिखाया कि कोई आपकी राह में काँटा रखे और आप भी काँटा रख दें, तो दुनिया काँटों से भर जाएगी। माफ़ करना यह है कि काँटे आपके दरवाज़े पर रुक जाएँ। इसका मतलब यह नहीं कि जहाँ आप पर ज़ुल्म हो रहा हो वहीं रहें।", d: "जिसने दिल दुखाया उसके लिए एक दुआ कीजिए, चाहे दिल न माने। अगर ख़तरा है तो पहले वहाँ से हटिए और मदद माँगिए।" }
+    - { id: alone, t: अकेलापन है, q: "50:16", w: "आप पर एक लम्हा भी ऐसा नहीं गुज़रा जब वह साथ न था। अहल-ए-तरीक़त एक-दूसरे का साथ भी देते थे: मिलकर खाते, मिलकर सुनते और एक-दूसरे का ग़म बाँटते। कभी-कभी तन्हाई अल्लाह का इशारा होती है कि किसी और तन्हा के पास जाओ।", d: "किसी ऐसे को फ़ोन कीजिए जिससे मुद्दत से बात नहीं हुई। हाल पूछिए, और सुनिए।" }
+    - { id: dry, t: नमाज़ में दिल नहीं लगता, q: "2:152", w: "हर ज़माने के सालिकों पर यह ख़ुश्की गुज़री है। जो पहुँचे वे फिर भी मुसल्ले पर खड़े रहे। जब नमाज़ में कैफ़ियत हो तो आपको कुछ दिया जा रहा है। जब न हो तो आप कुछ पेश कर रहे हैं। दोनों मोहब्बत हैं।", d: "आज एक नमाज़ मामूल से धीरे पढ़िए। शुरू करने से पहले तीन साँस ठहरिए और याद कीजिए कि वह देख रहा है।" }
+    - { id: lost, t: ज़िंदगी की राह नज़र नहीं आती, q: "29:69", w: "आयत में एक रास्ते का नहीं, <i>रास्तों</i> का वादा है, और वादा उनसे है जो कोशिश कर रहे हैं। रास्ता चलने वाले के क़दमों के नीचे ज़ाहिर होता है।", d: "दो रकअत पढ़िए और अल्लाह से सिर्फ़ अगला क़दम माँगिए। फिर जो ज़िम्मेदारी सामने है उसे अच्छी तरह अदा कीजिए।" }
+  acts:
+    - सौ बार अस्तग़फ़िरुल्लाह कहिए, और एक बार पूरे दिल से कहिए।
+    - अपनी मुश्किल के साथ रखी हुई एक आसानी ढूँढिए और शुक्र अदा कीजिए।
+    - किसी एक नमाज़ के बाद पाँच मिनट ख़ामोश बैठिए।
+    - अल्लाह से कोई छोटी सी चीज़ माँगिए, जैसे बच्चा माँगता है।
+    - एक कड़वी बात का जवाब मत दीजिए।
+    - आज कुछ सदक़ा दीजिए, चाहे कितना ही कम हो।
+    - जिससे कतराते हैं, आज उसे सलाम कीजिए।
+    - सोने से पहले एक पुरानी बात माफ़ कर दीजिए।
+    - क़ुरआन की एक पंक्ति मानी के साथ सीखिए।
+    - मग़रिब से इशा तक फ़ोन से दूर रहिए।
+    - आज जब भी चलना शुरू करें, हुज़ूर ﷺ पर दुरूद पढ़िए।
+    - किसी इंसान या जानवर को खिलाइए, और किसी को मत बताइए।
+    - किसी अजनबी से इज़्ज़त से बात कीजिए, गोया वह अल्लाह का मेहमान है।
+    - किसी बुज़ुर्ग के पास कुछ देर बैठिए और उनकी सुनिए।
+  daily:
+    title: रोज़ का मामूल
+    lead: अल्लाह के साथ दस ख़ामोश मिनट। बैठिए, एक ज़िक्र चुनिए, गिनती अँगूठे पर छोड़ दीजिए ताकि दिल आज़ाद रहे।
+    count_h: ज़िक्र
+    tap: गिनने के लिए छुइए
+    again: फिर से शुरू
+    done: मुकम्मल हुआ। अल्लाह क़ुबूल फ़रमाए।
+    saved: गिनती सिर्फ़ आपके फ़ोन में रहती है। कोई और इसे नहीं देख सकता।
+    dhikr:
+      - { k: istighfar, t: इस्तिग़फ़ार, n: 100, ar: "أَسْتَغْفِرُ اللّٰهَ", tr: अस्तग़फ़िरुल्लाह, m: मैं अल्लाह से बख़्शिश माँगता हूँ।, why: "हुज़ूर ﷺ दिन में सौ बार इस्तिग़फ़ार फ़रमाते थे (सहीह मुस्लिम 2702)।" }
+      - { k: tasbih, t: तस्बीह, n: 100, ar: "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ", tr: सुब्हानल्लाहि व बिहम्दिही, m: अल्लाह पाक है और सब तारीफ़ उसी की है।, why: "जो दिन में सौ बार कहे, उसकी ख़ताएँ माफ़ हो जाती हैं, चाहे समंदर के झाग के बराबर हों (सहीह बुख़ारी 6405)।" }
+      - { k: durood, t: दुरूद शरीफ़, n: 100, ar: "اَللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ", tr: अल्लाहुम्मा सल्लि अला मुहम्मदिन व अला आलि मुहम्मद, m: "ऐ अल्लाह, मुहम्मद ﷺ और उनकी आल पर रहमत नाज़िल फ़रमा।", why: "हुज़ूर ﷺ पर एक दुरूद के बदले अल्लाह दस रहमतें भेजता है (सहीह मुस्लिम 408)।" }
+      - { k: kalima, t: कलिमा, n: 101, ar: "لَا إِلٰهَ إِلَّا اللّٰهُ", tr: ला इलाहा इल्लल्लाह, m: अल्लाह के सिवा कोई माबूद नहीं।, why: "चिश्ती राह के दिल का ज़िक्र। इसे रात के लिए रखिए: सौ बार, और एक बार आख़िर में मुहम्मदुर रसूलुल्लाह ﷺ के साथ।" }
+      - { k: ism, t: इस्म-ए-पाक, n: 100, ar: "اَللّٰه", tr: अल्लाह, m: ख़ुद उसी का नाम।, why: "“और अपने रब का नाम याद कीजिए” (क़ुरआन 73:8)। धीरे-धीरे कहिए, जैसे किसी अपने को पुकारते हैं। यह ज़िक्र आते-जाते भी साथ रह सकता है।" }
+    after_h: हर नमाज़ के बाद
+    after: "सुब्हानल्लाह 33 बार, अल्हम्दुलिल्लाह 33 बार, अल्लाहु अकबर 33 बार, और ला इलाहा इल्लल्लाह से सौ पूरे कीजिए (सहीह मुस्लिम 597)।"
+    night_h: सोने से पहले
+    night: ["आज मैंने किसका दिल दुखाया?", "आज मैं किसके काम आया?", "आज मैं अल्लाह को कहाँ भूला?"]
+    night_p: फिर एक बार सूरह फ़ातिहा पढ़कर उसका सवाब हुज़ूर ﷺ, सिलसिले के बुज़ुर्गों और अपने मरहूमीन को पहुँचाइए।
+    note_h: जो इस सफ़हे पर नहीं है
+    note: सिलसिले के अपने वज़ीफ़े हैं, और साँस और ख़ल्वत के अशग़ाल हैं। मुर्शिद यह ख़ुद देता है, और उसे देता है जिसे वह जानता है। मेहरबानी करके इन्हें किसी वेबसाइट से मत लीजिए।
+    rule: "अल्लाह को सबसे प्यारा वह अमल है जो हमेशा किया जाए, चाहे थोड़ा हो।"
+    rule_c: हज़रत मुहम्मद ﷺ, सहीह बुख़ारी 6464
+  begin:
+    title: राह शुरू कीजिए
+    lead: चिश्ती राह के सात क़दम, उसी तरतीब से जिससे चले जाते हैं। पहला क़दम आज रात उठाइए।
+    end_h: जब बात करने को जी चाहे
+    end: आप किसी भी क़दम पर लिख सकते हैं, पहले क़दम से पहले भी। कोई आपसे न पैसा माँगेगा न वादा।
+  heart_t: आपके दिल के लिए
+  heart_l: दिल की दस हालतें, दस दरवाज़े। हर दरवाज़े के पीछे एक आयत, राह की एक बात और आज करने का एक काम।

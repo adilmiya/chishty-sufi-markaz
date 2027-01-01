@@ -1,0 +1,1 @@
+<ul class="doors">{% for h in t.hearts %}<li><a href="{{ lp | append: '/heart/' | relative_url }}#{{ h.id }}">{{ h.t }}</a></li>{% endfor %}</ul>

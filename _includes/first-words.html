@@ -1,0 +1,1 @@
+<ul class="fw">{% for i in site.data.figures.first_words %}{% assign l = i[page.lang] %}<li><p class="fw-a" lang="ar" dir="rtl">{{ i.ar }}</p><div><b>{{ l.t }}</b><span>{{ l.m }}</span><em>{{ l.w }}</em></div></li>{% endfor %}</ul>

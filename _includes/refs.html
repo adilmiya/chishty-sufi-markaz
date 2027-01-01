@@ -1,0 +1,1 @@
+{% if page.refs %}<details class="refs"><summary>{{ site.data.ui[page.lang].sources }}</summary><ol>{% for r in page.refs %}{% assign s = site.data.sources[r] %}<li>{{ s.a }}. <cite>{{ s.t }}</cite>. {{ s.d }}.</li>{% endfor %}</ol></details>{% endif %}

@@ -1,0 +1,5 @@
+---
+layout: null
+sitemap: false
+---
+[{% assign first = true %}{% for g in site.data.words %}{% for w in g.w %}{% if w.m[0] %}{% unless first %},{% endunless %}{% assign first = false %}{"i":{{ w.id | jsonify }},"r":{{ w.r | jsonify }},"u":{{ w.u | jsonify }},"h":{{ w.h | jsonify }},"d":{{ w.en | jsonify }},"m":{{ w.m | jsonify }}{% if w.l %},"l":{{ w.l | remove_first: '/' | jsonify }}{% endif %}}{% endif %}{% endfor %}{% endfor %}]

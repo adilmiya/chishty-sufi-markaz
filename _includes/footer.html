@@ -1,0 +1,14 @@
+{%- assign ft = site.data.nav.footer[page.lang] -%}
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-id">
+      <img src="{{ '/assets/img/logo-180.png' | relative_url }}" width="84" height="84" alt="" loading="lazy">
+      <p class="foot-name">{{ ft.name }}</p>
+      <p><a href="{{ '/syed-adil-ali-chishti/' | relative_url }}"{% unless page.lang == 'en' %} hreflang="en"{% endunless %}>{{ ft.who }}</a><br>{{ ft.at }}</p>
+    </div>
+    {%- for c in ft.c %}
+    <nav aria-label="{{ c.h }}"><h2>{{ c.h }}</h2><ul>{% for i in c.l %}<li><a href="{{ i.u | relative_url }}">{{ i.t }}</a></li>{% endfor %}</ul></nav>
+    {%- endfor %}
+  </div>
+  <div class="wrap foot-end"><p>© {{ site.time | date: '%Y' }} {{ ft.name }}. {{ ft.end }}</p><ul>{% for i in ft.l %}<li><a href="{{ i.u | relative_url }}"{% if i.e %} hreflang="en"{% endif %}>{{ i.t }}</a></li>{% endfor %}</ul></div>
+</footer>
